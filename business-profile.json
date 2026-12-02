@@ -82,7 +82,7 @@
     "Facebook canonical page, Instagram handle, phone, mobile/LINE, official LINE URL, and opening hours were cross-checked from public Facebook/Instagram search results on 2026-07-02.",
     "Holiday hours are managed as owner-approved overrides; no specific holiday date is emitted until it is explicitly verified.",
     "2026-09-26 owner lock: public landline is 04-2452-7411; LINE/mobile display is 0968-327-653 (line_id stays unhyphenated 0968327653). One Xitun storefront; citywide Taichung pickup; no Donghai store; no 10km radius copy.",
-    "2026-10-03: google_place_id filled from GBP writereview placeid ChIJ9dYthxMXaTQRd-ECY1op9EE (proof-rank-0929/directories/SUBMISSIONS.md). Does NOT invent ratings. Live HTML JSON-LD still needs regen/override sync to emit identifier Google Place ID."
+    "2026-10-03: google_place_id filled from GBP writereview placeid ChIJ9dYthxMXaTQRd-ECY1op9EE (proof-rank-0929/directories/SUBMISSIONS.md). Does NOT invent ratings."
   ],
   "verification_status": {
     "name_address_map": "owner_provided_google_maps_link",

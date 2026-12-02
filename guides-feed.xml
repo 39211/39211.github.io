@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant-TW">
+  <id>https://sixiangjialaundry.com/guides-feed.xml</id>
+  <title>私享家洗衣店 洗護指南更新</title>
+  <subtitle>台中私享家洗衣店最近更新的洗鞋、洗包、衣物與寢具指南。</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://sixiangjialaundry.com/guides-feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/knowledge/"/>
+  <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+  <updated>2026-12-03T00:00:00+08:00</updated>
+  <author>
+    <name>私享家洗衣店</name>
+    <uri>https://sixiangjialaundry.com/</uri>
+  </author>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/clothes-lingering-odor.html</id>
+    <title>衣服洗完還有異味？晾太慢、洗衣機髒、洗劑太多先查這三個｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/clothes-lingering-odor.html"/>
+    <updated>2026-12-03T00:00:00+08:00</updated>
+    <summary type="text">衣服洗完還有怪味，多半是晾太慢、洗衣機槽髒、洗劑放太多殘留，或合成纖維卡住皮脂。先縮短晾乾時間、清洗衣機、減少洗劑；洗標允許時可用氧系漂白劑浸泡。台中市全區免費收送、沒有最低消費。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/chewing-gum-on-clothes.html</id>
+    <title>口香糖黏到衣服怎麼辦？先冰硬再刮，殘膠再局部處理｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/chewing-gum-on-clothes.html"/>
+    <updated>2026-12-03T00:00:00+08:00</updated>
+    <summary type="text">口香糖黏到衣服先別硬扯：用冰塊或放冷凍讓它變硬，再用鈍的刮片從邊緣刮起；殘留的油膠用少量洗碗精局部處理。不要用熨斗或吹風機加熱。台中市全區免費收送、沒有最低消費。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/hair-dye-on-clothes.html</id>
+    <title>染髮劑沾到衣服怎麼辦？趁濕冷水沖背面，乾了多半只能淡化｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/hair-dye-on-clothes.html"/>
+    <updated>2026-12-03T00:00:00+08:00</updated>
+    <summary type="text">染髮劑沾到衣服要趁濕處理：紙巾吸起、冷水從背面沖、中性洗劑輕按。永久性染髮劑會和纖維結合，乾掉後多半只能淡化；彩色衣物不要倒漂白水。台中市全區免費收送、沒有最低消費。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/blood-stain-clothes.html</id>
+    <title>衣服血漬怎麼洗？一定用冷水，乾掉的血漬先泡再處理｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/blood-stain-clothes.html"/>
+    <updated>2026-12-03T00:00:00+08:00</updated>
+    <summary type="text">血漬一定用冷水，熱水會讓血裡的蛋白質凝固、更難處理。新鮮血漬從背面冷水沖，乾掉的先冷水泡，再用中性洗劑或洗標允許的氧系漂白劑。舊血漬只能淡化。台中市全區免費收送、沒有最低消費。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/coffee-tea-stain-clothes.html</id>
+    <title>咖啡漬、茶漬怎麼洗？衣服沾到先冷水沖背面，不要用熱水燙｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/coffee-tea-stain-clothes.html"/>
+    <updated>2026-12-03T00:00:00+08:00</updated>
+    <summary type="text">咖啡漬、茶漬趁濕先用冷水從布料背面沖，吸乾後用中性洗劑輕按；加奶的咖啡有油脂，要再處理油。不要用熱水或熨斗燙，顏色容易固定。舊漬送洗只能淡化。台中市全區免費收送、沒有最低消費。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/hand-wash-only-how-to.html</id>
+    <title>洗標寫手洗怎麼洗？水溫、洗劑、壓洗到晾乾的步驟｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/hand-wash-only-how-to.html"/>
+    <updated>2026-12-03T00:00:00+08:00</updated>
+    <summary type="text">洗標是手伸進水盆就是手洗：用冷水或微溫水、中性洗劑，輕壓不搓、不擰，用毛巾吸水後依自然乾燥符號吊掛或平放。手洗不等於可以丟洗衣機。台中市全區免費收送、沒有最低消費。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/no-wash-no-dryclean-label.html</id>
+    <title>不可水洗也不可乾洗怎麼洗？洗標兩個都加叉時先這樣判斷｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/no-wash-no-dryclean-label.html"/>
+    <updated>2026-12-03T00:00:00+08:00</updated>
+    <summary type="text">水盆加叉、圓圈也加叉，表示不可水洗、也不可專業乾洗。先看有沒有 W（專業濕洗）符號，再考慮局部擦拭、通風與整燙；整件硬洗容易變形、掉色。台中市全區免費收送、沒有最低消費，看過實品再報價。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/care-symbol-professional-p-f-w.html</id>
+    <title>洗標圓圈 P、F、W 是什麼？專業乾洗與專業濕洗符號｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/care-symbol-professional-p-f-w.html"/>
+    <updated>2026-12-03T00:00:00+08:00</updated>
+    <summary type="text">洗標圓圈管專業洗護：P 和 F 是專業乾洗的溶劑類別，F 只能用石油系溶劑；W 是專業濕洗，不等於家用洗衣機；圓圈加叉是不可專業乾洗。一律先看洗標，照洗標做。台中市全區免費收送、沒有最低消費，看過實品再報價。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/care-symbol-ironing-dots.html</id>
+    <title>洗標熨斗符號怎麼看？一點、兩點、三點與不可熨燙｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/care-symbol-ironing-dots.html"/>
+    <updated>2026-12-03T00:00:00+08:00</updated>
+    <summary type="text">洗標熨斗裡的點越多，可用溫度越高：一點低溫、兩點中溫、三點高溫，熨斗加叉不可熨燙。確切溫度依洗標版本確認，合成纖維、膠印、亮片怕高溫。台中市全區免費收送、沒有最低消費。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/care-symbol-natural-drying.html</id>
+    <title>洗標方框裡的直線、橫線、斜線是什麼？吊掛、平放與避開日曬｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/care-symbol-natural-drying.html"/>
+    <updated>2026-12-03T00:00:00+08:00</updated>
+    <summary type="text">洗標方框裡的直線是吊掛晾乾，三條直線是不脫水直接吊掛滴乾，橫線是平放晾乾，左上角斜線是在不曬太陽的地方晾。毛衣多半要平放，避免拉長。一律先看洗標，照洗標做。台中市全區免費收送、沒有最低消費。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/care-symbol-tumble-dry.html</id>
+    <title>洗標方框加圓圈是什麼？烘乾符號的點數與不可烘乾｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/care-symbol-tumble-dry.html"/>
+    <updated>2026-12-03T00:00:00+08:00</updated>
+    <summary type="text">洗標方框內有圓圈是翻滾烘乾（烘衣機）：一點是低溫烘，兩點是一般溫度，加叉是不可烘乾。不可烘乾不等於不可水洗。一律先看洗標，照洗標做。台中市全區免費收送、沒有最低消費。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/care-symbol-bleach-triangle.html</id>
+    <title>洗標三角形是什麼？可漂白、只能氧系漂白、不可漂白怎麼分｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/care-symbol-bleach-triangle.html"/>
+    <updated>2026-12-03T00:00:00+08:00</updated>
+    <summary type="text">洗標三角形管漂白：空心三角形可用氯系或氧系漂白劑，三角形內兩條斜線只能用氧系（例如過碳酸鈉），三角形加叉不可漂白。漂白水是氯系，深色、彩色衣物容易褪色。台中市全區免費收送、沒有最低消費。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/care-symbol-washtub-temperature.html</id>
+    <title>洗標水盆符號怎麼看？數字、底線、手洗與加叉的意思｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/care-symbol-washtub-temperature.html"/>
+    <updated>2026-12-03T00:00:00+08:00</updated>
+    <summary type="text">洗標上的水盆管水洗：盆裡的數字是水溫上限，盆下一條線是輕柔洗程、兩條線是更輕柔，手伸進水盆是手洗，水盆加叉是不可水洗。一律先看洗標，照洗標做。台中市全區免費收送、沒有最低消費，看過實品再報價。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/coat-duvet-how-often-wash.html</id>
+    <title>外套、棉被多久洗一次？換季收納前先洗，看汗味與污漬判斷｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/coat-duvet-how-often-wash.html"/>
+    <updated>2026-12-02T00:00:00+08:00</updated>
+    <summary type="text">外套、棉被多久洗一次沒有固定天數，看穿用次數、汗味與污漬。換季收納前洗一次，避免汗漬放到發黃、發霉；貼身的被套、枕套要比被胎勤洗。厚外套 $180、羽絨外套 $280、棉被單人 $350 參考價，看過實品再報價。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/leather-adhesive-residue.html</id>
+    <title>皮革殘膠怎麼去除？包包、皮鞋貼紙膠痕先別用去光水｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/leather-adhesive-residue.html"/>
+    <updated>2026-12-02T00:00:00+08:00</updated>
+    <summary type="text">包包、皮鞋上的貼紙殘膠，先分光面皮、麂皮或合成皮。不要用去光水、酒精或去漬油直接擦，容易擦掉皮面顏色與塗層；也不要用指甲硬摳。殘膠屬特殊髒污另計，看過實品再報價。台中市全區免費收送、沒有最低消費。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/wool-coat-pilling.html</id>
+    <title>毛呢大衣起毛球怎麼辦？腋下袖口起球先別用刀片刮｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/wool-coat-pilling.html"/>
+    <updated>2026-12-02T00:00:00+08:00</updated>
+    <summary type="text">毛呢大衣起毛球多在腋下、袖口、背帶摩擦處，是纖維被磨出來纏成球，不是髒，清洗不會讓毛球消失。不要用刀片硬刮；洗標寫只能乾洗就照洗標。長大衣 $300、精品長大衣 $350 參考價，看過實品再報價。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/fluffy-slipper-cleaning.html</id>
+    <title>毛毛拖鞋怎麼洗？絨毛拖鞋可以丟洗衣機嗎｜拖鞋 $200 參考價｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/fluffy-slipper-cleaning.html"/>
+    <updated>2026-12-02T00:00:00+08:00</updated>
+    <summary type="text">毛毛拖鞋先分鞋面：人造絨毛、羊皮毛一體、毛巾布洗法不同；鞋底有黏膠或 EVA 的不要丟洗衣機、不要烘。拖鞋 $200 參考價，看過實品再報價，洗鞋 5～7 天。台中市全區免費收送、沒有最低消費。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/blanket-shedding-pilling.html</id>
+    <title>毛毯掉毛、起毛球怎麼辦？法蘭絨、珊瑚絨毯先別高溫烘｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/blanket-shedding-pilling.html"/>
+    <updated>2026-12-02T00:00:00+08:00</updated>
+    <summary type="text">毛毯掉毛、起毛球多半是摩擦與高溫造成，法蘭絨、珊瑚絨這類聚酯毛毯最常見。單獨冷水洗、不要高溫烘；已經起的毛球只能整理，不承諾回到剛買時的毛面。毛毯單人 $200、雙人 $400 參考價，看過實品再報價。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/electric-blanket-washing.html</id>
+    <title>電熱毯可以洗嗎？可以丟洗衣機嗎？先看說明書與控制器｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/electric-blanket-washing.html"/>
+    <updated>2026-12-02T00:00:00+08:00</updated>
+    <summary type="text">電熱毯能不能洗，先看說明書與洗標。控制器、插頭與電線不能泡水；可拆的外層毯套照洗標洗；本體標示不可水洗的，不要丟洗衣機或烘衣機。洗後完全乾透才通電。私享家洗衣店有收電熱毯，拍照傳 LINE，看過實品再報價。台中市全區免費收送、沒有最低消費。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/pillow-washing-by-filling.html</id>
+    <title>枕頭可以洗嗎？乳膠枕、記憶枕、羽絨枕、纖維枕先分填充｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/pillow-washing-by-filling.html"/>
+    <updated>2026-12-02T00:00:00+08:00</updated>
+    <summary type="text">枕頭能不能洗看填充：乳膠枕、記憶枕不要丟洗衣機；纖維枕、羽絨枕看洗標，可水洗才洗；蕎麥、決明子枕的枕芯不要泡水，布套照洗標洗。枕套 $30 參考價，枕芯看過實品再報價。台中市全區免費收送、沒有最低消費。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/silk-duvet-washing.html</id>
+    <title>蠶絲被可以洗嗎？可以曬太陽嗎？先分被套和被胎｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/silk-duvet-washing.html"/>
+    <updated>2026-12-02T00:00:00+08:00</updated>
+    <summary type="text">蠶絲被的被胎是蠶絲棉，多數洗標不建議整床水洗或丟洗衣機，可拆的外層被套照洗標洗。不要放在烈日下曝曬，蠶絲遇強光與高熱容易發黃、變脆；發黃只能淡化。看過實品再報價。台中市全區免費收送、沒有最低消費。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/polyester-microfiber-duvet-washing.html</id>
+    <title>羽絲絨被可以水洗嗎？可以烘乾嗎？和羽絨被差在哪｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/polyester-microfiber-duvet-washing.html"/>
+    <updated>2026-12-02T00:00:00+08:00</updated>
+    <summary type="text">羽絲絨被不是羽絨被，填充是聚酯纖維做成的細纖維棉，沒有羽毛。很多款洗標允許水洗，仍以洗標為準；洗衣機裝不下不要硬塞，沒有烘乾符號不要高溫烘。看過實品再報價。台中市全區免費收送、沒有最低消費。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/raschel-blanket-washing.html</id>
+    <title>拉舍爾毛毯怎麼洗？阿嬤毛毯可以丟洗衣機、烘乾嗎｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/raschel-blanket-washing.html"/>
+    <updated>2026-12-02T00:00:00+08:00</updated>
+    <summary type="text">拉舍爾毛毯就是常說的阿嬤毛毯，厚、毛面密，吸水後很重。先看洗標，家用洗衣機裝不下就不要硬塞；沒有烘乾符號不要高溫烘。毛毯單人 $200、雙人 $400 參考價，看過實品再報價。台中市全區免費收送、沒有最低消費。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/wool-cotton-quilt-washing.html</id>
+    <title>羊毛棉被可以洗嗎？和純羊毛被差在哪｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/wool-cotton-quilt-washing.html"/>
+    <updated>2026-11-26T00:00:00+08:00</updated>
+    <summary type="text">羊毛棉被先看洗標的表布與填充。含羊毛的填充遇水攪拌仍可能縮絨，不能直接套純棉被或純羊毛被的做法。不能烘的用店內除溼技術快速乾燥。大件至少 10～14 天，實際日期收件時確認。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/pants-tumble-dry-shrink.html</id>
+    <title>褲子烘乾縮水怎麼辦｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/pants-tumble-dry-shrink.html"/>
+    <updated>2026-11-26T00:00:00+08:00</updated>
+    <summary type="text">褲子烘乾變短，先分棉質熱縮或羊毛縮絨。棉褲布紋還在，多半是受熱收縮。縮水的衣服店裡可以處理，能改善多少看過實品再說明，不承諾回到原尺寸。不能烘的用店內除溼技術快速乾燥。看過實品再報價。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/leather-jacket-wash-or-not.html</id>
+    <title>皮外套可以水洗嗎？怎麼洗先看洗標｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/leather-jacket-wash-or-not.html"/>
+    <updated>2026-11-26T00:00:00+08:00</updated>
+    <summary type="text">皮外套不要當布外套丟洗衣機，也不要整件泡水。洗標寫只能乾洗就照洗標，但要先分光面皮、塗層皮或麂皮。發黃只能淡化。皮衣清潔參考價 $1200，看過實品再報價。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/genuine-leather-bag-wash-limit.html</id>
+    <title>真皮包可以水洗嗎？洗皮包前先看｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/genuine-leather-bag-wash-limit.html"/>
+    <updated>2026-11-26T00:00:00+08:00</updated>
+    <summary type="text">真皮包不要整只泡水，也不要丟洗衣機。確認是真皮之後做局部清潔。水痕與發黃只能淡化。皮包清潔參考價 $1000、名牌包 $1500 起，參考價，看過實品再報價。內裡重黏約 14 天。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/what-is-wool-felting.html</id>
+    <title>縮絨是什麼？毛衣變硬變小怎麼判斷｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/what-is-wool-felting.html"/>
+    <updated>2026-11-26T00:00:00+08:00</updated>
+    <summary type="text">縮絨是羊毛、羊絨的鱗片在水、熱、摩擦下咬住，布變厚、變硬、變小，織目糊掉。這和棉布熱縮不同。縮水的衣服店裡可以處理，能改善多少看過實品再說明，不承諾回到原尺寸。看過實品再報價。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/trench-coat-tumble-dry-limit.html</id>
+    <title>風衣可以烘乾嗎？先看洗標與塗層｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/trench-coat-tumble-dry-limit.html"/>
+    <updated>2026-11-26T00:00:00+08:00</updated>
+    <summary type="text">風衣可以烘乾嗎，先看洗標。沒有烘乾符號就不要丟家用烘衣機。塗層、皮扣與雙層內裡遇高熱容易發黏、變硬、皺摺定住。不能烘的用店內除溼技術快速乾燥。</summary>
+  </entry>
+  <entry>
+    <id>https://sixiangjialaundry.com/guides/wool-duvet-accidentally-washed.html</id>
+    <title>羊毛被不小心水洗了怎麼辦｜私享家洗衣店</title>
+    <link rel="alternate" type="text/html" href="https://sixiangjialaundry.com/guides/wool-duvet-accidentally-washed.html"/>
+    <updated>2026-11-26T00:00:00+08:00</updated>
+    <summary type="text">羊毛被已經下水，先不要再烘、不要拉、不要曬烈日。變厚變硬且織紋糊掉是縮絨。縮水的店裡可以處理，能改善多少要看過實品再說明，不承諾回到原來尺寸。大件至少 10～14 天，看過實品再報價。</summary>
+  </entry>
+</feed>
