@@ -1,7 +1,7 @@
 {
   "schema_version": "2026-07-02",
   "standard_level": "standard",
-  "generated_at": "2026-11-29T08:00:00.000Z",
+  "generated_at": "2026-12-04T03:00:00.000Z",
   "website": {
     "name": "私享家洗衣店",
     "business_name": "私享家洗衣店",
@@ -274,6 +274,7 @@
     "https://sixiangjialaundry.com/business-profile.json",
     "https://sixiangjialaundry.com/services.json",
     "https://sixiangjialaundry.com/video-sitemap.xml",
+    "https://sixiangjialaundry.com/guides-feed.xml",
     "https://sixiangjialaundry.com/",
     "https://sixiangjialaundry.com/knowledge/",
     "https://sixiangjialaundry.com/services/taichung-laundry-price-list.html",
@@ -675,7 +676,31 @@
     "https://sixiangjialaundry.com/guides/blood-stain-clothes.html",
     "https://sixiangjialaundry.com/guides/hair-dye-on-clothes.html",
     "https://sixiangjialaundry.com/guides/chewing-gum-on-clothes.html",
-    "https://sixiangjialaundry.com/guides/clothes-lingering-odor.html"
+    "https://sixiangjialaundry.com/guides/clothes-lingering-odor.html",
+    "https://sixiangjialaundry.com/guides/padded-vest-how-to-wash.html",
+    "https://sixiangjialaundry.com/guides/dryer-heat-dye-transfer.html",
+    "https://sixiangjialaundry.com/guides/shoe-inner-lining-peel.html",
+    "https://sixiangjialaundry.com/guides/leather-jacket-peel-vs-crack.html",
+    "https://sixiangjialaundry.com/guides/postpartum-garment-wash.html",
+    "https://sixiangjialaundry.com/guides/leather-jacket-fold-or-hang.html",
+    "https://sixiangjialaundry.com/guides/wool-garment-sun-dry.html",
+    "https://sixiangjialaundry.com/guides/synthetic-leather-sticky-before-peel.html",
+    "https://sixiangjialaundry.com/guides/leather-jacket-routine-care.html",
+    "https://sixiangjialaundry.com/guides/curry-oil-hotpot-stain-clothes.html",
+    "https://sixiangjialaundry.com/guides/red-wine-soy-sauce-stain-clothes.html",
+    "https://sixiangjialaundry.com/guides/makeup-foundation-lipstick-on-collar.html",
+    "https://sixiangjialaundry.com/guides/sweat-yellow-underarm-shirt-fix.html",
+    "https://sixiangjialaundry.com/guides/bleach-orange-stain-clothes-fix.html",
+    "https://sixiangjialaundry.com/guides/white-canvas-shoes-yellowing-tissue-hack.html",
+    "https://sixiangjialaundry.com/guides/washing-machine-lint-tissue-on-dark-clothes.html",
+    "https://sixiangjialaundry.com/guides/jeans-first-wash-salt-vinegar-myth.html",
+    "https://sixiangjialaundry.com/guides/hoodie-fleece-lining-shedding-wash.html",
+    "https://sixiangjialaundry.com/guides/pillow-yellow-sweat-wash-or-replace.html",
+    "https://sixiangjialaundry.com/guides/tencel-bedding-washing-pilling-guide.html",
+    "https://sixiangjialaundry.com/guides/down-jacket-oil-stain-spot-clean.html",
+    "https://sixiangjialaundry.com/guides/cashmere-wool-scarf-wash-shrink-guide.html",
+    "https://sixiangjialaundry.com/guides/cat-dog-urine-on-duvet-mattress-pad.html",
+    "https://sixiangjialaundry.com/guides/taichung-plush-doll-cleaning-comparison.html"
   ],
   "capabilities": {
     "supports_daily_updates": true,
@@ -5239,6 +5264,198 @@
       "description": "衣服洗完還有怪味，多半是晾太慢、洗衣機槽髒、洗劑放太多殘留，或合成纖維卡住皮脂。先縮短晾乾時間、清洗衣機、減少洗劑；洗標允許時可用氧系漂白劑浸泡。台中市全區免費收送、沒有最低消費。",
       "url": "https://sixiangjialaundry.com/guides/clothes-lingering-odor.html",
       "lastmod": "2026-12-03"
+    },
+    {
+      "slug": "padded-vest-how-to-wash",
+      "category": "guide",
+      "title": "鋪棉背心怎麼洗？先跟羽絨背心分開，袖窿與填充要分開看｜私享家洗衣店",
+      "description": "鋪棉背心沒有袖子，填充是化纖棉片不是羽絨。先看洗標；寫只能乾洗的，只能乾洗。不能烘乾的，送洗用店內除溼技術快速乾燥。厚外套 $180 是有袖外套的水洗參考價，背心對不上，看過實品再報價。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/padded-vest-how-to-wash.html",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "slug": "dryer-heat-dye-transfer",
+      "category": "guide",
+      "title": "烘衣服會染色嗎？濕衣服混在一起烘，熱會把顏色定住｜私享家洗衣店",
+      "description": "烘衣機不會憑空染色。深色和淺色還是濕的、放在同一個烘筒裡滾，染料才會轉移，熱再把顏色定住。已經染到的不要再烘、不要熨，只能淡化。一律先看洗標，照洗標做。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/dryer-heat-dye-transfer.html",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "slug": "shoe-inner-lining-peel",
+      "category": "guide",
+      "title": "鞋子內裡脫皮怎麼辦？內裡掉屑、後跟磨破、鞋面脫皮要分開｜私享家洗衣店",
+      "description": "鞋子內裡整片掀起、掉屑，是內裡塗層老化，不是後跟磨出洞，也不是鞋面外側脫皮。清潔帶得走鬆掉的屑和髒，黏不回已經掀起的膜。一般運動鞋 $250 起，參考價，看過實品再報價。洗鞋 5～7 天。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/shoe-inner-lining-peel.html",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "slug": "leather-jacket-peel-vs-crack",
+      "category": "guide",
+      "title": "皮衣脫皮怎麼辦？先分真皮摺裂和合成皮掉屑｜私享家洗衣店",
+      "description": "皮衣脫皮先分：手肘一道橫裂、皮還連著，多半是真皮彎折；表面起泡、一搓就掉粉，多半是合成皮。兩種都不是刷掉的髒。對得上厚外套的，水洗參考價 $180，參考價，看過實品再報價。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/leather-jacket-peel-vs-crack.html",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "slug": "postpartum-garment-wash",
+      "category": "guide",
+      "title": "月子服怎麼洗？血漬用冷水，奶漬不要先加熱｜私享家洗衣店",
+      "description": "月子服先看洗標。血漬用冷水，奶漬也先用冷水，不要先烘、先熨。洗標寫只能乾洗的，只能乾洗。月子服沒有公開單價，看過實品再報價。衣物約 7 天。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/postpartum-garment-wash.html",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "slug": "leather-jacket-fold-or-hang",
+      "category": "guide",
+      "title": "皮衣可以折嗎？長期對折會留下摺線，改用寬肩衣架吊掛｜私享家洗衣店",
+      "description": "皮衣可以短期摺一下帶走，不要整季對折壓在箱底。摺線會留在手肘和下擺。用寬肩衣架吊掛，不要套不透氣塑膠袋。清潔不能把深摺線消掉。看過實品再報價。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/leather-jacket-fold-or-hang.html",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "slug": "wool-garment-sun-dry",
+      "category": "guide",
+      "title": "羊毛衣可以曬太陽嗎？毛衣與羊毛外套不要烈日直曬｜私享家洗衣店",
+      "description": "羊毛衣、羊毛毛衣、羊毛外套不要烈日直曬，也不要高溫烘。洗標寫只能乾洗的，只能乾洗。不能烘乾的，送洗用店內除溼技術快速乾燥。長大衣 $300、厚外套 $180，參考價，看過實品再報價。這份不談羊毛被。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/wool-garment-sun-dry.html",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "slug": "synthetic-leather-sticky-before-peel",
+      "category": "guide",
+      "title": "合成皮黏黏的怎麼辦？摸起來黏、還沒掉屑時先停手｜私享家洗衣店",
+      "description": "合成皮或邊油摸起來黏、發軟，多半是表面樹脂在變化，不是一層灰。不要用酒精或去光水硬擦。清潔處理得了浮塵，黏不回已經發黏的膜。一般包 $600、厚外套 $180，參考價，看過實品再報價。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/synthetic-leather-sticky-before-peel.html",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "slug": "leather-jacket-routine-care",
+      "category": "guide",
+      "title": "皮衣保養怎麼做？先別自己上油，發霉、摺裂、掉屑分開看｜私享家洗衣店",
+      "description": "皮衣保養不是先抹油。先分發霉、手肘摺裂和合成皮掉屑。清潔處理表面的髒；深摺和已經掉下的膜不會因為清洗消失。看過實品再報價。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/leather-jacket-routine-care.html",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "slug": "curry-oil-hotpot-stain-clothes",
+      "category": "guide",
+      "title": "衣服沾到咖哩與火鍋辣油怎麼洗？急救禁忌與棉T $70 外套 $150 參考價｜私享家洗衣店",
+      "description": "衣服沾到咖哩薑黃或麻辣鍋紅油怎麼辦？千萬別直接沖熱水搓揉或丟進烘衣機，高溫會把色素與油脂鎖進纖維。先用乾紙巾輕按吸走浮油並保持陰涼送評估。棉T $70、襯衫 $70、毛衣 $150、薄外套 $150（水洗參考價，乾洗、柔洗另計，看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/curry-oil-hotpot-stain-clothes.html",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "slug": "red-wine-soy-sauce-stain-clothes",
+      "category": "guide",
+      "title": "衣服沾到紅酒與醬油怎麼洗？冷水步驟與洋裝 $180 襯衫 $70 參考價｜私享家洗衣店",
+      "description": "喝紅酒、吃日料沾到醬油或番茄醬在白襯衫與長洋裝上怎麼處理？先用乾布輕吸並改以冷水輕沖背面，切忌直接用熱水或高鹼肥皂猛搓以免單寧色素定色發紫。棉T $70、襯衫 $70、長洋裝 $180（水洗參考價，乾洗、柔洗另計，看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/red-wine-soy-sauce-stain-clothes.html",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "slug": "makeup-foundation-lipstick-on-collar",
+      "category": "guide",
+      "title": "衣領沾到粉底液口紅防曬怎麼洗？襯衫 $70 羽絨外套 $280 參考價｜私享家洗衣店",
+      "description": "冬天高領毛衣、羽絨外套領圍或白襯衫沾到粉底液、口紅與抗水防曬乳怎麼清？先看洗標，防曬乳含金屬微粒遇氯漂反而易轉紅褐斑，拿卸妝油猛塗羽絨領圍也易留擴散油暈。襯衫 $70、精品襯衫 $100、羽絨外套 $280（水洗參考價，乾洗、柔洗另計，看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/makeup-foundation-lipstick-on-collar.html",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "slug": "sweat-yellow-underarm-shirt-fix",
+      "category": "guide",
+      "title": "白衣服腋下發黃怎麼辦？汗漬氧化原因與棉T $70 襯衫 $70 參考價｜私享家洗衣店",
+      "description": "白色或淺色棉T、襯衫穿一季後腋下就整片變硬發黃還洗不淡？主因是皮脂汗酸結合止汗劑鋁鹽經過時間與高溫氧化，咬入棉纖維後難以靠一般洗衣精帶走。說明當週清洗預防與陳年黃斑淡化界線，棉T $70、襯衫 $70、精品襯衫 $100（水洗參考價，乾洗、柔洗另計，看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/sweat-yellow-underarm-shirt-fix.html",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "slug": "bleach-orange-stain-clothes-fix",
+      "category": "guide",
+      "title": "漂白水沾到深色衣服變橘紅還能救嗎？脫色原因與送洗界線｜私享家洗衣店",
+      "description": "打掃浴室或洗衣時不小心把氯系漂白水噴到黑褲、深藍上衣或外套，布面瞬間變出一塊橘紅或白斑怎麼辦？因為這是染料被氧化破壞的「真實掉色（脫色）」而非附著髒污，一般清洗無法變回原色。說明當下止損沖水步驟，以及清潔與補色修繕的界線。棉T $70、牛仔褲 $80、厚外套 $180（參考價，看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/bleach-orange-stain-clothes-fix.html",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "slug": "white-canvas-shoes-yellowing-tissue-hack",
+      "category": "guide",
+      "title": "淺色帆布鞋洗完發黃怎麼辦？衛生紙包鞋原理與洗鞋 $250 起參考價｜私享家洗衣店",
+      "description": "米白或白色系帆布鞋自己刷完曬乾反而冒出一大圈噁心黃斑？關鍵在帆布厚實吸滿剩餘洗劑與髒水後，日曬加速把髒東西拉到表面蒸發定黃。說明衛生紙包鞋到底防哪種黃、洗不淺的膠邊氧化該怎麼分辨，一般運動鞋 $250、休閒鞋 $350、童鞋 $150（水洗參考價，看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/white-canvas-shoes-yellowing-tissue-hack.html",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "slug": "washing-machine-lint-tissue-on-dark-clothes",
+      "category": "guide",
+      "title": "衛生紙丟進洗衣機沾滿深色衣服怎麼清？退屑步驟與棉T $70 外套 $150 參考價｜私享家洗衣店",
+      "description": "忘了掏口袋就把整包衛生紙跟深色衣服、帽T、薄外套一起丟進洗衣機，打開全是滿天飛的白紙屑怎麼辦？千萬別立刻急著用手狂搓或重洗同一桶，教你在濕狀態與低擾動條件下利用靜電與潤滑原理清屑，以及交專業整理參考價。棉T $70、帽T $80、薄外套 $150（水洗參考價，看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/washing-machine-lint-tissue-on-dark-clothes.html",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "slug": "jeans-first-wash-salt-vinegar-myth",
+      "category": "guide",
+      "title": "新牛仔褲泡鹽水或白醋真的能固色嗎？防掉色實務與牛仔褲 $80 參考價｜私享家洗衣店",
+      "description": "網路傳說新牛仔褲剛入手泡鹽水或白醋浸泡兩小時就不會再掉色是真的嗎？其實高濃鹽醋對現代化工合成靛藍染料幾乎沒有真正「定色鎖死」作用，過度長時間浸泡甚至讓金屬卯釘或皮標褪色變質。教您實際測試落色程度、防染到球鞋包包重點，牛仔褲 $80、精品牛仔褲 $110（水洗參考價，看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/jeans-first-wash-salt-vinegar-myth.html",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "slug": "hoodie-fleece-lining-shedding-wash",
+      "category": "guide",
+      "title": "刷毛帽T一直掉毛黏內衣怎麼洗？起球防掉絨指南與帽T $80 參考價｜私享家洗衣店",
+      "description": "冬天穿內刷毛帽T或大學T一脫下來裡面黑色內搭衣黏滿一層毛絮？新帽T出廠剪裁殘留與洗後刷毛脆斷起球都會導致瘋狂掉毛。教您如何反面低轉速清洗、避開與易沾毛面料混洗及重疊晾曬注意，帽T $80、精品帽T $120（水洗參考價，乾洗、柔洗另計，看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/hoodie-fleece-lining-shedding-wash.html",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "slug": "pillow-yellow-sweat-wash-or-replace",
+      "category": "guide",
+      "title": "枕頭發黃可以丟洗衣機洗嗎？乳膠記憶棉禁忌與枕套 $30 保潔墊 $120 參考價｜私享家洗衣店",
+      "description": "拆下枕套發現裡面枕頭芯整片黃褐色地圖印還飄頭皮油味，可以整顆丟進洗衣機洗嗎？先看裡面是乳膠、記憶棉、羽毛還是化纖棉，水洗錯了整顆碎爛！同時誠實說明枕頭發黃成果只談淡化與減少氣味負擔，不承諾恢復淨白。枕套 $30、保潔墊 $120（水洗參考價，乾洗、柔洗另計，看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/pillow-yellow-sweat-wash-or-replace.html",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "slug": "tencel-bedding-washing-pilling-guide",
+      "category": "guide",
+      "title": "天絲床包怎麼洗不起毛球？柔洗重點與床組四件套 $300 參考價｜私享家洗衣店",
+      "description": "涼滑親膚的萊賽爾天絲床包組，洗沒兩次就整片起細毛球、邊角抽縮甚至摸起來硬梆梆不滑順？天絲濕潤時纖維強度降低、極怕高溫水、大扭力摩擦、衣物柔軟精封孔與烈日烘乾。床單被套薄 $150、厚 $180、床組四件套 $300（水洗參考價，天絲柔洗另計，看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/tencel-bedding-washing-pilling-guide.html",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "slug": "down-jacket-oil-stain-spot-clean",
+      "category": "guide",
+      "title": "羽絨外套沾油漬怎麼清才不留水圈？先看洗標與羽絨外套 $280 參考價｜私享家洗衣店",
+      "description": "淺色羽絨外套吃飯沾到一滴油漬，自己拿酒精濕紙巾一擦結果旁邊乾出一整圈明顯的水痕環怎麼辦？羽絨外套清洗一定得先看洗標，判斷高密度尼龍表布是否帶防潑塗層、或拼皮拼接不可乾洗。羽絨背心 $200、羽絨外套 $280（水洗參考價，乾洗、柔洗另計，看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/down-jacket-oil-stain-spot-clean.html",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "slug": "cashmere-wool-scarf-wash-shrink-guide",
+      "category": "guide",
+      "title": "羊絨與喀什米爾圍巾可以水洗嗎？防縮水重點與圍巾 $80 精品圍巾 $110 參考價｜私享家洗衣店",
+      "description": "昂貴的純羊毛、喀什米爾（Cashmere）羊絨圍巾或精品披肩沾到粉底跟吃火鍋味道可以自己泡水手洗嗎？羊毛鱗片遇水攪動極易收縮氈化，流蘇也極易打結變硬。說明安全乾洗與低擾動保養原則，圍巾 $80、精品圍巾 $110（水洗參考價，純羊絨乾洗、柔洗另計，看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/cashmere-wool-scarf-wash-shrink-guide.html",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "slug": "cat-dog-urine-on-duvet-mattress-pad",
+      "category": "guide",
+      "title": "貓尿狗尿沾到棉被與保潔墊怎麼洗？急救步驟與保潔墊 $120 棉被 $350 起參考價｜私享家洗衣店",
+      "description": "貓咪或狗狗在棉被、毛毯、保潔墊或羽絨被上亂尿尿怎麼辦？當下嚴禁直接拿熱水沖或高溫烘乾，高溫會把尿液尿酸蛋白分子直接鎖死定味！先吸乾水分、視材質分流評估，並誠實說明深滲動物尿漬氣味只能極力減輕、不做絕對去味承諾。保潔墊 $120、毛毯單人 $200、棉被單人 $350、雙人 $500、羽絨被 $600（水洗參考價，特污另計，看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/cat-dog-urine-on-duvet-mattress-pad.html",
+      "lastmod": "2026-12-04"
+    },
+    {
+      "slug": "taichung-plush-doll-cleaning-comparison",
+      "category": "guide",
+      "title": "台中哪裡可以洗絨毛娃娃？手洗護五官流程與免低消免費收送｜私享家洗衣店",
+      "description": "在台中想找可靠的地方洗陪伴多年的紀念泰迪熊、巨大抱枕娃娃或有音樂機芯的玩偶嗎？千萬別貪快直接丟洗衣機甩到眼睛刮花、棉芯硬結成塊。比較家裡洗、投幣機洗與專業護五官手洗四大關鍵差異，拍照片附水瓶比例尺即可報價（看過實品再報價），一隻也能台中免費收送。",
+      "url": "https://sixiangjialaundry.com/guides/taichung-plush-doll-cleaning-comparison.html",
+      "lastmod": "2026-12-04"
     }
   ],
   "content_contract": {
