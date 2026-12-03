@@ -10,6 +10,7 @@ from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
 
 SITE = "https://sixiangjialaundry.com/"
+MIN_INDEXABLE_CHARS = 1200
 LOCAL = dt.timezone(dt.timedelta(hours=8))
 LABEL = {"facebook":"Facebook", "instagram":"Instagram", "youtube":"YouTube"}
 HOSTS = {"facebook":{"www.facebook.com","facebook.com"}, "instagram":{"www.instagram.com","instagram.com"}, "youtube":{"www.youtube.com"}}
@@ -70,9 +71,10 @@ def page(rec,body,sources):
         if re.fullmatch(r"https://(?:www\.)?instagram\.com/(?:p|reel)/[A-Za-z0-9_-]+/?",ig):
             media=f'<iframe class="photo" loading="lazy" src="{escape(ig.rstrip("/")+"/embed/")}" title="Instagram 原文與配圖"></iframe>'
     paragraphs="\n".join("<p>"+escape(p.strip()).replace("\n","<br>")+"</p>" for p in re.split(r"\n\s*\n",body) if p.strip())
+    robots="index,follow,max-image-preview:large" if len(body.strip())>=MIN_INDEXABLE_CHARS else "noindex,follow"
     return f'''<!doctype html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{escape(title)}｜洗護紀錄</title><link rel="canonical" href="{url}"><meta name="robots" content="index,follow,max-image-preview:large">
+<title>{escape(title)}｜洗護紀錄</title><link rel="canonical" href="{url}"><meta name="robots" content="{robots}">
 <meta name="description" content="{escape(desc)}"><meta property="og:type" content="article"><meta property="og:url" content="{url}">
 <meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}">{meta_image}
 <script type="application/ld+json">{scripts}</script><style>
@@ -139,13 +141,24 @@ def render(root):
     raw=splice_managed(raw,"journal-social-start","journal-social-end","<item>","\n"+"\n".join(items)+"\n")
     ET.fromstring(raw)
     rss.write_text(raw,encoding="utf-8")
+    thin_urls={p["article_url"] for p in posts if len(bodies[p["article_url"]].strip())<MIN_INDEXABLE_CHARS}
+    thick_posts=[p for p in posts if p["article_url"] not in thin_urls]
     for path in ("sitemap.xml","ai-sitemap.xml"):
         xml=root/path
         raw=xml.read_text(encoding="utf-8")
+        if thin_urls:
+            raw=re.sub(
+                r"[ \t]*<url>\s*<loc>([^<]+)</loc>.*?</url>\r?\n?",
+                lambda m:"" if m.group(1).strip() in thin_urls else m.group(0),
+                raw,
+                flags=re.S,
+            )
         known={e.text for e in ET.fromstring(raw).iter() if e.tag.split("}")[-1]=="loc"}
-        lines=[f'<url><loc>{p["article_url"]}</loc><lastmod>{p["date"]}</lastmod></url>' for p in posts if p["article_url"] not in known]
+        lines=[f'<url><loc>{p["article_url"]}</loc><lastmod>{p["date"]}</lastmod></url>' for p in thick_posts if p["article_url"] not in known]
         if lines:
-            xml.write_text(raw.replace("</urlset>","\n".join(lines)+"\n</urlset>"),encoding="utf-8")
+            raw=raw.replace("</urlset>","\n".join(lines)+"\n</urlset>")
+        ET.fromstring(raw)
+        xml.write_text(raw,encoding="utf-8")
     archive=root/"posts/index.html"
     raw=archive.read_text(encoding="utf-8")
     cards="".join(f'<article class="card article-card"><div class="article-meta">{p["date"]}　{p["time"]}</div><h3><a href="/{p["article_path"]}">{escape(p["title"])}</a></h3></article>' for p in reversed(posts))

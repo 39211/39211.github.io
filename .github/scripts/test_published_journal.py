@@ -37,3 +37,12 @@ class PublishedJournalTests(unittest.TestCase):
         once = put(original,"<item>new</item>")
         self.assertEqual(put(once,"<item>new</item>"),once)
         self.assertEqual(put(once,"<item>edited</item>").count("<item>"),2)
+
+    def test_thin_post_gets_noindex_and_thick_post_gets_index(self):
+        row = source()
+        record, body = article(row)
+        thin_html = page(record, body, row["sources"])
+        self.assertIn('<meta name="robots" content="noindex,follow">', thin_html)
+        thick_body = "這是深度衣物與鞋包洗護檢查紀錄，包含材質分類與安全界線。" * 45
+        thick_html = page(record, thick_body, row["sources"])
+        self.assertIn('<meta name="robots" content="index,follow,max-image-preview:large">', thick_html)
