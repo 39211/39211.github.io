@@ -188,9 +188,7 @@
       "public_image_url": "https://sixiangjialaundry.com/assets/2026-08-31/slot-03.png",
       "status": "pending",
       "format": "reel",
-      "video_prompt": "Animate the supplied image while preserving its exact composition, object placement, materials, lighting direction and colour temperature. One restrained continuous action only: an extremely gentle push-in with slight natural handheld shake, as if held by a person. Do not clean, repair, alter or transform the object. Do not add or remove anything. Do not add people, readable text, captions or logos. Audio near-silent with only faint room tone. Natural restrained motion, stable first and final frames.",
-      "local_video_path": "docs/assets/2026-08-31/slot-03.mp4",
-      "public_video_url": "https://sixiangjialaundry.com/assets/2026-08-31/slot-03.mp4"
+      "video_prompt": "Animate the supplied image while preserving its exact composition, object placement, materials, lighting direction and colour temperature. One restrained continuous action only: an extremely gentle push-in with slight natural handheld shake, as if held by a person. Do not clean, repair, alter or transform the object. Do not add or remove anything. Do not add people, readable text, captions or logos. Audio near-silent with only faint room tone. Natural restrained motion, stable first and final frames."
     }
   ],
   "written_by": "contentPlan.writeDailyContent",
