@@ -1,7 +1,7 @@
 {
   "schema_version": "2026-07-02",
   "standard_level": "standard",
-  "generated_at": "2026-12-05T03:00:00.000Z",
+  "generated_at": "2026-12-05T14:30:00.000Z",
   "website": {
     "name": "私享家洗衣店",
     "business_name": "私享家洗衣店",
@@ -2051,8 +2051,8 @@
     {
       "slug": "nantun-laundry-pickup",
       "category": "local",
-      "title": "南屯洗衣店到府收送｜衣服、厚被與洗鞋免費收送、沒有最低消費｜私享家洗衣店",
-      "description": "找南屯洗衣店收送？南屯無門市，由西屯青海路二段365號門市專車收送。襯衫 $70、西裝 $220、一般運動鞋 $250（水洗參考價，乾洗、柔洗另計，看過實品再報價），大樓管理室或住家皆可交接，免費收送、沒有最低消費。",
+      "title": "台中南屯洗衣店到府收送｜衣服、洗鞋 $250、棉被 $350 起免費收送無低消｜私享家洗衣店",
+      "description": "找台中南屯洗衣店或到府收送？南屯無門市，由西屯青海路二段365號專車收送，住宅與大樓管理室皆可交接。襯衫 $70、羽絨外套 $280、一般運動鞋 $250、棉被單人 $350（水洗參考價，乾洗柔洗另計，看過實品再報價），免費收送、沒有最低消費。",
       "url": "https://sixiangjialaundry.com/local/nantun-laundry-pickup.html",
       "keywords": [
         "南屯洗衣",
@@ -2066,7 +2066,7 @@
       "linked_service": "台中洗衣收送",
       "faq_count": 4,
       "step_count": 4,
-      "lastmod": "2026-10-14"
+      "lastmod": "2026-12-05"
     },
     {
       "slug": "north-district-laundry-pickup",
@@ -2253,8 +2253,8 @@
     {
       "slug": "bag-color-transfer",
       "category": "guide",
-      "title": "包包染色、色移，怎麼分髒污和掉色？｜私享家洗衣店",
-      "description": "包包被深色衣物染色或自己掉色怎麼辦？先分外來浮色和材質掉色：浮色較能評估，已滲入或塗層磨薄只能淡化，不保證回到原色。先拍整包、色塊近照與來源衣物。私享家洗衣店（台中西屯）。",
+      "title": "包包被衣服染色怎麼辦？牛仔褲色移與皮革掉色判斷、勿亂擦酒精｜私享家洗衣店",
+      "description": "淺色包包被牛仔褲或深色大衣染色色移怎麼處理？先分外來浮色與表層掉色，切勿拿酒精、卸妝水硬搓以免刮傷塗層；先拍整包與染處近照評估。背包 $500、一般包 $600、皮包包 $1000（水洗參考價，特殊污漬另計，看過實品再報價）。",
       "url": "https://sixiangjialaundry.com/guides/bag-color-transfer.html",
       "keywords": [
         "包包掉色",
@@ -2266,7 +2266,7 @@
       "linked_service": "鞋包清潔",
       "faq_count": 3,
       "step_count": 4,
-      "lastmod": "2026-08-30"
+      "lastmod": "2026-12-05"
     },
     {
       "slug": "bag-ink-marks",
@@ -2796,10 +2796,10 @@
     {
       "slug": "down-clump-after-wash",
       "category": "guide",
-      "title": "羽絨結塊怎麼判斷｜潮濕壓扁先分｜私享家洗衣",
-      "description": "羽絨洗後或受潮後結塊，先分潮濕硬塊、乾燥壓扁與填充流失，再看外層有沒有塗層鼓起或貼條翹起。摸起來涼、有潮氣時先別自行高溫烘；車縫跑絨也不能靠拍打補回，可傳結塊與車線近照，結果依材質與損況而定。",
+      "title": "羽絨外套洗完結塊怎麼辦？先看洗標分潮濕硬塊與拍蓬補救步驟｜私享家洗衣店",
+      "description": "羽絨外套洗後結塊變扁怎麼救？先看洗標，再分潮濕硬塊、乾燥壓扁與車縫跑絨；內層仍潮時切勿直接高溫硬烘以免傷塗層。羽絨外套 $280、羽絨背心 $200（水洗參考價，乾洗與特污另計，看過實品再報價），免費收送、沒有最低消費。",
       "url": "https://sixiangjialaundry.com/guides/down-clump-after-wash.html",
-      "lastmod": "2026-10-15"
+      "lastmod": "2026-12-05"
     },
     {
       "slug": "knit-shoe-cleaning",
@@ -2924,18 +2924,18 @@
     {
       "slug": "dry-cleaning-explained",
       "category": "guide",
-      "title": "乾洗是什麼？乾洗原理真的是乾的嗎？從洗標判斷乾洗或水洗｜私享家洗衣店",
-      "description": "乾洗原理不是乾洗不沾液體，而是以有機溶劑代替水來溶解油脂，減少羊毛、蠶絲與西裝墊肩縮水變形；但汗漬屬水溶性，仍需先看洗標與污漬評估。私享家洗衣店（台中西屯青海路二段365號），免費收送、沒有最低消費，看過實品再報價。",
+      "title": "乾洗是什麼？跟水洗差在哪？乾洗原理、適用布料與 $70–$300 參考價｜私享家洗衣店",
+      "description": "乾洗真的沒用到液體嗎？一次看懂乾洗有機溶劑原理、為何羊毛大衣與西裝怕水洗縮水，以及汗漬為何仍要評估水洗或濕洗。襯衫 $70、短大衣 $200、長大衣 $300（水洗參考價，乾洗另計，看過實品再報價），免費收送、沒有最低消費。",
       "url": "https://sixiangjialaundry.com/guides/dry-cleaning-explained.html",
-      "lastmod": "2026-10-15"
+      "lastmod": "2026-12-05"
     },
     {
       "slug": "clothing-dye-transfer",
       "category": "guide",
-      "title": "衣服被染色｜洗衣串色判斷｜私享家洗衣店",
-      "description": "衣服被染色先分混洗沾色與原布掉色，留照片和處理紀錄，不要再加熱或疊加藥劑。不做重新染色或改色，不保證恢復原色或變全新。",
+      "title": "衣服被染色怎麼辦？洗衣串色與掉色急救判斷，先別烘乾加熱｜私享家洗衣店",
+      "description": "白衣或淺色衣服洗完被深色串色染色怎麼救？先分辨混洗沾色與原布掉色，千萬別烘乾或疊加多種藥劑把色素鎖死，拍近照與來源衣物傳 LINE @454foyks 評估（襯衫 $70 水洗參考價，特污處理另計，看過實品再報價）。免費收送、沒有最低消費。",
       "url": "https://sixiangjialaundry.com/guides/clothing-dye-transfer.html",
-      "lastmod": "2026-10-06"
+      "lastmod": "2026-12-05"
     },
     {
       "slug": "velvet-shoe-cleaning",
@@ -3500,18 +3500,18 @@
     {
       "slug": "wool-duvet-washing",
       "category": "guide",
-      "title": "羊毛被可以水洗嗎？可以烘乾或曬太陽嗎｜羊毛被 $800 參考價｜私享家洗衣店",
-      "description": "羊毛被可以水洗、可以烘乾或曬太陽嗎？先看洗標：羊毛被遇熱水、高溫烘乾或烈日直曬容易縮絨變硬；價目表上羊毛被 $800 是水洗參考價，羊毛被基本上只能乾洗，乾洗另計，看過實品再報價。私享家洗衣店（台中西屯），免費收送、沒有最低消費。",
+      "title": "羊毛被可以水洗、烘乾或曬太陽嗎？防縮絨變硬判斷與 $800 參考價｜私享家洗衣店",
+      "description": "羊毛被可以水洗、烘乾或曬太陽嗎？先看洗標：羊毛遇熱水、高溫烘乾或烈日直曬容易縮絨變硬。價目表羊毛被 $800 為水洗參考價，純羊毛被多須改走乾洗（乾洗另計，看過實品再報價）。私享家洗衣店（台中西屯）免費收送、沒有最低消費。",
       "url": "https://sixiangjialaundry.com/guides/wool-duvet-washing.html",
-      "lastmod": "2026-11-02"
+      "lastmod": "2026-12-05"
     },
     {
       "slug": "down-duvet-washing",
       "category": "guide",
-      "title": "羽絨被可以水洗嗎？多久洗一次、能曬太陽嗎｜台中私享家洗衣店",
-      "description": "羽絨被可以水洗嗎？先看洗標與尺寸：吸水後很重、羽絨容易結團、中間層慢乾；雙人或洗不動的建議送洗。私享家洗衣店（台中西屯）羽絨被水洗參考價 $600。參考價，看過實品再報價。",
+      "title": "羽絨被可以水洗或丟洗衣機嗎？洗標、烘乾與 $600 送洗參考價｜私享家洗衣店",
+      "description": "羽絨被可以丟家用洗衣機洗或曬太陽嗎？先看洗標與洗衣機公斤數：雙人羽絨被吸水後極重，易結團、內層慢乾發臭且高溫烈曬傷羽絨油脂。私享家洗衣店羽絨被 $600（水洗參考價，乾洗柔洗另計，看過實品再報價），台中免費收送、沒有最低消費。",
       "url": "https://sixiangjialaundry.com/guides/down-duvet-washing.html",
-      "lastmod": "2026-11-02"
+      "lastmod": "2026-12-05"
     },
     {
       "slug": "blanket-washing",
@@ -5725,6 +5725,278 @@
         "台中洗棉被價格"
       ],
       "local_intent": "全台滾筒直立洗衣機知識與大件風險／台中收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "washer-capacity-and-laundry-price-calculator",
+      "category": "guide",
+      "title": "棉被洗衣機公斤數對照與送洗價目試算計算器｜可不可洗與參考價即時查｜私享家洗衣店",
+      "description": "雙人棉被、羽絨被、羊毛被或毛毯要幾公斤洗衣機才洗得動？切換直立式／滾筒機型與公斤數立即測裝載空間，並可勾選衣物、鞋包、棉被品項即時算出水洗參考小計與一鍵複製清單傳 LINE @454foyks（參考價，看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/washer-capacity-and-laundry-price-calculator.html",
+      "keywords": [
+        "洗衣機公斤數棉被對照",
+        "羽絨被幾公斤洗衣機",
+        "台中洗衣價目試算",
+        "洗衣價格計算器"
+      ],
+      "local_intent": "全台洗衣機公斤數棉被容量對照／台中免費收送公開價目試算器",
+      "faq_count": 3,
+      "step_count": 0,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "washing-machine-tub-clean-black-flakes",
+      "category": "guide",
+      "title": "洗衣機洗出像海苔一樣的黑屑怎麼辦？槽洗淨頻率與殘渣原因｜私享家洗衣店",
+      "description": "洗完白襯衫跟床包卻黏滿像海苔一樣的黑色片狀碎屑？主因是內外桶夾層長期累積洗劑皂垢、柔軟精與棉絮霉膜！說明直立式與滾筒槽洗淨差異、過碳酸鈉使用時機與棉被 $350 起送洗選項。",
+      "url": "https://sixiangjialaundry.com/guides/washing-machine-tub-clean-black-flakes.html",
+      "keywords": [
+        "洗衣機海苔",
+        "洗衣機黑屑",
+        "洗衣機槽洗淨頻率",
+        "洗衣機洗出黑黑的"
+      ],
+      "local_intent": "全台洗衣槽海苔黑屑知識／台中送洗收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "laundry-detergent-liquid-pod-powder-guide",
+      "category": "guide",
+      "title": "洗衣精、洗衣球、洗衣粉差在哪？冷水溶解、機能衣殘留與洗劑選擇｜私享家洗衣店",
+      "description": "濃縮洗衣精、三合一洗衣球與傳統洗衣粉到底選哪種比較好？破解低溫快洗洗衣球外膜不溶、洗粉結塊咬深色衣，以及運動機能衣忌含柔軟成分配方關鍵！",
+      "url": "https://sixiangjialaundry.com/guides/laundry-detergent-liquid-pod-powder-guide.html",
+      "keywords": [
+        "洗衣精洗衣球差別",
+        "洗衣球融化不完全",
+        "洗衣粉白痕",
+        "機能衣洗劑選擇"
+      ],
+      "local_intent": "全台洗衣精洗衣球選擇知識／台中專業送洗",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "citric-acid-bleach-baking-soda-laundry-danger",
+      "category": "guide",
+      "title": "小蘇打、檸檬酸、雙氧水與氯系漂白水混用禁忌｜化學反應與褪色風險｜私享家洗衣店",
+      "description": "想幫衣服去污增白卻把小蘇打、檸檬酸、洗潔精或氯系漂白水通通倒在一起泡？不僅酸鹼中和失效，把氯系漂白水混到檸檬酸或氨類洗劑更會當場產生刺激性有毒氯氣！完整整理安全界線。",
+      "url": "https://sixiangjialaundry.com/guides/citric-acid-bleach-baking-soda-laundry-danger.html",
+      "keywords": [
+        "漂白水檸檬酸",
+        "小蘇打檸檬酸洗衣",
+        "過碳酸鈉可以加漂白水嗎",
+        "洗劑混用中毒"
+      ],
+      "local_intent": "全台居家洗劑安全禁忌／台中專業洗衣諮詢",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "allergy-bedding-hot-water-wash-guide",
+      "category": "guide",
+      "title": "換季過敏床包枕套要洗幾度？60℃ 熱水上限與不能燙洗的材質對照｜私享家洗衣店",
+      "description": "鼻子過敏想幫全家床包、棉被跟保潔墊用高溫水煮洗？純棉床單可適度熱水整理，但天絲萊賽爾、純羊毛被、羽絨被、蠶絲被與防潑透氣層保潔墊一碰 60℃ 熱水就縮水脆化！看懂材質溫控對照與 $30 起參考價。",
+      "url": "https://sixiangjialaundry.com/guides/allergy-bedding-hot-water-wash-guide.html",
+      "keywords": [
+        "床包幾度熱水洗",
+        "過敏床單清洗溫度",
+        "天絲可以熱水洗嗎",
+        "保潔墊高溫脆化"
+      ],
+      "local_intent": "全台過敏寢具洗護溫度指南／台中免費收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "clothes-static-electricity-pilling-guide",
+      "category": "guide",
+      "title": "冬天毛衣衣服一直噼啪靜電又狂起毛球怎麼辦？從洗法、材質與除毛球刀挑選整理｜私享家洗衣店",
+      "description": "一到乾冷冬天脫毛衣就閃火花電到手痛，腋下跟袖口還滾滿一顆顆大毛球？破解化學纖維與動物毛料摩擦起電與起毛球原理、何時別靠柔軟精解決，以及電動除毛球機修剪禁忌與毛衣 $150 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/clothes-static-electricity-pilling-guide.html",
+      "keywords": [
+        "衣服靜電怎麼辦",
+        "毛衣起毛球怎麼清",
+        "冬天脫衣服噼啪靜電",
+        "大衣毛球修剪禁忌"
+      ],
+      "local_intent": "全台毛衣靜電毛球處理指南／台中冬衣送洗",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "yoga-pants-swimwear-spandex-wash-guide",
+      "category": "guide",
+      "title": "瑜珈褲、壓力褲、泳衣怎麼洗才不會鬆掉泛白？彈性纖維忌熱烘與柔軟精禁忌｜私享家洗衣店",
+      "description": "高價瑜珈褲穿不到半年褲腳鬆垮無彈性、深色泳衣背帶居然長出一根根白色細小橡膠絲？氨綸（Spandex／Lycra）最怕高溫熱烘、氯系漂白跟柔軟精堵塞排汗孔！完整洗護整理。",
+      "url": "https://sixiangjialaundry.com/guides/yoga-pants-swimwear-spandex-wash-guide.html",
+      "keywords": [
+        "瑜珈褲怎麼洗才不會鬆",
+        "泳衣清洗忌柔軟精",
+        "萊卡彈力褲起毛白印",
+        "壓力褲烘乾風險"
+      ],
+      "local_intent": "全台瑜珈褲泳衣彈力衣洗護／台中運動外套收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "sunscreen-yellow-stain-on-white-clothes",
+      "category": "guide",
+      "title": "防曬乳沾到白衣服領口變黃、擦漂白水竟變粉紅色怎麼辦？｜私享家洗衣店",
+      "description": "夏天塗完防曬乳袖口與白襯衫脖子發黃，拿漂白水一泡當場變成奇異粉橘色或亮粉紅？因為防曬劑內常見「阿伏苯宗（Avobenzone）」與礦物質遇鐵及氯漂白起化學呈色反應！說明急救邊界與襯衫 $70 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/sunscreen-yellow-stain-on-white-clothes.html",
+      "keywords": [
+        "防曬乳沾到衣服變粉紅",
+        "白衣服防曬油發黃",
+        "阿伏苯宗衣服變色",
+        "白襯衫領口黃"
+      ],
+      "local_intent": "全台防曬乳衣服泛黃變紅處理／台中襯衫送洗",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "correction-fluid-motor-oil-stamp-ink-stain",
+      "category": "guide",
+      "title": "衣服沾到立可白（修正液）、印泥或機油黑油怎麼辦？｜溶劑禁忌與參考價｜私享家洗衣店",
+      "description": "開學或上班把立可白甩滿西裝褲、蓋章印泥染紅袖口、還是騎機車褲腳沾上一大撇烏黑鍊條機油？切忌當場拿去漬油跟熱水死命揉進纖維！掌握固著色素油脂止損三件事與長褲 $70 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/correction-fluid-motor-oil-stamp-ink-stain.html",
+      "keywords": [
+        "立可白沾到衣服怎麼洗",
+        "紅印泥沾到襯衫",
+        "機車鏈條黑油洗法",
+        "衣服沾機油怎麼清"
+      ],
+      "local_intent": "全台立可白印泥黑油污漬指南／台中免費收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "closet-mold-humidity-seasonal-storage-guide",
+      "category": "guide",
+      "title": "梅雨濕氣重衣服放衣櫃發霉怎麼預防？防潮盒 vs 除濕機與換季收納前清洗重點｜私享家洗衣店",
+      "description": "台灣濕度一飆高，打開衣櫥總飄出一陣霉味、皮衣包包甚至長滿白綠霉點？揭露為什麼只放一次性防潮盒常來不及、密閉塑膠袋為何反成發霉幫兇，以及換季大衣棉被清洗收納規範。",
+      "url": "https://sixiangjialaundry.com/guides/closet-mold-humidity-seasonal-storage-guide.html",
+      "keywords": [
+        "衣櫃發霉怎麼辦",
+        "換季衣服防潮方法",
+        "防塵塑膠套會發霉嗎",
+        "羽絨被換季收納清洗"
+      ],
+      "local_intent": "全台防潮防霉衣櫃收納知識／台中換季整批收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "tumble-dryer-shrink-wool-ball-sheet-guide",
+      "category": "guide",
+      "title": "烘衣機縮水禁忌有哪些？羊毛烘衣球 vs 烘衣紙差別與絕對不能進烘的 6 類單品｜私享家洗衣店",
+      "description": "自助烘衣機十分鐘馬上熱騰騰取回，卻讓棉T直接變成童裝尺寸、羊毛毛衣縮成硬塊？一次搞懂機器烘乾符號溫控上限、羊毛烘衣球與含蠟烘衣紙怎麼選，以及禁止高溫熱烘的 6 類衣物鞋包。",
+      "url": "https://sixiangjialaundry.com/guides/tumble-dryer-shrink-wool-ball-sheet-guide.html",
+      "keywords": [
+        "不能烘乾的衣服材質",
+        "羊毛烘衣球用途",
+        "烘衣紙柔軟精差別",
+        "毛衣烘乾縮水怎麼辦"
+      ],
+      "local_intent": "全台烘衣機使用縮水規範／台中雨季衣物棉被收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "pet-hair-on-clothes-washing-machine-guide",
+      "category": "guide",
+      "title": "衣服與床單黏滿貓毛、狗毛洗不掉怎麼辦？洗衣前滾除與濾網清理順序｜私享家洗衣店",
+      "description": "養貓養狗最崩潰的不是掉毛在沙發，而是直接丟進洗衣機轉完後，全桶衣服跟黑褲子變得毛茸茸、甚至把排水馬達塞住！學會「先乾除毛／空甩再進水」黃金流程、勿混入高級毛衣原則，與床單被套 $150 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/pet-hair-on-clothes-washing-machine-guide.html",
+      "keywords": [
+        "洗衣機去貓毛狗毛",
+        "衣服沾滿貓毛怎麼洗",
+        "床單粘滿狗毛怎麼辦",
+        "寵物尿被子送洗"
+      ],
+      "local_intent": "全台寵物毛衣物清洗方法／台中寢具保潔墊收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "cigarette-smoke-mothball-odor-clothes-guide",
+      "category": "guide",
+      "title": "衣服上的香菸味、二手菸或老舊樟腦丸味怎麼散味？溶劑乾洗與透風極限｜私享家洗衣店",
+      "description": "接手親友送的二手高級大衣卻被濃厚樟腦丸味薰得頭暈，或搭計程車與出差會議整件西裝大衣染上焦油二手菸？拆解脂溶性焦油與萘／對二氯苯化學氣味附著原理，避免拿香水遮蓋更難聞，並附大衣 $200 起參考價。",
+      "url": "https://sixiangjialaundry.com/guides/cigarette-smoke-mothball-odor-clothes-guide.html",
+      "keywords": [
+        "衣服樟腦丸味怎麼消除",
+        "二手菸味衣服洗不掉",
+        "旗袍老衣櫃味道",
+        "西裝煙味乾洗"
+      ],
+      "local_intent": "全台二手菸樟腦丸散味知識／台中大衣旗袍送洗",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "newborn-baby-clothes-wash-guide",
+      "category": "guide",
+      "title": "新生兒衣服、紗布巾與口水巾怎麼洗？與大人衣物分開洗、禁柔軟精及奶漬處理｜私享家洗衣店",
+      "description": "迎接新生兒之前，買回來的新紗布衣、包巾、連身兔裝到底要不要先洗？用清水洗還是要挑什麼洗衣精？完整整理寶寶衣物「禁止螢光劑漂白與柔軟精」、高溫冷水判斷與溢奶黃漬急救重點。",
+      "url": "https://sixiangjialaundry.com/guides/newborn-baby-clothes-wash-guide.html",
+      "keywords": [
+        "新生兒衣服怎麼洗",
+        "嬰兒洗衣精挑選原則",
+        "口水巾奶黃怎麼辦",
+        "寶寶衣服分開洗"
+      ],
+      "local_intent": "全台新生兒母嬰洗衣指南／台中月子家庭收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "sofa-cover-cushion-helmet-liner-wash",
+      "category": "guide",
+      "title": "可拆布沙發套、大抱枕與安全帽內襯怎麼洗才不會縮水拉不上回去？｜私享家洗衣店",
+      "description": "好不容易費大勁把整張布沙發套拆下來洗，洗完烘乾卻整套縮水一吋拉鍊根本拉不上；或者想洗機車安全帽發臭海綿內襯卻洗得整塊解體？避開高水溫熱烘陷阱，看懂大布件與貼頭內襯洗護對策。",
+      "url": "https://sixiangjialaundry.com/guides/sofa-cover-cushion-helmet-liner-wash.html",
+      "keywords": [
+        "沙發套清洗縮水",
+        "安全帽內襯怎麼洗",
+        "布沙發套可以烘乾嗎",
+        "抱枕清洗記憶棉"
+      ],
+      "local_intent": "全台沙發套抱枕安全帽內襯清潔／台中大型布件收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "linen-chiffon-lace-garment-wash-guide",
+      "category": "guide",
+      "title": "亞麻、雪紡紗、蕾絲與天絲薄洋裝怎麼洗才不皺死、不抽絲變形？｜私享家洗衣店",
+      "description": "夏天飄逸的雪紡襯衫、精緻鏤空蕾絲小洋裝跟透氣純亞麻長褲，自己水洗一次就抽絲裂紋、皺得連熨斗都壓不平？看懂濕強低、忌扭轉甩乾與細緻裙裝 $80 起送洗整理標準。",
+      "url": "https://sixiangjialaundry.com/guides/linen-chiffon-lace-garment-wash-guide.html",
+      "keywords": [
+        "亞麻襯衫怎麼洗不皺",
+        "雪紡紗衣服勾絲",
+        "蕾絲洋裝怎麼洗不變形",
+        "百褶裙送洗"
+      ],
+      "local_intent": "全台亞麻雪紡蕾絲洗護指南／台中洋裝襯衫整燙送洗",
       "faq_count": 3,
       "step_count": 4,
       "lastmod": "2026-12-05"
