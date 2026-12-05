@@ -1,6 +1,6 @@
 {
   "schema_version": "2026-07-02",
-  "generated_at": "2026-11-23T23:55:00+08:00",
+  "generated_at": "2026-12-05T03:00:00.000Z",
   "language": "zh-Hant-TW",
   "business": {
     "name": "私享家洗衣店（西屯門市）",
@@ -16918,6 +16918,454 @@
         "洗娃娃專門店台中",
         "娃娃送洗價格",
         "絨毛玩偶手洗"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "stain-and-care-label-checker-page-summary",
+      "type": "guide_summary",
+      "question": "衣服沾到難清污漬或看不懂洗標時，怎麼快速查居家急救步驟與該不該送洗？",
+      "answer": "衣服突然沾到咖哩、原子筆、咖啡紅酒、鐵鏽、化妝品或看不懂洗標符號？互動挑選污漬類型與布料材質，或點選五大類洗標代碼，立即看到該做與千萬別做的急救界線與對應指南，先看洗標再決定自己洗或拍照問私享家洗衣店。",
+      "source_url": "https://sixiangjialaundry.com/guides/stain-and-care-label-checker.html",
+      "local_intent": "全台衣物污漬急救與洗標符號速查工具／台中免費收送諮詢",
+      "keywords": [
+        "污漬處理查詢",
+        "洗標符號對照工具",
+        "衣服沾污怎麼辦",
+        "台中洗衣送洗"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "baking-soda-oxygen-bleach-clothes-guide-page-summary",
+      "type": "guide_summary",
+      "question": "小蘇打跟過碳酸鈉（活氧漂白粉）差在哪？衣物去黃與禁用材質指南",
+      "answer": "小蘇打（碳酸氫鈉）屬温和弱鹼，較適合帶輕微油脂與汗酸；過碳酸鈉（固體雙氧水／活氧漂白粉）溶於 40℃ 上下溫水會釋放氧離子，對棉麻汗黃、咖啡茶漬淡化幫助較明顯，但嚴禁拿來泡羊毛、喀什米爾、真絲、真實皮革、拼色會褪色衣物及金屬拉鍊釦飾。實際物件若有疑慮請先看洗標；襯衫 $70、棉T $70、毛衣 $150（水洗參考價，乾洗、柔洗另計，看過實品再報價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/baking-soda-oxygen-bleach-clothes-guide.html",
+      "local_intent": "全台居家洗衣劑小蘇打過碳酸鈉指南／台中免費收送諮詢",
+      "keywords": [
+        "小蘇打過碳酸鈉差別",
+        "過碳酸鈉不能洗什麼",
+        "活氧漂白衣服退色",
+        "台中洗衣推薦"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "white-clothes-yellowing-storage-fix-page-summary",
+      "type": "guide_summary",
+      "question": "白襯衫與淺色衣放進衣櫃自己變黃？氧化原因、淡化空間與換季收納提醒",
+      "answer": "淺色棉麻或絲質衣物收進衣櫃後「無端長出黃斑」，多半是殘留汗水、皮脂分泌物、未徹底沖淨的洗衣精與柔軟劑，加上濕悶密封環境產生化學氧化與輕微霉變；而只靠烈日暴曬試圖曬淡黃痕，反而會讓纖維脆化並連同背景布面一起變黃。處理重點在於只能評估分區「淡化」而非還原成出廠亮色，並於下次換季前先洗淨再收。襯衫 $70、棉T $70、短洋裝 $120、棉被單人 $350（水洗參考價，乾洗、柔洗另計，看過實品再報價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/white-clothes-yellowing-storage-fix.html",
+      "local_intent": "全台換季衣物變黃清潔與收納知識／台中免費收送服務",
+      "keywords": [
+        "白襯衫放衣櫃變黃",
+        "淺色衣服氧化發黃怎麼辦",
+        "白衣黃漬淡化",
+        "換季衣物變黃洗護"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "black-clothes-fading-lint-wash-guide-page-summary",
+      "type": "guide_summary",
+      "question": "黑褲與深色衣物為什麼越洗越灰白又黏滿毛絮？正確保養與止損對策",
+      "answer": "減少黑色與深色衣物提早泛白黏毛的核心有四點：洗衣前一律反面翻折放進細網袋降低表面磨損、徹底將毛巾或內刷毛物件分機避開混洗、使用無螢光增白劑的液體洗劑減少粉屑殘留，以及洗後置於陰涼通風處反面晾曬避開強太陽直曬。黑衣一旦已因高熱、鹼性劑或紫外線傷及布色，一般清潔無法憑空還原成原有黑度。長褲 $70、棉T $70、帽T $80（水洗參考價，乾洗、柔洗另計，看過實品再報價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/black-clothes-fading-lint-wash-guide.html",
+      "local_intent": "全台深色黑色衣服洗護保色教學／台中送洗",
+      "keywords": [
+        "黑色衣服洗完變白怎麼辦",
+        "黑褲沾毛絮怎麼洗",
+        "深色衣服不褪色洗法",
+        "黑衣清洗參考價"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "heattech-functional-sportswear-wash-guide-page-summary",
+      "type": "guide_summary",
+      "question": "發熱衣與運動排汗衣可以丟烘衣機或加柔軟精嗎？維持機能與彈性洗護重點",
+      "answer": "發熱衣與機能排汗衣的核心洗護規則只有三點：一律裝細洗衣袋低溫慢轉速洗、嚴禁使用任何衣物柔軟精（會覆蓋表面油膜堵塞微孔、同時累積悶臭）、嚴禁丟高溫烘衣機或大太陽直曬以免聚氨酯彈性纖維提早脆斷鬆垮。一般日常棉T $70、長T $80、短褲 $60（水洗參考價，看過實品再報價），台中市區提供無低消免費收送。",
+      "source_url": "https://sixiangjialaundry.com/guides/heattech-functional-sportswear-wash-guide.html",
+      "local_intent": "全台發熱衣運動衣洗護指南／台中送洗收送",
+      "keywords": [
+        "發熱衣怎麼洗不會鬆",
+        "排汗衣不能用柔軟精嗎",
+        "運動機能衣洗法",
+        "G-T外套清洗價格"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "baby-stroller-car-seat-cleaning-guide-page-summary",
+      "type": "guide_summary",
+      "question": "嬰兒推車與安全座椅可以洗嗎？可拆布套、固定遮陽棚與安全帶清潔須知",
+      "answer": "嬰兒推車與兒童安全座椅的處理關鍵，必須先區分「原廠設計可拆卸布套」與「固定骨架／安全織帶／緩衝保麗龍內芯」。可拆洗座墊布套應先看原廠洗標分流溫和洗護並徹底乾燥透心；不可直接對著安全扣具或泡棉核心強灌熱水、氯系漂白或高壓刷刷以免脆化材質。我們未將推車／汽座列為固定一口參考價項目（價格表僅列出一般衣物／寢具／鞋包如保潔墊 $120 等），務必先拍整體與發霉卡垢處傳 LINE @454foyks「看過實品再報價」，台中市區免低消可約收送。",
+      "source_url": "https://sixiangjialaundry.com/guides/baby-stroller-car-seat-cleaning-guide.html",
+      "local_intent": "全台推車汽座清潔須知／台中免費收送估價",
+      "keywords": [
+        "嬰兒推車清洗台中",
+        "汽車安全座椅清洗價格",
+        "推車發霉洗得掉嗎",
+        "汽座布套清洗"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "fabric-softener-when-not-to-use-page-summary",
+      "type": "guide_summary",
+      "question": "哪些衣服跟寢具絕對不能用柔軟精？認識 6 大禁用材質與常見失誤",
+      "answer": "衣物柔軟精真正適合的是少數容易產生大量靜電的一般聚酯絨衫與粗棉外衣，而以下六大類強烈不建議添加：**純棉毛巾／浴巾（越洗越不吸水發硬黏臭）、發熱衣與運動排汗衣（塞孔失去排汗保暖度）、天絲萊賽爾床包（封孔變滑悶兼起球）、G-T 與防潑水機能風衣、羽絨外套／羽絨被（黏結羽絨絨絲失去蓬鬆度、需先看洗標）、嬰幼兒貼身紗布衣**。毛毯單人 $200、床組四件套 $300、羽絨外套 $280、羽絨被 $600（水洗參考價，看過實品再報價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/fabric-softener-when-not-to-use.html",
+      "local_intent": "全台柔軟精洗衣迷思與禁用織品知識／台中送洗",
+      "keywords": [
+        "什麼衣服不能用柔軟精",
+        "柔軟精毛巾不吸水",
+        "羽絨衣可以用柔軟精嗎",
+        "洗衣服柔軟精缺點"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "towel-musty-smell-hardening-wash-guide-page-summary",
+      "type": "guide_summary",
+      "question": "毛巾跟浴巾洗完變硬、濕掉就飄霉悶味怎麼辦？成因與止損建議",
+      "answer": "毛巾與純棉浴巾變硬、產生潮悶味，主要有三個原因：長期掛在濕氣重、無換氣窗的浴室裡反覆半乾滋生細菌代謝物；倒入過多洗衣精或柔軟精沒沖乾淨形成黏膩油膜；硬水區鈣鎂礦物與洗衣劑在棉紗表面結垢卡死。如果布底尚未發黑破洞，定期用足量適度清濾、停用柔軟精、與衣物分開洗並在通風良好處晾透有助維持鬆軟；一旦棉絨早已扁塌或佈滿刷不掉的黑霉點，務實更換比硬洗更划算。保潔墊 $120、毛毯單人 $200、棉被單人 $350（水洗參考價，看過實品再報價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/towel-musty-smell-hardening-wash-guide.html",
+      "local_intent": "全台毛巾異味變硬清潔護理／台中大量毛巾送洗",
+      "keywords": [
+        "毛巾變硬怎麼辦",
+        "浴巾有霉味怎麼洗",
+        "毛巾不吸水原因",
+        "台中大量毛巾送洗"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "clothes-musty-rainy-day-indoor-drying-page-summary",
+      "type": "guide_summary",
+      "question": "下雨天衣服晾室內總是飄悶味怎麼辦？縮短乾燥時間擺法與大件代洗乾燥提醒",
+      "answer": "雨天室內晾衣產生悶味的主因不是空氣髒，而是織物維持潮濕超過 4 至 6 小時讓殘留汗脂發酵。改善順序為：脫水後立刻拉開「拱門型／錯落間距」搭配除濕機＋電風扇從下方往上吹（絕不全部擠貼在一起）、不可隨便塞進未清理濾網的投幣高溫烘筒（大件或羊毛絲質易縮水或外乾內潮）。遇到連假潮雨厚重外套與棉被一直晾不乾，可直接約無低消台中免費收送：襯衫 $70、厚外套 $180、棉被單人 $350、羽絨被 $600（水洗參考價，看過實品再報價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/clothes-musty-rainy-day-indoor-drying.html",
+      "local_intent": "全台雨天室內曬衣除悶技巧／台中棉被收送",
+      "keywords": [
+        "下雨天衣服晾不乾有味道",
+        "室內晾衣減輕悶味擺法",
+        "梅雨季棉被怎麼乾",
+        "衣服悶味怎麼辦"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "coffee-milk-vomit-baby-clothes-stain-page-summary",
+      "type": "guide_summary",
+      "question": "衣服沾到拿鐵咖啡、牛奶奶漬與嘔吐物怎麼洗？先冷處理禁熱水的關鍵順序",
+      "answer": "沾染咖啡牛奶、奶垢或嘔吐物時，絕對不能先沖熱水或燙衣！緊急當下立刻用塑膠卡或湯匙將固體微粒輕刮掉並以大量「常溫冷水」反覆從衣物背面沖散；不可直接放進烘衣機或大太陽曬乾以免蛋白質熱固化變硬變黃。棉T與襯衫可視材質溫水酵素分區清潔；羊毛、真絲與毛呢大衣勿亂搓以免起毛氈化。棉T $70、襯衫 $70、短洋裝 $120、長大衣 $300（水洗參考價，乾洗、柔洗另計，看過實品再報價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/coffee-milk-vomit-baby-clothes-stain.html",
+      "local_intent": "全台奶漬拿鐵嘔吐物洗衣急救／台中送洗收送",
+      "keywords": [
+        "衣服沾到牛奶怎麼洗",
+        "吐奶黃漬怎麼處理",
+        "拿鐵咖啡沾衣服",
+        "嘔吐物衣服清潔"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "rust-stain-on-clothes-cleaning-guide-page-summary",
+      "type": "guide_summary",
+      "question": "衣服沾到鐵鏽紅黃斑怎麼清？別倒漂白水的理由與衣物受損界線",
+      "answer": "衣服沾染鐵鏽（氧化鐵）最重要的禁忌就是**絕對不能使用氯系漂白水或過碳酸鈉活氧漂白劑**！氧化劑會與鐵離子劇烈反應，不只將鐵鏽更深度固定成黑褐色、還會在衣物局部催化加速纖維穿孔脆裂。一般日常小面積新鐵鏽需由專業在可控條件下以專用弱還原型去鏽試劑反應拆解並充分中和沖淨；居家操作若拿強酸或不知成分試劑亂滴極易毀掉布底與原色。襯衫 $70、長褲 $70、棉T $70（水洗參考價，特殊除鏽處理與乾洗另計，看過實品再報價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/rust-stain-on-clothes-cleaning-guide.html",
+      "local_intent": "全台衣物除鏽知識與專業諮詢／台中收送",
+      "keywords": [
+        "衣服生鏽怎麼洗",
+        "鐵鏽沾到白衣服",
+        "漂白水洗鐵鏽變黑",
+        "衣服除鏽洗衣店"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "paint-glue-wax-on-clothes-guide-page-summary",
+      "type": "guide_summary",
+      "question": "衣服沾到油漆、強效黏膠或蠟油怎麼辦？先分水性／油性再看能否處理",
+      "answer": "沾到油漆、黏膠或蠟燭蠟油的最高止損守則是**維持原狀、別用力抓破纖維、別亂淋丙酮與松香水**！先釐清三個關鍵：**1) 水性乳膠漆趁微濕才有機會水沖稀釋，油性油漆乾固或三秒膠一旦咬進紗線交界處常屬結構黏死；2) 滴到蠟油切莫直接泡熱水融化，反倒滲進整片織紋擴大範圍；3) 含有防潑水塗層、聚氨酯仿皮與彈性機能衣禁止任意試有機溶劑**。一般棉T $70、長褲 $70、薄外套 $150（水洗參考價，特污與高風險溶劑工藝另行看實物評估，不強接高損件）。",
+      "source_url": "https://sixiangjialaundry.com/guides/paint-glue-wax-on-clothes-guide.html",
+      "local_intent": "全台衣物油漆殘膠蠟油清洗諮詢／台中收送",
+      "keywords": [
+        "衣服沾到油漆怎麼洗",
+        "衣服沾到快乾膠怎麼辦",
+        "蠟油滴到衣服洗法",
+        "衣服貼紙殘膠"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "permanent-marker-crayon-on-clothes-page-summary",
+      "type": "guide_summary",
+      "question": "衣服被畫到奇異筆、白板筆、蠟筆或彩色筆怎麼辦？先分清屬性再搶救",
+      "answer": "文具污漬當下要先確認「是什麼筆畫的」：**水性彩色筆／水洗彩筆**切忌高溫但多數較能用水系前處理整理；**油性奇異筆／麥克筆／白板筆**切忌熱水泡洗、忌反覆用力推開（會暈成大圈陰影）；**蠟筆（含固體蠟與高色素油粉）**則最怕丟進熱水或烘衣機融化擴大蠟印。發現後立刻保持乾燥隔離，依衣服材質交專業分區對症試點，無法承諾完全消失但盡量爭取淡化空間。襯衫 $70、棉T $70、薄外套 $150（水洗參考價，看過實品再報價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/permanent-marker-crayon-on-clothes.html",
+      "local_intent": "全台奇異筆蠟筆沾衣急救／台中免費收送",
+      "keywords": [
+        "衣服畫到奇異筆怎麼洗",
+        "白板筆畫到衣服",
+        "蠟筆放洗衣機融化怎麼辦",
+        "兒童制服沾墨水"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "hotpot-bbq-smoke-odor-on-coat-page-summary",
+      "type": "guide_summary",
+      "question": "穿羊毛大衣與羽絨外套吃完燒烤、火鍋或沾到二手菸怎麼減輕氣味？",
+      "answer": "燒肉火鍋油煙與菸味之所以一直賴在大衣跟外套上，是因為它們結合了**微細動物油滴／焦油懸浮微粒**與氣體分子，緊緊附著在羊毛鱗片或化纖表面。若只靠噴超濃消臭噴霧硬壓，香精蓋上焦油後常變得更加嗆人。較穩健的處理步驟為：當晚回家立刻抖甩並掛於陽台等陰涼高通風處吹散游離煙霧；羽絨外套需**先看洗標**決定局部除油或整件評估；羊毛大衣、西裝等不適合自己下水的外套，累積兩三攤聚餐油氣後建議送專業分區溶劑乾洗帶走油膜並顯著減輕氣味。羽絨外套 $280、短大衣 $200、長大衣 $300（水洗參考價，乾洗、柔洗另計，看過實品再報價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/hotpot-bbq-smoke-odor-on-coat.html",
+      "local_intent": "全台外套煙味烤肉味清洗知識／台中送洗",
+      "keywords": [
+        "大衣沾烤肉味怎麼辦",
+        "羽絨外套火鍋味清洗",
+        "衣服二手菸味怎麼減輕",
+        "羊毛大衣乾洗價格"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "bra-delicate-underwear-laundry-bag-guide-page-summary",
+      "type": "guide_summary",
+      "question": "鋼圈內衣、蕾絲貼身衣物與真絲睡衣怎麼洗才不變形？專用護衣洗衣袋與忌烘重點",
+      "answer": "貼身精細織物保命關鍵在於**隔離勾扯、消除鋼圈扭力與嚴禁高溫烘乾**。能自行居家洗滌的鋼圈內衣一定要先扣好後方排鉤，使用**雙層細網＋內建上下立體支撐骨架**的專用球狀／柱狀洗衣袋並分出極低轉速洗；不建議拿一般扁平大網格洗衣袋將好幾件內衣塞爆，否則一樣擠歪變形；真絲貼身睡衣、昂貴高級刺繡薄紗應按洗標輕柔低擾動手洗或送專業整理。短洋裝 $120、精品女衣 $120、禮服 $450（水洗參考價，乾洗、柔洗另計，看過實品再報價；一般平價內衣貼身品基於個人衛生習慣多建議自行居家分流清洗）。",
+      "source_url": "https://sixiangjialaundry.com/guides/bra-delicate-underwear-laundry-bag-guide.html",
+      "local_intent": "全台精緻蕾絲真絲洗護知識／台中禮服送洗",
+      "keywords": [
+        "內衣洗衣袋怎麼挑",
+        "鋼圈內衣怎麼洗不變形",
+        "蕾絲衣服怎麼洗不會勾破",
+        "真絲洋裝清洗價格"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "drum-vs-top-load-washing-machine-care-page-summary",
+      "type": "guide_summary",
+      "question": "滾筒式與直立式洗衣機洗衣服差在哪？保護大衣、棉被與針織品的挑選準則",
+      "answer": "直立式洗衣機是利用高水位浸泡加上底部葉片正反強力旋絞（依賴布料之間大量搓磨來除垢），長長袖子、針織品與大件厚被極易在漩渦裡纏繞扭扯扯傷纖維與縫線；滾筒式洗衣機則是利用滾筒滾動把濕衣帶往高處再拍落水面的「拍打重力」，省水且較不纏繞拉斷布結構。但無論哪一種家用機型，碰到**不可水洗標記、長毛呢大衣、羽絨外套（先看洗標）、厚實被胎容量不足或皮革包鞋**時都不適合硬塞，建議按品項分流送洗。毛衣 $150、羽絨外套 $280、棉被雙人 $500、羽絨被 $600（水洗參考價，乾洗另計，看過實品再報價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/drum-vs-top-load-washing-machine-care.html",
+      "local_intent": "全台滾筒直立洗衣機知識與大件風險／台中收送",
+      "keywords": [
+        "滾筒和直立式洗衣機差別",
+        "直立式洗衣機可以洗棉被嗎",
+        "羽絨被直立洗衣機洗壞",
+        "台中洗棉被價格"
       ],
       "store": {
         "name": "私享家洗衣店",
