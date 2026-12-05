@@ -1,7 +1,7 @@
 {
   "schema_version": "2026-07-02",
   "standard_level": "standard",
-  "generated_at": "2026-12-05T14:30:00.000Z",
+  "generated_at": "2026-12-05T16:10:00.000Z",
   "website": {
     "name": "私享家洗衣店",
     "business_name": "私享家洗衣店",
@@ -5997,6 +5997,295 @@
         "百褶裙送洗"
       ],
       "local_intent": "全台亞麻雪紡蕾絲洗護指南／台中洋裝襯衫整燙送洗",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "seasonal-cleaning-schedule-planner",
+      "category": "guide",
+      "title": "換季衣物與寢具清洗頻率與除濕排程工具｜依家庭情境產出週期清單｜私享家洗衣店",
+      "description": "床包多久換洗一次？羽絨被、羊毛大衣和絨毛娃娃收進衣櫃前怎麼排程除濕才不發霉？挑選家庭型態、台灣季節與織品類別，即時算出建議清洗頻率、除濕機濕度目標與收納檢核表，還可一鍵複製清單。",
+      "url": "https://sixiangjialaundry.com/guides/seasonal-cleaning-schedule-planner.html",
+      "keywords": [
+        "換季清洗頻率",
+        "床單多久洗一次",
+        "除濕機防霉濕度",
+        "棉被換季收納檢查"
+      ],
+      "local_intent": "全台換季洗護頻率排程工具／台中免費收送整理",
+      "faq_count": 3,
+      "step_count": 0,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "bag-and-shoe-risk-triage-tool",
+      "category": "guide",
+      "title": "名牌包與特殊材質鞋送洗風險分流器｜先查能否淡化與不可逆老化紅線｜私享家洗衣店",
+      "description": "麂皮淋雨發硬、淺色包被牛仔褲染藍、環保 PU 皮發黏掉屑、還是精品包包發霉想救？選擇材質與目前損況，立刻看清潔可改善範圍 vs 無法逆轉的結構老化極限、拍照角度與公開參考價。",
+      "url": "https://sixiangjialaundry.com/guides/bag-and-shoe-risk-triage-tool.html",
+      "keywords": [
+        "名牌包發霉風險",
+        "麂皮清洗界線",
+        "合成皮脫皮能洗嗎",
+        "台中洗包評估"
+      ],
+      "local_intent": "全台精品包鞋清洗風險評估工具／台中洗鞋洗包收送",
+      "faq_count": 3,
+      "step_count": 0,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "gore-tex-dwr-reproofing-wash-guide",
+      "category": "guide",
+      "title": "Gore-Tex 衝鋒衣洗後失去防潑水怎麼恢復？溫水洗淨、低溫活化與塗層老化界線｜私享家洗衣店",
+      "description": "Gore-Tex 或高機能衝鋒外套越洗越容易表布滲濕、水珠不彈開？其實是皮脂油汙蓋住 DWR 防潑層，或貼膠條遇錯洗劑老化！整理清洗順序、低溫活化條件與 G-T 外套 $250 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/gore-tex-dwr-reproofing-wash-guide.html",
+      "keywords": [
+        "Gore-Tex防潑水恢復",
+        "衝鋒衣怎麼洗",
+        "防風雨外套貼膠脫落",
+        "G-T外套清洗價格"
+      ],
+      "local_intent": "全台 Gore-Tex 衝鋒衣清洗知識／台中機能外套收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "rainy-season-dehumidifier-clothes-drying-setup",
+      "category": "guide",
+      "title": "梅雨季室內晾衣除濕機怎麼擺乾得最快不發臭？密閉小房間對流與電扇擺位指南｜私享家洗衣店",
+      "description": "連下一週大雨陽台根本曬不乾，衣服掛客廳越晾越酸臭？實務最穩的「密閉空間＋除濕機出風＋電風扇橫吹」擺位圖解、毛巾衣架間距黃金法則，與大棉被曬不透發霉替代解法。",
+      "url": "https://sixiangjialaundry.com/guides/rainy-season-dehumidifier-clothes-drying-setup.html",
+      "keywords": [
+        "除濕機晾衣怎麼擺",
+        "梅雨季衣服不會發臭",
+        "室內晾衣服最快方法",
+        "雨天洗棉被送洗"
+      ],
+      "local_intent": "全台梅雨室內除濕乾衣技巧／台中大件棉被收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "wedding-suit-dress-pre-event-prep-guide",
+      "category": "guide",
+      "title": "婚禮喜宴、尾牙前幾天拿西裝禮服發現發霉壓皺怎麼辦？檢修與整燙時間表｜私享家洗衣店",
+      "description": "這週末就要喝喜酒、登台或領獎，前兩天才從衣櫥拿出西裝套裝、旗袍或小禮服卻發現肩頭發白起皺、內襯泛出黃斑？建立「婚宴前 14 天到前 2 天」應急檢查順序與禮服 $450、整燙 $50 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/wedding-suit-dress-pre-event-prep-guide.html",
+      "keywords": [
+        "婚禮前西裝什麼時候送洗",
+        "旗袍發黃急件處理",
+        "禮服整燙價格",
+        "尾牙西裝發霉"
+      ],
+      "local_intent": "全台婚宴西裝禮服送洗時程／台中正裝整燙收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "sleeping-bag-down-vs-synthetic-camp-wash",
+      "category": "guide",
+      "title": "露營羽絨睡袋、化纖睡袋怎麼洗才不結塊不發霉？返家晾曬順序與 $200 起參考價｜私享家洗衣店",
+      "description": "露營回來睡袋帶著營火味、露水潮氣與腳汗，直接塞回壓縮收納袋放進儲藏室下次打開就整條發臭長霉！比較天然羽絨睡袋（先看洗標）vs 中空棉化纖睡袋清乾燥差異與 $200／$250 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/sleeping-bag-down-vs-synthetic-camp-wash.html",
+      "keywords": [
+        "羽絨睡袋怎麼洗",
+        "露營睡袋發臭",
+        "睡袋收納壓縮袋發霉",
+        "洗睡袋價格"
+      ],
+      "local_intent": "全台露營睡袋清洗防霉方法／台中戶外裝備收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "denim-jacket-selvedge-wash-fade-guide",
+      "category": "guide",
+      "title": "原色牛仔外套與養牛丹寧褲怎麼洗不嚴重掉色、不縮小？翻面冷水洗法與 $80 起參考價｜私享家洗衣店",
+      "description": "養出自然貓鬚色落的日本赤耳原色牛仔褲與厚磅單寧外套到底能不能洗？教你「反面扣上鈕釦＋全冷水＋絕不烘乾＋勿浸泡整夜」低落色護型流程，並附牛仔褲 $80／薄外套 $150 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/denim-jacket-selvedge-wash-fade-guide.html",
+      "keywords": [
+        "原色牛仔外套怎麼洗",
+        "養牛牛仔褲清洗方法",
+        "牛仔褲放冷凍庫有用嗎",
+        "單寧縮水防褪色"
+      ],
+      "local_intent": "全台原色牛仔外套單寧洗護／台中外套牛仔褲收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "cashmere-vs-wool-coat-care-difference",
+      "category": "guide",
+      "title": "喀什米爾（Cashmere）跟一般羊毛大衣清洗保養差在哪？觸感維護與 $200–$350 參考價｜私享家洗衣店",
+      "description": "花了比一般羊毛大衣多兩三倍價錢入手 純喀什米爾山羊絨大衣，可以用一般羊毛大衣的方式一樣對待嗎？釐清極細絨毛防起球防壓塌差異、軟刷順毛與長大衣 $300／精品長大衣 $350 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/cashmere-vs-wool-coat-care-difference.html",
+      "keywords": [
+        "喀什米爾大衣怎麼洗",
+        "Cashmere大衣保養",
+        "羊絨羊毛大衣差別",
+        "精品長大衣乾洗價格"
+      ],
+      "local_intent": "全台喀什米爾與羊毛大衣送洗知識／台中精品大衣收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "pillow-case-yellow-oil-neck-pillow-wash",
+      "category": "guide",
+      "title": "記憶乳膠枕、羽絨枕、化纖枕心哪種能水洗？枕頭汗黃淡化界線與枕套 $30 參考價｜私享家洗衣店",
+      "description": "枕頭睡久了枕套發黃流口水還有汗油味，記憶泡棉枕心跟乳膠枕到底能不能直接丟洗衣機？區分可水洗聚酯纖維枕 vs 嚴禁進機的記憶枕／乳膠枕，陳年黃漬只評估「淡化」，不可直接曬脆變粉。",
+      "url": "https://sixiangjialaundry.com/guides/pillow-case-yellow-oil-neck-pillow-wash.html",
+      "keywords": [
+        "乳膠枕可以洗嗎",
+        "記憶枕怎麼洗",
+        "枕頭發黃怎麼淡化",
+        "羽絨枕芯清洗"
+      ],
+      "local_intent": "全台枕頭乳膠記憶枕清洗指南／台中寢具收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "sweater-armhole-shoulder-bump-hang-fix",
+      "category": "guide",
+      "title": "針織毛衣肩膀被衣架撐出「將軍角」凸塊怎麼救？不變形折疊收納與晾曬法｜私享家洗衣店",
+      "description": "毛衣跟針織衫洗完拿普通塑膠細衣架直直吊起來晾，乾透後肩膀兩側突出兩個奇怪的尖角怎麼救？學會折疊三角防變形衣架掛法、平放網架晾法與蒸氣回順復原技巧（含毛衣 $150 參考價）。",
+      "url": "https://sixiangjialaundry.com/guides/sweater-armhole-shoulder-bump-hang-fix.html",
+      "keywords": [
+        "毛衣肩膀凸起來怎麼辦",
+        "針織衫將軍肩救法",
+        "毛衣衣架不變形掛法",
+        "毛衣平放晾乾"
+      ],
+      "local_intent": "全台毛衣肩膀變形救回技巧／台中冬衣送洗整復",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "kitchen-apron-grease-oil-apron-wash",
+      "category": "guide",
+      "title": "餐飲廚房圍裙、廚師服沾滿重油污與油蒿味怎麼洗才不黏膩不互染？｜私享家洗衣店",
+      "description": "早餐店、餐廳、烘焙坊工作圍裙每天卡滿植物油、動物油跟烤盤醬料，和家人一般衣服洗卻讓整桶衣服全沾滿揮之不去的油蒿味？拆解重油漬熱水前溶油預洗法則與店家大量衣物收送方案。",
+      "url": "https://sixiangjialaundry.com/guides/kitchen-apron-grease-oil-apron-wash.html",
+      "keywords": [
+        "廚房圍裙油垢怎麼洗",
+        "餐飲工作服油耗味",
+        "廚師服白衣去油",
+        "台中大量制服送洗"
+      ],
+      "local_intent": "全台餐飲圍裙廚師服清洗／台中店家大量送洗收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "graduation-gown-robe-academic-stole-wash",
+      "category": "guide",
+      "title": "學士服、碩士袍與畢業披肩歸還前怎麼清洗整燙不縮皺變形？｜私享家洗衣店",
+      "description": "拍完畢業照、走完校園整排學士袍，歸還給學校或租借處前到底能不能自己水洗與電熨斗燙？揭開黑色／藍紫色聚酯長袍與刺繡絨面領巾最怕高熱壓出鏡面燙焦印的禁忌！附整燙 $50、襯衫 $70 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/graduation-gown-robe-academic-stole-wash.html",
+      "keywords": [
+        "學士服可以洗嗎",
+        "學士袍怎麼燙",
+        "碩士服披肩清洗",
+        "畢業服歸還前處理"
+      ],
+      "local_intent": "全台畢業學士服清洗整燙／台中校園宿舍免低消收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "car-seat-fabric-headliner-stain-care",
+      "category": "guide",
+      "title": "汽車布座椅打翻咖啡奶漬、安全帶發霉怎麼清？避開滲透泡棉與氣囊危險界線｜私享家洗衣店",
+      "description": "小孩在後座打翻牛奶飲料進汽車絨布椅或頂棚絨布、梅雨後安全帶拉出來上面竟長滿霉點？拆解不可拆式汽車布墊禁大量倒水滲泡棉與頂棚開膠禁忌，搭配兒童汽座可拆布套 $250 起分流解法。",
+      "url": "https://sixiangjialaundry.com/guides/car-seat-fabric-headliner-stain-care.html",
+      "keywords": [
+        "汽車布椅怎麼清",
+        "汽車安全帶發霉清潔",
+        "汽車頂棚布塌陷原因",
+        "兒童汽座布套送洗"
+      ],
+      "local_intent": "全台汽車布椅安全帶清潔知識／台中汽座布套收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "white-canvas-sneaker-bleach-yellow-truth",
+      "category": "guide",
+      "title": "淺色帆布鞋為什麼越自己洗、甚至拿漂白水配衛生紙包起來曬卻越黃？｜私享家洗衣店",
+      "description": "明明拿純淨洗手皂和含氯漂白水刷洗純白帆布鞋，照網紅教學整雙包滿衛生紙曬太陽，拆紙後鞋頭跟鞋邊反而冒出一整圈濃黃斑？一次看懂清潔劑殘留、太陽催化與橡膠反黃三大真實原因，一般運動鞋 $250 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/white-canvas-sneaker-bleach-yellow-truth.html",
+      "keywords": [
+        "帆布鞋越洗越黃怎麼辦",
+        "白布鞋包衛生紙還是黃",
+        "漂白水洗帆布鞋發黃",
+        "台中洗鞋價格"
+      ],
+      "local_intent": "全台帆布鞋清洗變黃原因／台中洗鞋免低消收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "tulle-organza-prom-dress-hem-care",
+      "category": "guide",
+      "title": "網紗蓬蓬裙、歐根紗與多層薄紗禮服裙襬踩髒勾破怎麼清洗？｜私享家洗衣店",
+      "description": "拍照外拍或喜宴穿的網紗長裙、硬挺歐根紗（Organza）小禮服裙襬掃了一圈泥巴灰塵，可以放洗衣機加洗衣袋洗嗎？拆解超薄硬紗極怕折痕死皺、勾紗毛邊與絲質襯裡收縮對策，短洋裝 $120／禮服 $450 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/tulle-organza-prom-dress-hem-care.html",
+      "keywords": [
+        "網紗裙怎麼洗",
+        "歐根紗禮服清洗",
+        "伴娘禮服裙襬泥巴",
+        "網紗燙縮怎麼辦"
+      ],
+      "local_intent": "全台網紗歐根紗禮服清洗／台中禮服蓬蓬裙收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "towels-vinegar-oxygen-bleach-soft-fix",
+      "category": "guide",
+      "title": "毛巾越洗越硬像菜瓜布還滑膩有味道？用過碳酸鈉溫洗＋停用柔軟精回復吸水性｜私享家洗衣店",
+      "description": "浴室純棉毛巾沒幾個月就發硬發滑、越擦臉越不吸水還飄悶臭？其實是因為加了太多柔軟精與肥皂洗劑沒沖透形成「阻水蠟膜」！學會高水位純淨溫水＋過碳酸鈉活氧整理與每 3 個月評估換新時機。",
+      "url": "https://sixiangjialaundry.com/guides/towels-vinegar-oxygen-bleach-soft-fix.html",
+      "keywords": [
+        "毛巾變硬不吸水怎麼辦",
+        "過碳酸鈉洗毛巾比例",
+        "毛巾可以用柔軟精嗎",
+        "毛巾發臭怎麼辦"
+      ],
+      "local_intent": "全台浴室毛巾變硬發臭救法／台中店家浴巾大批收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "laundry-damage-prevention-checklist-before-drop",
+      "category": "guide",
+      "title": "衣服鞋子送洗前 5 分鐘自我拍照存證與檢查清單｜避免材質暗傷與溝通落差｜私享家洗衣店",
+      "description": "心愛精品包、羽絨外套（先看洗標）或高價大衣準備送洗或交給收送人員，出門交件前最建議哪 5 步驟快速查核拍照？涵蓋雙面洗標、原有五金裂痕、鞋底開膠與預期改善上限溝通，降低認知落差與保護雙方權益。",
+      "url": "https://sixiangjialaundry.com/guides/laundry-damage-prevention-checklist-before-drop.html",
+      "keywords": [
+        "送洗前要注意什麼",
+        "洗衣前拍照存證",
+        "送洗鞋子檢查鞋底水解",
+        "名牌包送洗確認"
+      ],
+      "local_intent": "全台送洗前存證與檢查指南／台中西屯安心免費收送",
       "faq_count": 3,
       "step_count": 4,
       "lastmod": "2026-12-05"
