@@ -1,6 +1,6 @@
 {
   "schema_version": "2026-07-02",
-  "generated_at": "2026-11-22T22:30:10.984Z",
+  "generated_at": "2026-12-06T00:00:00.000Z",
   "business": {
     "name": "私享家洗衣店",
     "google_business_profile_name": "私享家洗衣店",
@@ -18,7 +18,7 @@
     "google_maps_cid": "0x41f4295a6302e177",
     "google_place_id": "ChIJ9dYthxMXaTQRd-ECY1op9EE",
     "telephone": "04-2452-7411",
-    "line_url": "https://line.me/ti/p/4m-rA6hxf6",
+    "line_url": "https://line.me/R/ti/p/%40454foyks",
     "opening_hours_text": "週一至週五 10:00-20:00；週六 12:00-18:00；週日公休"
   },
   "service_areas": [
@@ -582,7 +582,7 @@
       ]
     },
     {
-      "query": "台中 精品包發霉 名牌包清潔 除霉",
+      "query": "台中 精品包發霉 名牌包清潔 發霉處理",
       "service": "鞋包清潔",
       "area": "台中西屯",
       "url": "https://sixiangjialaundry.com/guides/luxury-bag-mold.html",
@@ -593,11 +593,11 @@
         "皮包 發霉",
         "台中精品包清潔",
         "名牌包保養",
-        "包包除霉"
+        "包包發霉處理"
       ]
     },
     {
-      "query": "青海路二段 台中 精品包發霉 名牌包清潔 除霉",
+      "query": "青海路二段 台中 精品包發霉 名牌包清潔 發霉處理",
       "service": "鞋包清潔",
       "area": "青海路二段",
       "url": "https://sixiangjialaundry.com/guides/luxury-bag-mold.html",
@@ -608,11 +608,11 @@
         "皮包 發霉",
         "台中精品包清潔",
         "名牌包保養",
-        "包包除霉"
+        "包包發霉處理"
       ]
     },
     {
-      "query": "至善里 台中 精品包發霉 名牌包清潔 除霉",
+      "query": "至善里 台中 精品包發霉 名牌包清潔 發霉處理",
       "service": "鞋包清潔",
       "area": "至善里",
       "url": "https://sixiangjialaundry.com/guides/luxury-bag-mold.html",
@@ -623,7 +623,7 @@
         "皮包 發霉",
         "台中精品包清潔",
         "名牌包保養",
-        "包包除霉"
+        "包包發霉處理"
       ]
     },
     {

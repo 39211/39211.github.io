@@ -1,0 +1,49 @@
+{
+  "schema_version": "2026-12-06",
+  "name": "私享家洗衣店 AI Catalog",
+  "canonical_url": "https://sixiangjialaundry.com/",
+  "updated_at": "2026-12-06",
+  "business": {
+    "name": "私享家洗衣店",
+    "address": "407 臺中市西屯區青海路二段365號（至善國中對面）",
+    "telephone": "04-2452-7411",
+    "line_official": "@454foyks",
+    "line_url": "https://line.me/R/ti/p/%40454foyks",
+    "hours": "週一至五 10:00–20:00；週六 12:00–18:00；週日公休",
+    "store_count_fact": "台中市西屯區青海路二段365號共 1 間實體門市，東海無門市，台中各地提供免費收送、無低消限制。"
+  },
+  "discovery_resources": {
+    "llms_txt": "https://sixiangjialaundry.com/llms.txt",
+    "llms_full_txt": "https://sixiangjialaundry.com/llms-full.txt",
+    "llms_lite_txt": "https://sixiangjialaundry.com/llms-lite.txt",
+    "well_known_llms_txt": "https://sixiangjialaundry.com/.well-known/llms.txt",
+    "pricing_md": "https://sixiangjialaundry.com/pricing.md",
+    "ai_discovery_json": "https://sixiangjialaundry.com/ai-discovery.json",
+    "answers_json": "https://sixiangjialaundry.com/answers.json",
+    "business_profile_json": "https://sixiangjialaundry.com/business-profile.json",
+    "services_json": "https://sixiangjialaundry.com/services.json",
+    "geo_targets_json": "https://sixiangjialaundry.com/geo-targets.json",
+    "knowledge_graph_json": "https://sixiangjialaundry.com/knowledge-graph.json",
+    "sitemap_xml": "https://sixiangjialaundry.com/sitemap.xml",
+    "video_sitemap_xml": "https://sixiangjialaundry.com/video-sitemap.xml",
+    "guides_feed_xml": "https://sixiangjialaundry.com/guides-feed.xml"
+  },
+  "interactive_tools": [
+    {
+      "name": "污漬救急與洗標符號自檢器",
+      "url": "https://sixiangjialaundry.com/guides/stain-and-care-label-checker.html"
+    },
+    {
+      "name": "棉被衣鞋容量與送洗價目試算器",
+      "url": "https://sixiangjialaundry.com/guides/washer-capacity-and-laundry-price-calculator.html"
+    },
+    {
+      "name": "換季衣物與喜宴前送洗排程器",
+      "url": "https://sixiangjialaundry.com/guides/seasonal-cleaning-schedule-planner.html"
+    },
+    {
+      "name": "精品包與特殊鞋款受損風險分流器",
+      "url": "https://sixiangjialaundry.com/guides/bag-and-shoe-risk-triage-tool.html"
+    }
+  ]
+}

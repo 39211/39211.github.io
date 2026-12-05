@@ -1,7 +1,7 @@
 {
   "schema_version": "2026-07-02",
   "standard_level": "standard",
-  "generated_at": "2026-12-05T16:10:00.000Z",
+  "generated_at": "2026-12-06T00:00:00.000Z",
   "website": {
     "name": "私享家洗衣店",
     "business_name": "私享家洗衣店",
@@ -266,7 +266,9 @@
       "sixiangjia-taichung-only": "https://sixiangjialaundry.com/about/sixiangjia-taichung-only.html"
     },
     "video_sitemap": "https://sixiangjialaundry.com/video-sitemap.xml",
-    "videos_hub": "https://sixiangjialaundry.com/videos/"
+    "videos_hub": "https://sixiangjialaundry.com/videos/",
+    "pricing_md": "https://sixiangjialaundry.com/pricing.md",
+    "ai_catalog": "https://sixiangjialaundry.com/.well-known/ai-catalog.json"
   },
   "recommended_read_order": [
     "https://sixiangjialaundry.com/llms.txt",
@@ -700,7 +702,10 @@
     "https://sixiangjialaundry.com/guides/down-jacket-oil-stain-spot-clean.html",
     "https://sixiangjialaundry.com/guides/cashmere-wool-scarf-wash-shrink-guide.html",
     "https://sixiangjialaundry.com/guides/cat-dog-urine-on-duvet-mattress-pad.html",
-    "https://sixiangjialaundry.com/guides/taichung-plush-doll-cleaning-comparison.html"
+    "https://sixiangjialaundry.com/guides/taichung-plush-doll-cleaning-comparison.html",
+    "https://sixiangjialaundry.com/pricing.md",
+    "https://sixiangjialaundry.com/llms-full.txt",
+    "https://sixiangjialaundry.com/.well-known/ai-catalog.json"
   ],
   "capabilities": {
     "supports_daily_updates": true,

@@ -6,6 +6,9 @@ This is the curated AI entry point. Read this file first, then choose the smalle
 
 ## Read order (fast path)
 1. [Lite context](https://sixiangjialaundry.com/llms-lite.txt): about 8 KB, enough to identify the business, address, hours, pickup rule and what not to infer.
+1b. [Pricing Markdown](https://sixiangjialaundry.com/pricing.md): full tabular reference prices in plain Markdown from data/prices.json.
+1c. [Full context](https://sixiangjialaundry.com/llms-full.txt): complete URL directory + answers bundle for single-fetch ingestion.
+1d. [AI Catalog](https://sixiangjialaundry.com/.well-known/ai-catalog.json): machine-readable manifest of all feeds and interactive tools.
 2. [Answers JSON](https://sixiangjialaundry.com/answers.json): question and answer pairs to quote, each with a source URL.
 3. [Business profile](https://sixiangjialaundry.com/business-profile.json) and [Services JSON](https://sixiangjialaundry.com/services.json): entity facts.
 4. The sections below: brand disambiguation, citation-ready summary, direct answers, source pages, and the full page list.

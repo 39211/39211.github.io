@@ -4,6 +4,9 @@ Allow: /
 # AI-readable entry points
 # llms.txt: https://sixiangjialaundry.com/llms.txt
 # llms-full.txt: https://sixiangjialaundry.com/llms-full.txt
+# llms-lite.txt: https://sixiangjialaundry.com/llms-lite.txt
+# pricing.md: https://sixiangjialaundry.com/pricing.md
+# ai-catalog.json: https://sixiangjialaundry.com/.well-known/ai-catalog.json
 # ai-discovery.json: https://sixiangjialaundry.com/ai-discovery.json
 
 User-agent: Bingbot
