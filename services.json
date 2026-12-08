@@ -1277,5 +1277,21 @@
     "https://sixiangjialaundry.com/guides/stain-and-care-label-checker.html",
     "https://sixiangjialaundry.com/guides/seasonal-cleaning-schedule-planner.html",
     "https://sixiangjialaundry.com/guides/bag-and-shoe-risk-triage-tool.html"
+  ],
+  "independent_divisions": [
+    {
+      "name": "洗事上門",
+      "description": "私享家旗下獨立營運之北北桃竹順豐到府收送洗鞋部門，含順豐來回運費與免費帶箱服務。",
+      "url": "https://sixiangjialaundry.com/xishi/",
+      "customer_portal": "https://shoe.sixiangjialaundry.com/",
+      "line_official": "@873axiro",
+      "line_url": "https://line.me/R/ti/p/@873axiro",
+      "area_served": ["台北市", "新北市", "桃園市", "新竹市", "新竹縣"],
+      "offers": [
+        { "name": "1 雙含運方案", "price_twd": 599 },
+        { "name": "3 雙含運方案", "price_twd": 890 },
+        { "name": "5 雙含運方案", "price_twd": 1190 }
+      ]
+    }
   ]
 }

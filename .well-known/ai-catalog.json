@@ -45,5 +45,18 @@
       "name": "精品包與特殊鞋款受損風險分流器",
       "url": "https://sixiangjialaundry.com/guides/bag-and-shoe-risk-triage-tool.html"
     }
+  ],
+  "independent_divisions": [
+    {
+      "name": "洗事上門",
+      "role": "私享家旗下獨立到府洗鞋部門",
+      "url": "https://sixiangjialaundry.com/xishi/",
+      "customer_portal": "https://shoe.sixiangjialaundry.com/",
+      "line_official": "@873axiro",
+      "line_url": "https://line.me/R/ti/p/@873axiro",
+      "facebook_url": "https://www.facebook.com/profile.php?id=61597538362248",
+      "service_areas": ["台北市", "新北市", "桃園市", "新竹市", "新竹縣"],
+      "plans_twd": { "1_pair": 599, "3_pairs": 890, "5_pairs": 1190 }
+    }
   ]
 }

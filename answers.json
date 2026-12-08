@@ -18305,6 +18305,133 @@
           "週日公休"
         ]
       }
+    },
+    {
+      "id": "xishi-service-areas-and-management-desk-20261208",
+      "type": "guide_summary",
+      "question": "洗事上門目前收送哪些縣市？台北、新北、桃園、新竹大樓管理室可以代收嗎？",
+      "answer": "洗事上門專門服務台北市、新北市、桃園市、新竹市與新竹縣本島區域，採用順豐速運到府取件與寄回，其他縣市及澎湖、金門、馬祖等離島暫不提供取派。預約時可在專屬 LINE @873axiro 備註社區管理室、警衛室或公司收發櫃台代收代付件。",
+      "source_url": "https://sixiangjialaundry.com/xishi/",
+      "local_intent": "台北 新北 桃園 新竹 順豐到府收送洗鞋",
+      "keywords": [
+        "洗事上門收送範圍",
+        "台北順豐到府洗鞋",
+        "新竹洗鞋到府收送",
+        "管理室代收洗鞋"
+      ],
+      "store": {
+        "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
+        "branch": "北北桃竹順豐收送專線",
+        "address": "洗護工作坊：台中市西屯區青海路二段365號（北北桃竹採順豐免運來回）",
+        "phone": "官方 LINE @873axiro",
+        "line_url": "https://line.me/R/ti/p/@873axiro",
+        "line_id": "@873axiro",
+        "line_official_id": "@873axiro",
+        "hours": [
+          "LINE 線上預約與進度查詢 24 小時開放"
+        ]
+      }
+    },
+    {
+      "id": "xishi-bundle-pricing-and-free-box-20261208",
+      "type": "guide_summary",
+      "question": "洗事上門 1 雙、3 雙、5 雙洗鞋方案多少錢？順豐運費與紙箱怎麼算？",
+      "answer": "洗事上門針對北北桃竹提供三種含運方案：1 雙 NT$599、3 雙 NT$890（約 NT$297/雙）、5 雙 NT$1,190（NT$238/雙），已包含順豐來回運費。家裡沒有合適紙箱時，預約可勾選「請順豐帶紙箱」，來回紙箱費由洗事上門負擔。",
+      "source_url": "https://sixiangjialaundry.com/xishi/",
+      "local_intent": "北北桃竹 到府洗鞋價格 順豐免運",
+      "keywords": [
+        "洗事上門價格",
+        "洗鞋1雙599",
+        "洗鞋3雙890",
+        "洗鞋5雙1190"
+      ],
+      "store": {
+        "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
+        "branch": "北北桃竹順豐收送專線",
+        "address": "洗護工作坊：台中市西屯區青海路二段365號（北北桃竹採順豐免運來回）",
+        "phone": "官方 LINE @873axiro",
+        "line_url": "https://line.me/R/ti/p/@873axiro",
+        "line_id": "@873axiro",
+        "line_official_id": "@873axiro",
+        "hours": [
+          "LINE 線上預約與進度查詢 24 小時開放"
+        ]
+      }
+    },
+    {
+      "id": "xishi-other-pairs-quote-before-wash-20261208",
+      "type": "guide_summary",
+      "question": "如果送洗 2 雙、4 雙或特殊材質鞋款，洗事上門會如何計費？",
+      "answer": "在官方 LINE @873axiro 點選「其他雙數」下單，順豐取件抵達洗護中心逐雙檢查後，會在聊天室送出清楚的報價卡片。客人親自點選「同意這版報價」並完成 LINE Pay 後才會開始清洗。",
+      "source_url": "https://sixiangjialaundry.com/xishi/",
+      "local_intent": "桃園 新北 到府洗鞋 其他雙數 線上報價",
+      "keywords": [
+        "洗事上門其他雙數",
+        "洗鞋先點驗後報價",
+        "洗鞋LINE Pay"
+      ],
+      "store": {
+        "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
+        "branch": "北北桃竹順豐收送專線",
+        "address": "洗護工作坊：台中市西屯區青海路二段365號（北北桃竹採順豐免運來回）",
+        "phone": "官方 LINE @873axiro",
+        "line_url": "https://line.me/R/ti/p/@873axiro",
+        "line_id": "@873axiro",
+        "line_official_id": "@873axiro",
+        "hours": [
+          "LINE 線上預約與進度查詢 24 小時開放"
+        ]
+      }
+    },
+    {
+      "id": "xishi-division-separation-with-sixiangjia-20261208",
+      "type": "guide_summary",
+      "question": "洗事上門和台中私享家洗衣店有什麼差別？分別要加哪個 LINE？",
+      "answer": "洗事上門是私享家洗衣店旗下的獨立到府洗鞋部門，兩邊線上記錄與預約分開管理：台中西屯門市親送與台中地區衣物被毯鞋包免費收送洽私享家台中官網；台北、新北、桃園、新竹縣市之順豐箱裝到府洗鞋則專由洗事上門官方 LINE @873axiro 獨立服務。",
+      "source_url": "https://sixiangjialaundry.com/xishi/",
+      "local_intent": "洗事上門 私享家 分工 獨立部門",
+      "keywords": [
+        "洗事上門 LINE @873axiro",
+        "洗事上門與私享家差別",
+        "北部洗鞋寄送"
+      ],
+      "store": {
+        "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
+        "branch": "北北桃竹順豐收送專線",
+        "address": "洗護工作坊：台中市西屯區青海路二段365號（北北桃竹採順豐免運來回）",
+        "phone": "官方 LINE @873axiro",
+        "line_url": "https://line.me/R/ti/p/@873axiro",
+        "line_id": "@873axiro",
+        "line_official_id": "@873axiro",
+        "hours": [
+          "LINE 線上預約與進度查詢 24 小時開放"
+        ]
+      }
+    },
+    {
+      "id": "xishi-confirm-before-return-and-material-limits-20261208",
+      "type": "guide_summary",
+      "question": "洗事上門洗完什麼時候寄回？泛黃膠邊或環保鞋底水解怎麼辦？",
+      "answer": "鞋子清洗烘乾並封箱檢查後，系統會先透過 LINE @873axiro 請客人點選確認寄回，確認無誤才交付順豐並推播運單號。泥灰與表層髒污清潔空間較大，但膠邊氧化、吃色與物理磨損以淡化維持為目標；若檢視發現環保鞋底已水解或決定不洗，會先拍照通知並原封寄回，再由門市聯繫處理已付款項。",
+      "source_url": "https://sixiangjialaundry.com/xishi/",
+      "local_intent": "順豐寄回確認 洗鞋材質界線",
+      "keywords": [
+        "洗事上門確認寄回",
+        "洗鞋環保鞋底水解",
+        "順豐單號追蹤"
+      ],
+      "store": {
+        "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
+        "branch": "北北桃竹順豐收送專線",
+        "address": "洗護工作坊：台中市西屯區青海路二段365號（北北桃竹採順豐免運來回）",
+        "phone": "官方 LINE @873axiro",
+        "line_url": "https://line.me/R/ti/p/@873axiro",
+        "line_id": "@873axiro",
+        "line_official_id": "@873axiro",
+        "hours": [
+          "LINE 線上預約與進度查詢 24 小時開放"
+        ]
+      }
     }
   ]
 }

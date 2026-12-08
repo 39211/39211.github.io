@@ -1,7 +1,7 @@
 {
   "schema_version": "2026-07-02",
   "standard_level": "standard",
-  "generated_at": "2026-12-06T00:00:00.000Z",
+  "generated_at": "2026-12-08T00:00:00.000Z",
   "website": {
     "name": "私享家洗衣店",
     "business_name": "私享家洗衣店",
@@ -177,6 +177,7 @@
     "robots": "https://sixiangjialaundry.com/robots.txt",
     "sitemap": "https://sixiangjialaundry.com/sitemap.xml",
     "ai_sitemap": "https://sixiangjialaundry.com/ai-sitemap.xml",
+    "xishi_division": "https://sixiangjialaundry.com/xishi/",
     "latest": "https://sixiangjialaundry.com/latest.json",
     "social_posts": "https://sixiangjialaundry.com/social-posts.json",
     "business_profile": "https://sixiangjialaundry.com/business-profile.json",
