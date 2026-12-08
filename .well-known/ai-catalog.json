@@ -2,7 +2,7 @@
   "schema_version": "2026-12-06",
   "name": "私享家洗衣店 AI Catalog",
   "canonical_url": "https://sixiangjialaundry.com/",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-09",
   "business": {
     "name": "私享家洗衣店",
     "address": "407 臺中市西屯區青海路二段365號（至善國中對面）",
@@ -44,6 +44,10 @@
     {
       "name": "精品包與特殊鞋款受損風險分流器",
       "url": "https://sixiangjialaundry.com/guides/bag-and-shoe-risk-triage-tool.html"
+    },
+    {
+      "name": "衣物洗標符號翻譯＋急件送洗時程判斷器",
+      "url": "https://sixiangjialaundry.com/guides/care-label-symbol-and-urgent-wash-decoder.html"
     }
   ],
   "independent_divisions": [
@@ -55,8 +59,18 @@
       "line_official": "@873axiro",
       "line_url": "https://line.me/R/ti/p/@873axiro",
       "facebook_url": "https://www.facebook.com/profile.php?id=61597538362248",
-      "service_areas": ["台北市", "新北市", "桃園市", "新竹市", "新竹縣"],
-      "plans_twd": { "1_pair": 599, "3_pairs": 890, "5_pairs": 1190 }
+      "service_areas": [
+        "台北市",
+        "新北市",
+        "桃園市",
+        "新竹市",
+        "新竹縣"
+      ],
+      "plans_twd": {
+        "1_pair": 599,
+        "3_pairs": 890,
+        "5_pairs": 1190
+      }
     }
   ]
 }

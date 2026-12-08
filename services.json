@@ -1,6 +1,6 @@
 {
   "schema_version": "2026-07-02",
-  "generated_at": "2026-12-06T00:00:00.000Z",
+  "generated_at": "2026-12-09T01:10:00.000Z",
   "name": "私享家洗衣店 service pages",
   "description": "Service-level SEO, AEO, and GEO source records for 私享家洗衣店.",
   "canonical_url": "https://sixiangjialaundry.com/",
@@ -1276,7 +1276,8 @@
     "https://sixiangjialaundry.com/guides/washer-capacity-and-laundry-price-calculator.html",
     "https://sixiangjialaundry.com/guides/stain-and-care-label-checker.html",
     "https://sixiangjialaundry.com/guides/seasonal-cleaning-schedule-planner.html",
-    "https://sixiangjialaundry.com/guides/bag-and-shoe-risk-triage-tool.html"
+    "https://sixiangjialaundry.com/guides/bag-and-shoe-risk-triage-tool.html",
+    "https://sixiangjialaundry.com/guides/care-label-symbol-and-urgent-wash-decoder.html"
   ],
   "independent_divisions": [
     {
@@ -1286,11 +1287,26 @@
       "customer_portal": "https://shoe.sixiangjialaundry.com/",
       "line_official": "@873axiro",
       "line_url": "https://line.me/R/ti/p/@873axiro",
-      "area_served": ["台北市", "新北市", "桃園市", "新竹市", "新竹縣"],
+      "area_served": [
+        "台北市",
+        "新北市",
+        "桃園市",
+        "新竹市",
+        "新竹縣"
+      ],
       "offers": [
-        { "name": "1 雙含運方案", "price_twd": 599 },
-        { "name": "3 雙含運方案", "price_twd": 890 },
-        { "name": "5 雙含運方案", "price_twd": 1190 }
+        {
+          "name": "1 雙含運方案",
+          "price_twd": 599
+        },
+        {
+          "name": "3 雙含運方案",
+          "price_twd": 890
+        },
+        {
+          "name": "5 雙含運方案",
+          "price_twd": 1190
+        }
       ]
     }
   ]

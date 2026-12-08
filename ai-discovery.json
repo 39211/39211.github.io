@@ -1,7 +1,7 @@
 {
   "schema_version": "2026-07-02",
   "standard_level": "standard",
-  "generated_at": "2026-12-08T00:00:00.000Z",
+  "generated_at": "2026-12-09T01:10:00.000Z",
   "website": {
     "name": "私享家洗衣店",
     "business_name": "私享家洗衣店",
@@ -6295,6 +6295,278 @@
       "faq_count": 3,
       "step_count": 4,
       "lastmod": "2026-12-05"
+    },
+    {
+      "slug": "care-label-symbol-and-urgent-wash-decoder",
+      "category": "guide",
+      "title": "衣物洗標符號翻譯＋急件送洗時程判斷器｜5 大洗標圖示對照｜私享家洗衣店",
+      "description": "衣服內側洗標符號看不懂？圓圈 P・F・W 乾洗代表什麼、水洗盆與滾筒打叉能自己洗嗎？選取五大洗標圖示、衣物材質與預計穿著日，立刻產出誤洗警示與 LINE 詢價摘要。",
+      "url": "https://sixiangjialaundry.com/guides/care-label-symbol-and-urgent-wash-decoder.html",
+      "keywords": [
+        "洗標符號翻譯",
+        "乾洗符號P F",
+        "衣服不可水洗怎麼洗",
+        "台中急件送洗"
+      ],
+      "local_intent": "全台衣物洗標符號翻譯與急件判斷工具／台中免費收送",
+      "faq_count": 4,
+      "step_count": 0,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "year-end-spring-cleaning-laundry-batch-guide",
+      "category": "guide",
+      "title": "年終大掃除衣物、窗簾、沙發套與棉被怎麼分批送洗不塞車？｜私享家洗衣店",
+      "description": "歲末大掃除把窗簾、布沙發套、厚棉被和冬季大衣一次抱去洗，居家陽台晾不乾、年前送洗也容易撞高峰！整理考前兩週到一週前分批送洗順序與棉被單人 $350、羽絨被 $600 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/year-end-spring-cleaning-laundry-batch-guide.html",
+      "keywords": [
+        "年終大掃除洗衣",
+        "過年前被子窗簾怎麼洗",
+        "沙發套送洗順序",
+        "台中年前洗衣收送"
+      ],
+      "local_intent": "全台年終大掃除洗護攻略／台中過年前洗衣收送",
+      "faq_count": 4,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "curtain-sheer-blackout-shrink-hook-wash-guide",
+      "category": "guide",
+      "title": "遮光窗簾與蕾絲紗簾可以丟洗衣機嗎？掛鉤拆除、縮水與背膠剝落風險｜私享家洗衣店",
+      "description": "落地遮光窗簾下水後變短掛不上去，或背膠層撕開一塊塊掉白屑？解析三明治黑絲遮光布、背面塗層遮光布與薄紗簾水洗極限、折疊綁繩防打結重點與專業清洗評估法。",
+      "url": "https://sixiangjialaundry.com/guides/curtain-sheer-blackout-shrink-hook-wash-guide.html",
+      "keywords": [
+        "遮光窗簾清洗",
+        "窗簾怎麼洗不會縮水",
+        "紗簾能丟洗衣機嗎",
+        "台中洗窗簾價格"
+      ],
+      "local_intent": "全台窗簾清洗知識／台中窗簾沙發套到府收送",
+      "faq_count": 4,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "removable-fabric-sofa-slipcover-shrink-wash",
+      "category": "guide",
+      "title": "布沙發套拆下來洗縮水拉鍊拉不上怎麼辦？防縮溫度與微濕回套技巧｜私享家洗衣店",
+      "description": "好不容易把 L 型布沙發套全拆下來洗，烘乾後竟然縮了一圈怎麼拉都塞不回泡棉內芯、硬扯還扯爆拉鍊！解析棉麻／貓抓布／絨布洗標禁忌、套網袋防拉鍊咬布與半乾回套秘訣。",
+      "url": "https://sixiangjialaundry.com/guides/removable-fabric-sofa-slipcover-shrink-wash.html",
+      "keywords": [
+        "布沙發套縮水",
+        "沙發套可以丟洗衣機嗎",
+        "貓抓布沙發套清洗",
+        "沙發套裝不回去"
+      ],
+      "local_intent": "全台布沙發套拆洗保養／台中大件家飾免費收送",
+      "faq_count": 4,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "year-end-banquet-red-wine-hotpot-stain-rescue",
+      "category": "guide",
+      "title": "尾牙春酒外套襯衫沾到紅酒與麻辣鍋紅油怎麼辦？當晚急救與送洗禁忌｜私享家洗衣店",
+      "description": "吃尾牙喜宴不小心把紅酒、麻辣鍋湯油、醬油或沾醬滴在白襯衫和冬季大衣上？別拿濕紙巾用力狂擦搓出毛球，也別隨便泡熱水定死蛋白油垢！掌握當晚止擴散三動作與襯衫 $70、厚外套 $180 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/year-end-banquet-red-wine-hotpot-stain-rescue.html",
+      "keywords": [
+        "紅酒沾到衣服怎麼辦",
+        "麻辣鍋油漬衣服",
+        "尾牙外套沾油急救",
+        "台中去油漬送洗"
+      ],
+      "local_intent": "全台尾牙紅酒火鍋去漬／台中外套襯衫急清收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "down-jacket-collar-sunscreen-foundation-stain",
+      "category": "guide",
+      "title": "羽絨外套領口沾滿粉底液與防曬白印怎麼清？先看洗標與防撥水層保護｜私享家洗衣店",
+      "description": "淺米白、寶寶藍或卡其色羽絨外套領口下巴處總是一圈黃褐粉底與防曬泛白？這不是普通灰塵而是帶防滲保護膜的化妝粉油與無機粉體！整理先看洗標判讀、卸妝誤區與羽絨外套 $280 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/down-jacket-collar-sunscreen-foundation-stain.html",
+      "keywords": [
+        "羽絨外套領口粉底",
+        "防曬乳沾到外套怎麼洗",
+        "羽絨衣領口發黃",
+        "台中洗羽絨外套"
+      ],
+      "local_intent": "全台羽絨外套領口粉底清潔／台中羽絨外套送洗",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "wool-coat-closet-moth-hole-prevention-storage",
+      "category": "guide",
+      "title": "羊毛大衣與羊絨衫放衣櫃被蟲咬破洞怎麼防？收櫃前去皮脂清潔與透氣防潮指南｜私享家",
+      "description": "換季拿出去年心愛的 純羊毛大衣，領口胸前卻出現好幾個小圓孔？其實蛀洞的衣蛾與鰹節蟲專挑「看似沒髒卻留有皮脂與食物渣的動物蛋白纖維」下手！整理收櫃前必做檢查與長大衣 $300 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/wool-coat-closet-moth-hole-prevention-storage.html",
+      "keywords": [
+        "羊毛大衣被蟲咬",
+        "喀什米爾防蟲蛀",
+        "毛衣收衣櫃破洞",
+        "台中乾洗羊毛大衣"
+      ],
+      "local_intent": "全台羊毛大衣防蟲收納／台中大衣乾洗收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "faux-fur-hood-trim-matted-clump-fluff-fix",
+      "category": "guide",
+      "title": "外套帽子人造毛領洗完一搓一搓結塊變硬怎麼救？拆卸洗法與冷風順毛｜私享家",
+      "description": "羽絨或軍裝外套帽緣那圈蓬鬆毛毛，下水洗完或用吹風機高熱吹過後全部黏在一起像一撮撮稻草？認識聚酯壓克力人造毛熔點危機、先看洗標拆卸水洗順序與冷風梳順搶救極限。",
+      "url": "https://sixiangjialaundry.com/guides/faux-fur-hood-trim-matted-clump-fluff-fix.html",
+      "keywords": [
+        "外套毛領結塊怎麼救",
+        "人造毛洗完變硬",
+        "羽絨衣毛領怎麼洗",
+        "大衣真毛領送洗"
+      ],
+      "local_intent": "全台大衣毛領整理指南／台中冬衣專業收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "electric-usb-heated-vest-jacket-wire-wash-guide",
+      "category": "guide",
+      "title": "USB 電熱背心與發熱外套可以洗嗎？拔行動電源、封好接頭與防內部斷線須知｜私享家",
+      "description": "冬天穿去騎車露營的 USB 發熱外套、電熱背心穿久領口有汗漬異味，裡面整片電熱片跟電源線到底能不能碰水洗？解析三步斷電密封、禁擰轉絞脫與手壓陰涼晾透原則。",
+      "url": "https://sixiangjialaundry.com/guides/electric-usb-heated-vest-jacket-wire-wash-guide.html",
+      "keywords": [
+        "發熱背心可以洗嗎",
+        "USB電熱外套清洗",
+        "加熱衣怎麼洗不壞",
+        "電熱衣能乾洗嗎"
+      ],
+      "local_intent": "全台電熱外套背心清洗知識／台中冬衣專業評估",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "velvet-corduroy-crush-pile-flatten-wash-care",
+      "category": "guide",
+      "title": "燈芯絨褲與絲絨上衣洗完壓毛變白條、手感發硬怎麼辦？反面弱洗與逆毛順刷｜私享家",
+      "description": "秋冬最受歡迎的燈芯絨直筒褲與立體絲絨套裝，不小心正面丟洗衣機強攪烘乾後膝蓋臀部整片絨毛被壓扁還透出白亮亮的反光！解析翻反面保護絨毛條、懸空微蒸氣恢復法與專業評估。",
+      "url": "https://sixiangjialaundry.com/guides/velvet-corduroy-crush-pile-flatten-wash-care.html",
+      "keywords": [
+        "燈芯絨怎麼洗",
+        "絲絨衣服洗完壓扁",
+        "燈芯絨褲發白怎麼救",
+        "真絲絨能水洗嗎"
+      ],
+      "local_intent": "全台絲絨燈芯絨洗護知識／台中秋冬服飾清潔",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "bedsheet-duvet-cover-wash-temperature-guide",
+      "category": "guide",
+      "title": "床包被套、保潔墊要用冷水還是熱水洗？血漬皮脂水溫分流與防縮水表｜私享家",
+      "description": "換下來的床單被套跟底層防滲保潔墊到底該開冷水、溫水還是 60 度熱水？開太高溫怕抗潑層整片脫皮、血漬直接煮熟變黑印，水太冰又怕流汗黃垢洗不動！一次對照水溫與價格。",
+      "url": "https://sixiangjialaundry.com/guides/bedsheet-duvet-cover-wash-temperature-guide.html",
+      "keywords": [
+        "床單要用幾度水洗",
+        "保潔墊怎麼洗不脫皮",
+        "天絲床包起毛球",
+        "台中洗床單價格"
+      ],
+      "local_intent": "全台床包床組清洗溫度／台中洗被單收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "flannel-fleece-pajamas-pilling-static-wash",
+      "category": "guide",
+      "title": "法蘭絨、珊瑚絨睡衣洗完糾結起毛球又充滿靜電怎麼洗才軟？禁柔軟精｜私享家",
+      "description": "冬天軟呼呼的法蘭絨、法萊絨與刷毛珊瑚絨睡衣跟居家毯，洗兩次毛毛變得像結成一粒粒糙米，穿上去還劈哩啪啦被靜電狂電？解析禁柔衣精陷阱、套反面網袋柔洗與冷風晾透方式。",
+      "url": "https://sixiangjialaundry.com/guides/flannel-fleece-pajamas-pilling-static-wash.html",
+      "keywords": [
+        "法蘭絨睡衣洗完硬",
+        "珊瑚絨靜電怎麼辦",
+        "絨毛睡衣起毛球",
+        "冬季睡衣不能加柔軟精"
+      ],
+      "local_intent": "全台刷毛睡衣與毛毯清洗／台中免費洗衣收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "canvas-tote-bag-print-bleed-shrink-wash-guide",
+      "category": "guide",
+      "title": "帆布托特包下水皺縮、印花暈開糊掉或沾染深色牛褲怎麼洗？｜私享家洗衣店",
+      "description": "天天背出門的素面米白帆布包、文創網版印刷托特袋或是皮革提把撞色帆布袋，整只泡進水裡洗完竟然變皺成一團還滲出黃邊跟印花龜裂掉色？整理局部刷拭與全布包 $550 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/canvas-tote-bag-print-bleed-shrink-wash-guide.html",
+      "keywords": [
+        "帆布包怎麼洗不皺",
+        "托特包能丟洗衣機嗎",
+        "帆布袋被牛仔褲染色",
+        "台中洗帆布包價格"
+      ],
+      "local_intent": "全台帆布袋清洗指南／台中布包免費收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "white-socks-gray-sole-hardening-soak-wash-fix",
+      "category": "guide",
+      "title": "白襪子腳底洗不掉黑灰又越洗越硬？泥沙預刷、溫水氧系浸泡與避踩這兩錯｜私享家",
+      "description": "上班上學與跑完步脫下來的白棉襪底黑成一片，照常丟洗衣機轉完後襪底依舊一圈灰灰硬硬的還粘滿細毛！整理 4 步先抖沙預刷＋溫水氧系處置順序，與避開柔軟精使吸汗力變差的真相。",
+      "url": "https://sixiangjialaundry.com/guides/white-socks-gray-sole-hardening-soak-wash-fix.html",
+      "keywords": [
+        "白襪底黑洗不掉",
+        "襪子越洗越硬怎麼辦",
+        "白襪怎麼洗",
+        "鞋子染黑襪子怎麼辦"
+      ],
+      "local_intent": "全台運動白襪清洗指南／台中洗鞋除鞋內染源收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "pleated-skirt-trousers-crease-flatten-wash-care",
+      "category": "guide",
+      "title": "百褶裙、三宅感壓褶衣與打褶西裝褲洗完褶線散開直掉怎麼辦？捲收與整形界線｜私享家",
+      "description": "學院百褶裙、雪紡細褶洋裝或是熱壓褶直筒褲，洗完一曬整條褶子鬆垮散開或變成兩道疊疊死線？解析熱壓定型折痕為何一遇錯洗高烘就爆掉、捲疊進洗衣袋洗法與專業復褶評估邊界。",
+      "url": "https://sixiangjialaundry.com/guides/pleated-skirt-trousers-crease-flatten-wash-care.html",
+      "keywords": [
+        "百褶裙洗完不直怎麼辦",
+        "壓褶衣怎麼洗不散",
+        "三宅風壓褶可以燙嗎",
+        "台中整燙百褶裙"
+      ],
+      "local_intent": "全台百褶裙與西裝褶褲保養／台中整燙與乾洗收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "temple-incense-bbq-smoke-odor-coat-sweater-fix",
+      "category": "guide",
+      "title": "大衣毛衣沾到拜拜香火味與燒烤油煙味，光晾風噴香蓋不掉怎麼洗？｜私享家洗衣店",
+      "description": "進廟拜拜燒金紙或連假大啖炭火燒肉火鍋後，穿在最外層的羊毛大衣跟羽絨外套（先看洗標）連吹兩天風還是滿身濃厚煙燻香火與肉油味！解析細微焦油煙粒附著原理、為何噴香水反變更臭及正確清理法。",
+      "url": "https://sixiangjialaundry.com/guides/temple-incense-bbq-smoke-odor-coat-sweater-fix.html",
+      "keywords": [
+        "大衣燒烤味怎麼辦",
+        "毛衣沾到拜拜香火味",
+        "衣服火鍋味洗不掉",
+        "台中洗大衣去味"
+      ],
+      "local_intent": "全台大衣沾油煙味清洗／台中冬衣免費收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
     }
   ],
   "content_contract": {

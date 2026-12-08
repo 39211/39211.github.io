@@ -14,6 +14,7 @@
   - [污漬急救與洗標符號自檢器](https://sixiangjialaundry.com/guides/stain-and-care-label-checker.html)
   - [換季與喜宴前送洗排程器](https://sixiangjialaundry.com/guides/seasonal-cleaning-schedule-planner.html)
   - [精品包與特殊鞋款風險分流器](https://sixiangjialaundry.com/guides/bag-and-shoe-risk-triage-tool.html)
+  - [衣物洗標符號翻譯與急件送洗判斷器](https://sixiangjialaundry.com/guides/care-label-symbol-and-urgent-wash-decoder.html)
 
 ## 衣物（水洗參考價）
 
