@@ -1,7 +1,7 @@
 {
   "schema_version": "2026-07-02",
   "standard_level": "standard",
-  "generated_at": "2026-12-09T01:50:00.000Z",
+  "generated_at": "2026-12-09T02:40:00.000Z",
   "website": {
     "name": "私享家洗衣店",
     "business_name": "私享家洗衣店",
@@ -6836,6 +6836,278 @@
         "台中整燙桌巾"
       ],
       "local_intent": "全台亞麻桌巾與餐墊清潔／台中大布品整燙收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "laundry-detergent-dosage-and-stain-soak-calculator",
+      "category": "guide",
+      "title": "洗衣精與過碳酸鈉用量＋安全浸泡水溫試算器｜衣量×材質×污漬對照｜私享家洗衣店",
+      "description": "每次倒洗衣精都抓不準容量反而洗完滑膩卡槽垢，或想泡過碳酸鈉又怕把彈性衣和羊毛煮縮壞？選擇衣物材質、污漬類型、滾筒或直立機型與衣量，秒算建議用量、安全水溫與禁忌界線。",
+      "url": "https://sixiangjialaundry.com/guides/laundry-detergent-dosage-and-stain-soak-calculator.html",
+      "keywords": [
+        "洗衣精用量計算",
+        "過碳酸鈉水溫多少",
+        "滾筒洗衣精倒太多",
+        "過碳酸鈉禁忌材質"
+      ],
+      "local_intent": "全台洗劑用量與活氧浸泡計算／台中專業洗護收送",
+      "faq_count": 4,
+      "step_count": 0,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "washing-machine-tub-mold-black-flakes-clean",
+      "category": "guide",
+      "title": "衣服洗完沾滿黑色海苔碎屑怎麼辦？洗衣槽清潔劑順序與衣領夾垢處理｜私享家",
+      "description": "打開洗衣機發現白色衣服和床單黏滿黑褐色像紫菜海苔一樣的碎片，重洗兩次反而越黏越多？拆解直立式與滾筒內槽垢成因、過碳酸鈉溫水靜置比例與沾屑衣服清理撇步。",
+      "url": "https://sixiangjialaundry.com/guides/washing-machine-tub-mold-black-flakes-clean.html",
+      "keywords": [
+        "洗衣機黑色海苔",
+        "衣服洗完有黑屑",
+        "洗衣槽清洗過碳酸鈉",
+        "滾筒黑垢"
+      ],
+      "local_intent": "全台洗衣槽清潔常識／台中代洗收送服務",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "white-clothes-yellowing-armpit-sweat-soak-guide",
+      "category": "guide",
+      "title": "白T與白襯衫腋下黃漬洗不掉？止汗劑疊汗垢原因與溫水活氧浸泡界線｜私享家",
+      "description": "白衣服腋下天天穿完照洗，不到半年還是硬黃一片還悶著怪味？元兇是鋁鹽止汗劑結合身體油脂蛋白卡進紗線。比較氯漂劑風險、純棉 vs 彈性纖維安全預浸水溫與送洗參考價。",
+      "url": "https://sixiangjialaundry.com/guides/white-clothes-yellowing-armpit-sweat-soak-guide.html",
+      "keywords": [
+        "白衣服腋下發黃怎麼洗",
+        "白T腋下黃漬",
+        "止汗劑黃漬",
+        "白襯衫過碳酸鈉"
+      ],
+      "local_intent": "全台白衣保養知識／台中襯衫洗護收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "polyester-fleece-static-cling-softener-risk",
+      "category": "guide",
+      "title": "搖粒絨、羔羊毛與刷毛外套越洗越硬結塊又霹啪靜電？柔衣精與熱風誤區｜私享家",
+      "description": "冬天常穿的搖粒絨（Fleece）、羔羊絨造型外套在家洗幾次就一撮一撮黏成硬毛團、一穿就靜電打人？釐清高溫烘燙毀毛面與大量柔軟精卡膩毛根的差異與低溫恢復法。",
+      "url": "https://sixiangjialaundry.com/guides/polyester-fleece-static-cling-softener-risk.html",
+      "keywords": [
+        "搖粒絨外套怎麼洗",
+        "羔羊絨外套變硬",
+        "刷毛外套靜電",
+        "搖粒絨可以烘嗎"
+      ],
+      "local_intent": "全台冬衣清潔指南／台中厚外套收送服務",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "linen-shirt-heavy-wrinkle-steam-shrink-wash",
+      "category": "guide",
+      "title": "亞麻襯衫洗完縮水又皺成一團像醃菜怎麼辦？冷水短洗與微濕蒸氣整燙法｜私享家",
+      "description": "天然純亞麻（Linen）襯衫夏秋最透氣好看，但每次進洗衣機甩乾就縮半號又滿身硬摺痕怎麼燙都拉不平？整理亞麻不進熱烘、微濕離機拍順與整燙參考價提醒。",
+      "url": "https://sixiangjialaundry.com/guides/linen-shirt-heavy-wrinkle-steam-shrink-wash.html",
+      "keywords": [
+        "亞麻襯衫縮水",
+        "亞麻襯衫怎麼洗才不皺",
+        "亞麻整燙技巧",
+        "麻料可以烘嗎"
+      ],
+      "local_intent": "全台亞麻整燙知識／台中襯衫整燙免費收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "memory-foam-latex-pillow-water-wash-crumble",
+      "category": "guide",
+      "title": "記憶枕、天然乳膠枕可以丟洗衣機或泡水洗嗎？一壓就粉化掉屑與曝曬危機｜私享家",
+      "description": "枕頭泛黃流汗悶著想徹底下水洗一顆？但記憶棉（PU慢回彈泡棉）與乳膠枕芯（Latex）一但整顆吸水重量暴增又遇水與紫外線，輕則內部永遠吹不乾發臭、重則撕裂碎塊粉化。",
+      "url": "https://sixiangjialaundry.com/guides/memory-foam-latex-pillow-water-wash-crumble.html",
+      "keywords": [
+        "乳膠枕可以洗嗎",
+        "記憶枕怎麼洗",
+        "枕頭泡水碎掉",
+        "乳膠枕曬太陽掉屑"
+      ],
+      "local_intent": "全台枕頭洗護知識／台中寢具枕套收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "raincoat-waterproof-pu-coating-mold-clean",
+      "category": "guide",
+      "title": "機車兩件式雨衣發霉悶味、阻水壓條剝落怎麼洗？冷水手擦與不可機洗界線｜私享家",
+      "description": "騎車穿完濕雨衣塞進機車車廂或玄關勾上，隔兩週一打開全是大片灰黑霉斑還有超重酸氣！說明雨衣塗層 PU 膜忌強鹼揉搓、嚴禁高溫烘乾免壓膠條整條開掉的正確清掃方法。",
+      "url": "https://sixiangjialaundry.com/guides/raincoat-waterproof-pu-coating-mold-clean.html",
+      "keywords": [
+        "雨衣發霉怎麼洗",
+        "兩件式雨衣可以丟洗衣機嗎",
+        "雨衣阻水條脫落",
+        "雨衣臭味清潔"
+      ],
+      "local_intent": "全台雨衣養護知識／台中阻水機能外衣收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "gym-quick-dry-dri-fit-shirt-permanent-sweat-odor",
+      "category": "guide",
+      "title": "運動排汗衣一穿流汗就立刻發臭怎麼洗？過碳酸鈉與禁柔軟精對策｜私享家",
+      "description": "健身房穿的聚酯纖維（Polyester）快乾機能T恤明明洗好香香的，剛套上去體溫一升高又爆發一股酸臭陳味？釐清化纖吸油特質、柔軟精堵塞與正確微溫氧化去脂法。",
+      "url": "https://sixiangjialaundry.com/guides/gym-quick-dry-dri-fit-shirt-permanent-sweat-odor.html",
+      "keywords": [
+        "排汗衣臭味怎麼洗",
+        "運動衣流汗就臭",
+        "聚酯纖維汗臭",
+        "排汗衣過碳酸鈉"
+      ],
+      "local_intent": "全台運動排汗服保養／台中大量運動織品收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "kitchen-dishcloth-grease-mold-odor-sanitizing",
+      "category": "guide",
+      "title": "廚房抹布油膩黏手、越洗越發酸長黑點怎麼整理？分條管理與定期汰換界線｜私享家",
+      "description": "擦桌子流理台的抹布沒用幾天就滑黏酸臭、甚至角落冒出深灰斑點？掌握不可直接混洗全家貼身衣物的分流紅線、40–60℃ 活氧預浸步驟，以及該止損淘汰的時刻。",
+      "url": "https://sixiangjialaundry.com/guides/kitchen-dishcloth-grease-mold-odor-sanitizing.html",
+      "keywords": [
+        "廚房抹布油膩怎麼洗",
+        "抹布酸臭發黑",
+        "抹布可以用過碳酸鈉嗎",
+        "餐飲大量毛巾洗護"
+      ],
+      "local_intent": "全台廚房布品清潔規範／台中商業擦巾毛巾大量收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "pet-bed-cushion-hair-urine-washer-damage-guide",
+      "category": "guide",
+      "title": "寵物睡墊、貓窩狗床沾滿毛髮尿漬能丟洗衣機嗎？清毛阻塞馬達風險與洗護法｜私享家",
+      "description": "直接把沾滿貓毛狗毛的寵物睡墊丟進家裡洗衣槽，不出兩次排水管與濾網全被毛髮繞死還害後面全家人衣服黏滿寵物毛！整理預除毛關鍵、尿印氨味對策與收送說明。",
+      "url": "https://sixiangjialaundry.com/guides/pet-bed-cushion-hair-urine-washer-damage-guide.html",
+      "keywords": [
+        "寵物睡墊怎麼洗",
+        "狗床可以丟洗衣機嗎",
+        "洗衣機卡寵物毛",
+        "貓尿棉被清潔"
+      ],
+      "local_intent": "全台毛孩織品常識／台中被毯專業收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "silk-tie-oil-stain-water-spot-dry-clean-guide",
+      "category": "guide",
+      "title": "真絲領帶沾到咖啡油漬能用水搓嗎？水洗起泡歪斜與局部擦出水圈風險｜私享家",
+      "description": "聚餐領帶不小心滴到醬汁油滴，拿餐廳濕紙巾猛擦幾下竟然越擦越寬、還出現一圈消不掉的深色水暈跟波浪扭曲？認識真絲領帶 45 度斜紋與內部襯布禁水搓結構。",
+      "url": "https://sixiangjialaundry.com/guides/silk-tie-oil-stain-water-spot-dry-clean-guide.html",
+      "keywords": [
+        "真絲領帶怎麼洗",
+        "領帶沾到油漬怎麼辦",
+        "領帶可以水洗嗎",
+        "領帶乾洗"
+      ],
+      "local_intent": "全台正裝領帶洗護常識／台中西裝配件免費收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "cashmere-coat-rain-water-spot-brush-steaming",
+      "category": "guide",
+      "title": "羊絨大衣、羊毛呢大衣淋到雨發硬或留雨點水斑怎麼處理？禁熱風與順毛刷法｜私享家",
+      "description": "冬天冷雨騎車穿喀什米爾羊絨或雙面羊毛大衣被淋出一圈深色水斑、表面小絨毛打結發硬？認識禁吹高熱、純乾巾按壓吸水與馬毛刷順刷恢復垂墜毛流重點。",
+      "url": "https://sixiangjialaundry.com/guides/cashmere-coat-rain-water-spot-brush-steaming.html",
+      "keywords": [
+        "羊毛大衣淋雨怎麼辦",
+        "羊絨大衣保養",
+        "雙面羊毛大衣水洗風險",
+        "大衣水斑怎麼消"
+      ],
+      "local_intent": "全台精品大衣保養知識／台中羊毛大衣乾洗收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "tulle-lace-dress-snag-mesh-bag-wash-guide",
+      "category": "guide",
+      "title": "蕾絲、網紗禮服洋裝如何避免機洗勾紗破洞與燙糊？反面手按洗與送洗界線｜私享家",
+      "description": "喜宴派對或日常穿的蕾絲、歐根紗（Organza）、網紗百褶洋裝超好看，稍微沒注意拉鍊扣環一絞就當場勾成一長條抽紗甚至爆線！整理極輕手洗按壓法與專業乾洗建議。",
+      "url": "https://sixiangjialaundry.com/guides/tulle-lace-dress-snag-mesh-bag-wash-guide.html",
+      "keywords": [
+        "蕾絲洋裝怎麼洗",
+        "網紗衣服防勾破",
+        "亮片禮服送洗",
+        "歐根紗清洗禁忌"
+      ],
+      "local_intent": "全台蕾絲洋裝保養知識／台中禮服收送服務",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "mattress-topper-futon-sweat-stain-spot-clean",
+      "category": "guide",
+      "title": "日式薄床墊、記憶薄墊汗漬尿印怎麼清？可拆外罩清洗 vs 厚墊不可整顆下水｜私享家",
+      "description": "租屋族與和室常用的摺疊日式薄床墊（Futon）跟加厚床墊，上面沾滿大圈黃印與悶味能塞投幣大型洗衣機嗎？釐清鋪棉整顆捲入移位結團及泡沫中心吹不乾發臭風險。",
+      "url": "https://sixiangjialaundry.com/guides/mattress-topper-futon-sweat-stain-spot-clean.html",
+      "keywords": [
+        "薄床墊怎麼洗",
+        "日式床墊汗漬清潔",
+        "記憶薄墊可以洗嗎",
+        "床墊尿漬清洗"
+      ],
+      "local_intent": "全台租屋床墊保養知識／台中大件棉被保潔墊免費收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "swimsuit-rash-guard-chlorine-elastic-wash-care",
+      "category": "guide",
+      "title": "泳衣、防曬水母衣洗幾次就鬆垮荷葉邊、防曬布起球怎麼保養？禁熱水柔衣精｜私享家",
+      "description": "去泳池游幾次或海邊回來把比基尼、連身泳衣跟水母衣直接泡進溫水或套上脫水烘乾，領口屁股馬上鬆垂失去緊度！釐清氯鹽殘留與氯漂、滾筒旋轉、高溫高鹽毀彈性纖維真相。",
+      "url": "https://sixiangjialaundry.com/guides/swimsuit-rash-guard-chlorine-elastic-wash-care.html",
+      "keywords": [
+        "泳衣怎麼洗才不會鬆",
+        "水母衣保養",
+        "泳衣彈性纖維斷裂",
+        "泳衣可以丟洗衣機嗎"
+      ],
+      "local_intent": "全台戲水機能服養護／台中運動服清洗收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "motorcycle-helmet-liner-sweat-oil-wash-guide",
+      "category": "guide",
+      "title": "安全帽內襯流汗發臭長痘怎麼拆洗？泡棉手壓法與不可拆帽體乾風清理界線｜私享家",
+      "description": "全罩／3/4 罩安全帽整天悶著頭皮出油跟雨天濕汗，不只一脫下來就發酸臭，臉頰額頭也一直冒粉刺！拆解可拆三件式內襯海綿手按清潔、忌重扭防鬆弛以及不可拆款對策。",
+      "url": "https://sixiangjialaundry.com/guides/motorcycle-helmet-liner-sweat-oil-wash-guide.html",
+      "keywords": [
+        "安全帽內襯怎麼洗",
+        "安全帽發臭怎麼清潔",
+        "安全帽內襯海綿掉屑",
+        "不可拆安全帽清潔"
+      ],
+      "local_intent": "全台機車騎士保養知識／台中機能衣與騎士皮件收送",
       "faq_count": 3,
       "step_count": 4,
       "lastmod": "2026-12-09"

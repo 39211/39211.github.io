@@ -1,6 +1,6 @@
 {
   "schema_version": "2026-07-02",
-  "generated_at": "2026-12-09T02:18:00.000Z",
+  "generated_at": "2026-12-09T02:40:00.000Z",
   "language": "zh-Hant-TW",
   "business": {
     "name": "私享家洗衣店（西屯門市）",
@@ -19499,6 +19499,454 @@
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/"
+      }
+    },
+    {
+      "id": "laundry-detergent-dosage-and-stain-soak-calculator-page-summary",
+      "type": "guide_summary",
+      "question": "滾筒與直立洗衣機每次要倒多少洗衣精才不殘留？過碳酸鈉可以用在幾度水與哪些材質？",
+      "answer": "滾筒省水款建議取一般濃縮用量約七五折免卡皂垢長出黑屑；過碳酸鈉限於先用 40℃ 溫水全溶後再泡純白純棉或純聚酯外衣 30–60 分（血漬限 25℃ 以下冷水，羊毛、蠶絲與高彈發熱泳裝禁泡氧鹼粉），高價或難判物件可約台中免費收送評估。",
+      "source_url": "https://sixiangjialaundry.com/guides/laundry-detergent-dosage-and-stain-soak-calculator.html",
+      "local_intent": "全台洗劑用量與活氧浸泡計算／台中專業洗護收送",
+      "keywords": [
+        "洗衣精用量計算",
+        "過碳酸鈉水溫多少",
+        "滾筒洗衣精倒太多",
+        "過碳酸鈉禁忌材質"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "washing-machine-tub-mold-black-flakes-clean-page-summary",
+      "type": "guide_summary",
+      "question": "衣服洗完沾滿像海苔的黑色碎屑怎麼處理？洗衣槽怎麼清才不會越洗越掉屑？",
+      "answer": "先將沾屑濕衣移到乾淨冷水盆漂清或待乾後膠帶黏除（切忌直接高熱烘乾定色）；洗衣機空槽倒入 40–50℃ 溫水加過碳酸鈉浸泡 3–4 小時撈浮渣並跑兩回高水位空洗，若連續掉大片泥膜則需請家電技師拆桶，代洗襯衫與床被可約免費收送。",
+      "source_url": "https://sixiangjialaundry.com/guides/washing-machine-tub-mold-black-flakes-clean.html",
+      "local_intent": "全台洗衣槽清潔常識／台中代洗收送服務",
+      "keywords": [
+        "洗衣機黑色海苔",
+        "衣服洗完有黑屑",
+        "洗衣槽清洗過碳酸鈉",
+        "滾筒黑垢"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "white-clothes-yellowing-armpit-sweat-soak-guide-page-summary",
+      "type": "guide_summary",
+      "question": "白色衣服腋下總是一塊硬黃洗不掉是什麼原因？可以用含氯漂水嗎？",
+      "answer": "主因是含鋁鹽止汗劑加上腋下汗脂卡在紗線慢慢氧化褐變。切忌對純棉以外或已卡止汗劑的白衣亂泡含氯漂水，應先塗少許中性洗液預解蠟油，純棉件確認洗標後用 40℃ 溫水溶勻過碳酸鈉短泡 30–60 分；陳年硬黃僅可評估淡化（襯衫／棉T $70 參考價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/white-clothes-yellowing-armpit-sweat-soak-guide.html",
+      "local_intent": "全台白衣保養知識／台中襯衫洗護收送",
+      "keywords": [
+        "白衣服腋下發黃怎麼洗",
+        "白T腋下黃漬",
+        "止汗劑黃漬",
+        "白襯衫過碳酸鈉"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "polyester-fleece-static-cling-softener-risk-page-summary",
+      "type": "guide_summary",
+      "question": "搖粒絨與羔羊絨造型外套為何越洗越硬結塊又起靜電？還救得回來嗎？",
+      "answer": "主因是把本質為聚酯微纖維的外衣丟進高溫烘乾機燙熔毛尾（此類熱變性屬不可逆硬化），或過量柔軟精卡膩毛根。正確須反面套寬網袋冷水弱洗、禁用高熱烘與過量柔衣精；單純洗劑粘結經專業漂潔鬆毛多可改善（厚外套 $180 參考價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/polyester-fleece-static-cling-softener-risk.html",
+      "local_intent": "全台冬衣清潔指南／台中厚外套收送服務",
+      "keywords": [
+        "搖粒絨外套怎麼洗",
+        "羔羊絨外套變硬",
+        "刷毛外套靜電",
+        "搖粒絨可以烘嗎"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "linen-shirt-heavy-wrinkle-steam-shrink-wash-page-summary",
+      "type": "guide_summary",
+      "question": "亞麻（Linen）襯衫怎麼洗燙才不會縮水、死皺成一團？何時整燙較合適？",
+      "answer": "用冷水柔洗、手動縮短脫水至 30 秒內並徹底禁烘（避免縮 4%–8%）；洗完在尚餘七八分微濕度時抖開領門、寬架懸垂並直接以中低溫蒸氣墊布熨開最省力平順，精細要求亦可委託門市代洗燙（襯衫 $70 參考價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/linen-shirt-heavy-wrinkle-steam-shrink-wash.html",
+      "local_intent": "全台亞麻整燙知識／台中襯衫整燙免費收送",
+      "keywords": [
+        "亞麻襯衫縮水",
+        "亞麻襯衫怎麼洗才不皺",
+        "亞麻整燙技巧",
+        "麻料可以烘嗎"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "memory-foam-latex-pillow-water-wash-crumble-page-summary",
+      "type": "guide_summary",
+      "question": "記憶枕、天然乳膠枕頭可以直接泡水、進洗衣機或拿出去曬太陽嗎？",
+      "answer": "通通禁止！海綿式枕芯吸飽水重量暴增數倍，丟機洗或扭擰極易當場撕斷，直曬高熱則會使橡膠發黃粉化掉屑。平常僅拆洗兩層外布套並以微濕擰乾巾輕點按壓吸收即可；傳統棉枕或羽絨枕可送評估（枕頭 $150 參考價，只能協助淡化黃印）。",
+      "source_url": "https://sixiangjialaundry.com/guides/memory-foam-latex-pillow-water-wash-crumble.html",
+      "local_intent": "全台枕頭洗護知識／台中寢具枕套收送",
+      "keywords": [
+        "乳膠枕可以洗嗎",
+        "記憶枕怎麼洗",
+        "枕頭泡水碎掉",
+        "乳膠枕曬太陽掉屑"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "raincoat-waterproof-pu-coating-mold-clean-page-summary",
+      "type": "guide_summary",
+      "question": "機車兩件式雨衣發霉或悶出味道能丟洗衣機或泡強鹼氯劑水熱水洗嗎？",
+      "answer": "絕對不能機洗、扭擰、用熱水漂水或太陽下高熱久曬，否則阻水壓膠條與 PU 塗層極易當場裂開剝落。應先於通風處輕拂掃掉乾附著，以冷水＋中性洗劑海綿順擦沖清後室內吊掛配合電扇吹乾（滲進膠底的深黑印點僅能減淡評估）。",
+      "source_url": "https://sixiangjialaundry.com/guides/raincoat-waterproof-pu-coating-mold-clean.html",
+      "local_intent": "全台雨衣養護知識／台中阻水機能外衣收送",
+      "keywords": [
+        "雨衣發霉怎麼洗",
+        "兩件式雨衣可以丟洗衣機嗎",
+        "雨衣阻水條脫落",
+        "雨衣臭味清潔"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "gym-quick-dry-dri-fit-shirt-permanent-sweat-odor-page-summary",
+      "type": "guide_summary",
+      "question": "運動排汗衣剛洗好沒味道、一穿出門體溫升高就瞬間臭回來怎麼洗？",
+      "answer": "聚酯纖維極親油又最怕柔軟精與香香豆蠟膜把體脂封在毛孔裡。徹底停用柔衣精、回家先散開濕汗免進包包悶過夜，純化纖（非大燙印膠／非大量氨綸）可用 40℃ 溫水溶過碳酸鈉短浸 30 分洗清；棉T與一般運動衣可交付專業處理（參考價 $70 起）。",
+      "source_url": "https://sixiangjialaundry.com/guides/gym-quick-dry-dri-fit-shirt-permanent-sweat-odor.html",
+      "local_intent": "全台運動排汗服保養／台中大量運動織品收送",
+      "keywords": [
+        "排汗衣臭味怎麼洗",
+        "運動衣流汗就臭",
+        "聚酯纖維汗臭",
+        "排汗衣過碳酸鈉"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "kitchen-dishcloth-grease-mold-odor-sanitizing-page-summary",
+      "type": "guide_summary",
+      "question": "廚房抹布油黏又有一股酸悶味還泛黑點，該怎麼洗才不會污染洗衣機？",
+      "answer": "絕對不可直接與日常衣物混洗！應使用專用小盆先以洗碗精搓帶表層浮油，再泡進 50–60℃ 溫水溶勻過碳酸鈉 30–60 分後戴手套漂清曬透；若已深度發花黑死則果斷淘汰換新。餐廳店家大量擦巾與圍裙可約台中免費收送處理。",
+      "source_url": "https://sixiangjialaundry.com/guides/kitchen-dishcloth-grease-mold-odor-sanitizing.html",
+      "local_intent": "全台廚房布品清潔規範／台中商業擦巾毛巾大量收送",
+      "keywords": [
+        "廚房抹布油膩怎麼洗",
+        "抹布酸臭發黑",
+        "抹布可以用過碳酸鈉嗎",
+        "餐飲大量毛巾洗護"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "pet-bed-cushion-hair-urine-washer-damage-guide-page-summary",
+      "type": "guide_summary",
+      "question": "寵物睡墊或沾到尿的貓窩狗床直接丟洗衣機有多傷機器？該先怎麼清理？",
+      "answer": "未先乾式徹底刮清毛髮就丟機洗，濕毛會繞死排水濾網與泵浦且回黏下一批家人衣服，厚海綿內芯還易悶爛或拉爆車線。必先於乾狀態用橡膠刷／吸塵器刮除九成毛髮、拆外罩進網袋單獨洗並跑一次空槽清水，大件被毯建議傳照評估收送。",
+      "source_url": "https://sixiangjialaundry.com/guides/pet-bed-cushion-hair-urine-washer-damage-guide.html",
+      "local_intent": "全台毛孩織品常識／台中被毯專業收送",
+      "keywords": [
+        "寵物睡墊怎麼洗",
+        "狗床可以丟洗衣機嗎",
+        "洗衣機卡寵物毛",
+        "貓尿棉被清潔"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "silk-tie-oil-stain-water-spot-dry-clean-guide-page-summary",
+      "type": "guide_summary",
+      "question": "真絲領帶吃飯滴到油漬或醬汁可以用濕布擦或丟進洗衣機洗嗎？",
+      "answer": "絕對不要用水洗也別用濕紙巾去揉擦！真絲表面濕搓馬上發毛霧白擴大水圈，斜裁外絲跟內襯一浸水更會永久擰成麻花捲。當下只能用全乾白紙巾垂直輕壓點吸浮油，保持原狀交由專業乾洗溶劑分點評估（須看實品單獨報價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/silk-tie-oil-stain-water-spot-dry-clean-guide.html",
+      "local_intent": "全台正裝領帶洗護常識／台中西裝配件免費收送",
+      "keywords": [
+        "真絲領帶怎麼洗",
+        "領帶沾到油漬怎麼辦",
+        "領帶可以水洗嗎",
+        "領帶乾洗"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "cashmere-coat-rain-water-spot-brush-steaming-page-summary",
+      "type": "guide_summary",
+      "question": "羊毛或羊絨（Cashmere）大衣淋到雨發硬、留出水圈印怎麼處理才不洗壞？",
+      "answer": "忌拿吹風機開熱風急烤與粗巾擦拭。先抖去浮水並以純白乾浴巾垂直輕壓吸水，改寬圓弧木衣架於室內開除濕風乾；全乾後以天然軟衣刷單方向順毛輕刷。若混泥水斑印與長期悶氣應交專業乾洗評估（純毛乾洗需看實品另計）。",
+      "source_url": "https://sixiangjialaundry.com/guides/cashmere-coat-rain-water-spot-brush-steaming.html",
+      "local_intent": "全台精品大衣保養知識／台中羊毛大衣乾洗收送",
+      "keywords": [
+        "羊毛大衣淋雨怎麼辦",
+        "羊絨大衣保養",
+        "雙面羊毛大衣水洗風險",
+        "大衣水斑怎麼消"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "tulle-lace-dress-snag-mesh-bag-wash-guide-page-summary",
+      "type": "guide_summary",
+      "question": "蕾絲與網紗洋裝怎麼洗才不會被勾破、拉鬆或是拿熨斗燙出一個洞？",
+      "answer": "帶拉鍊、亮片或長紗洋裝切忌直接丟機洗攪扭。居家平價素款須先全拉鎖緊拉鍊翻反面、用冷水獨立盆垂直輕按＋大乾白巾滾壓出水，嚴禁高溫乾燙（易一秒熔穿網紗）；重工珠花或真絲裡襯應先送專業看實品評估（洋裝 $250 參考價，精細乾洗另報）。",
+      "source_url": "https://sixiangjialaundry.com/guides/tulle-lace-dress-snag-mesh-bag-wash-guide.html",
+      "local_intent": "全台蕾絲洋裝保養知識／台中禮服收送服務",
+      "keywords": [
+        "蕾絲洋裝怎麼洗",
+        "網紗衣服防勾破",
+        "亮片禮服送洗",
+        "歐根紗清洗禁忌"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "mattress-topper-futon-sweat-stain-spot-clean-page-summary",
+      "type": "guide_summary",
+      "question": "日式摺疊薄床墊或記憶加厚鋪墊髒了發黃能塞大型洗衣機整顆洗嗎？",
+      "answer": "含實心泡棉／乳膠層或無車格的厚棉花墊嚴禁整張泡水機洗，極易扯裂棉絮偏坨且中心悶水發臭。僅可拆下外布套機洗、內裡以乾與微冷水巾按壓吸淨再立起開除濕機吹風；可折有車格之單純化纖棉墊須先看厚薄與洗標（棉被參考價 $350–$500）。",
+      "source_url": "https://sixiangjialaundry.com/guides/mattress-topper-futon-sweat-stain-spot-clean.html",
+      "local_intent": "全台租屋床墊保養知識／台中大件棉被保潔墊免費收送",
+      "keywords": [
+        "薄床墊怎麼洗",
+        "日式床墊汗漬清潔",
+        "記憶薄墊可以洗嗎",
+        "床墊尿漬清洗"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "swimsuit-rash-guard-chlorine-elastic-wash-care-page-summary",
+      "type": "guide_summary",
+      "question": "泳衣與防曬水母衣怎麼清洗才不會穿沒幾次就鬆垮變形或長白絲起球？",
+      "answer": "上岸立刻以大量冷清水洗去餘氯、海鹽與防曬油（忌熱濕悶塞塑膠袋）。回家限於 30℃ 以下冷水加少許中性洗液手壓清洗 3–5 分鐘，忌機洗扭擰、忌柔軟精強鹼氯劑水與高熱暴曬烘乾，乾毛巾捲壓後陰涼電扇吹平放透乾；已冒白鬚斷絲與烘鬆無法回復。",
+      "source_url": "https://sixiangjialaundry.com/guides/swimsuit-rash-guard-chlorine-elastic-wash-care.html",
+      "local_intent": "全台戲水機能服養護／台中運動服清洗收送",
+      "keywords": [
+        "泳衣怎麼洗才不會鬆",
+        "水母衣保養",
+        "泳衣彈性纖維斷裂",
+        "泳衣可以丟洗衣機嗎"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "motorcycle-helmet-liner-sweat-oil-wash-guide-page-summary",
+      "type": "guide_summary",
+      "question": "機車安全帽內襯流汗發酸長痘該怎麼拆下來洗？能不能丟洗衣機或拿去曬太陽？",
+      "answer": "不能丟洗衣機也不能用力扭擰與陽光直曬！拆下前先拍照記好扣位，改用 30–35℃ 微溫水配溫和洗髮精或中性洗液在臉盆手掌輕輕按壓 10 分鐘洗去頭皮油垢，換厚白乾毛巾重壓吸水九成並於室內電扇除濕吹透；不可拆帽建議勤換洗吸汗薄頭套搭配局部微擦吹乾。",
+      "source_url": "https://sixiangjialaundry.com/guides/motorcycle-helmet-liner-sweat-oil-wash-guide.html",
+      "local_intent": "全台機車騎士保養知識／台中機能衣與騎士皮件收送",
+      "keywords": [
+        "安全帽內襯怎麼洗",
+        "安全帽發臭怎麼清潔",
+        "安全帽內襯海綿掉屑",
+        "不可拆安全帽清潔"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
       }
     }
   ]

@@ -16,6 +16,7 @@
   - [精品包與特殊鞋款風險分流器](https://sixiangjialaundry.com/guides/bag-and-shoe-risk-triage-tool.html)
   - [衣物洗標符號翻譯與急件送洗判斷器](https://sixiangjialaundry.com/guides/care-label-symbol-and-urgent-wash-decoder.html)
   - [室內除濕機乾衣時間與擺位試算器](https://sixiangjialaundry.com/guides/dehumidifier-indoor-drying-time-calculator.html)
+  - [洗衣精與過碳酸鈉用量及安全浸泡水溫試算器](https://sixiangjialaundry.com/guides/laundry-detergent-dosage-and-stain-soak-calculator.html)
 
 ## 衣物（水洗參考價）
 
