@@ -1,7 +1,7 @@
 {
   "schema_version": "2026-07-02",
   "standard_level": "standard",
-  "generated_at": "2026-12-09T01:10:00.000Z",
+  "generated_at": "2026-12-09T01:50:00.000Z",
   "website": {
     "name": "私享家洗衣店",
     "business_name": "私享家洗衣店",
@@ -6564,6 +6564,278 @@
         "台中洗大衣去味"
       ],
       "local_intent": "全台大衣沾油煙味清洗／台中冬衣免費收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "dehumidifier-indoor-drying-time-calculator",
+      "category": "guide",
+      "title": "室內除濕機乾衣時間＋防悶臭擺位試算器｜坪數×公升數×衣量對照｜私享家洗衣店",
+      "description": "下雨天在室內開除濕機曬衣服要吹幾個小時才乾、才不會晾出悶酸味？選擇房間坪數、除濕機日除濕力、有無開電扇與衣服厚重度，立刻算出預估時數、防酸警告與大被外套 $280／$600 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/dehumidifier-indoor-drying-time-calculator.html",
+      "keywords": [
+        "除濕機晾衣服要多久",
+        "室內晾衣服臭怎麼辦",
+        "除濕機配電風扇擺位",
+        "冬被晾不乾送洗"
+      ],
+      "local_intent": "全台室內除濕機乾衣時間計算／台中厚冬被與衣外套收送",
+      "faq_count": 4,
+      "step_count": 0,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "thermal-underwear-heattech-pilling-elastic-wash",
+      "category": "guide",
+      "title": "發熱衣越洗越不暖、起毛球又鬆垮變大件？禁柔軟精與冷水網袋洗法｜私享家洗衣店",
+      "description": "穿了一兩季的發熱衣突然覺得不保暖還一直冒靜電、領口袖口鬆成荷葉邊？關鍵出在衣物柔軟精封死微細吸濕發熱孔道加上高溫熱烘毀掉聚氨酯彈性紗！整理正確冷洗保命步驟。",
+      "url": "https://sixiangjialaundry.com/guides/thermal-underwear-heattech-pilling-elastic-wash.html",
+      "keywords": [
+        "發熱衣怎麼洗",
+        "發熱衣越洗越不暖",
+        "發熱衣可以加柔軟精嗎",
+        "發熱衣起毛球"
+      ],
+      "local_intent": "全台發熱衣保養常識／台中冬季織品洗護",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "merino-wool-base-layer-hiking-shirt-wash",
+      "category": "guide",
+      "title": "美麗諾羊毛底層衣、登山排汗衫可以丟洗衣機嗎？禁酵素與防縮水洗法｜私享家",
+      "description": "爬山露營穿的美麗諾羊毛（Merino Wool）保暖內衣，穿好幾天都沒什麼汗臭味，回家想徹底清一次卻洗成童裝小號還破洞？認識蛋白分解酵素禁區、中性冷水洗程與禁止柔衣精原則。",
+      "url": "https://sixiangjialaundry.com/guides/merino-wool-base-layer-hiking-shirt-wash.html",
+      "keywords": [
+        "美麗諾羊毛怎麼洗",
+        "登山羊毛衣洗縮水",
+        "Merino羊毛洗衣精",
+        "羊毛排汗衣破洞"
+      ],
+      "local_intent": "全台戶外美麗諾羊毛保養／台中冬衣專業洗護",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "yoga-leggings-sports-bra-sweat-odor-wash",
+      "category": "guide",
+      "title": "瑜珈褲與運動內衣洗完鬆掉還悶汗酸味？拔胸墊分洗與禁柔軟精｜私享家洗衣店",
+      "description": "穿去重訓跑跳的高彈力瑜珈緊身褲和運動內衣，用芳香洗衣精搭配柔軟精越洗竟然汗味越卡越深、穿沒幾個月大腿內側彈性還疲乏泛白！整理拔襯墊、禁柔軟精與低溫晾乾守則。",
+      "url": "https://sixiangjialaundry.com/guides/yoga-leggings-sports-bra-sweat-odor-wash.html",
+      "keywords": [
+        "瑜珈褲怎麼洗",
+        "運動內衣洗完臭",
+        "緊身褲不能加柔軟精",
+        "運動服汗臭洗法"
+      ],
+      "local_intent": "全台運動服飾與瑜珈褲保養／台中免費洗衣收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "baseball-cap-sweatband-brim-deform-wash-care",
+      "category": "guide",
+      "title": "棒球帽、老帽額頭汗帶一圈泛白黃漬怎麼洗才不把帽沿壓歪？｜私享家洗衣店",
+      "description": "平常戴出門遮陽的棉質老帽、硬挺棒球帽，內圈額頭貼著的止汗條吸滿汗鹽泛出明顯白線與微黃油圈，直接丟洗衣機攪完竟然整頂帽頂凹垮、帽舌裡面硬襯變軟捲起來？整理安全清潔與帽款 $80 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/baseball-cap-sweatband-brim-deform-wash-care.html",
+      "keywords": [
+        "棒球帽怎麼洗",
+        "老帽汗漬發黃",
+        "鴨舌帽洗完變形",
+        "洗帽價格"
+      ],
+      "local_intent": "全台棒球帽老帽清洗知識／台中洗帽收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "winter-scarf-fringe-tangle-wool-acrylic-wash",
+      "category": "guide",
+      "title": "羊毛圍巾、喀什米爾與流蘇披肩洗完捲打結又起球怎麼辦？｜私享家洗衣店",
+      "description": "冬天圍在脖子天天磨著唇膏底妝的厚羊毛格紋圍巾跟流蘇大披肩，自己泡水一攪後兩端流蘇全部絞成幾團死結、摸起來粗糙刺臉還短了一截？整理流蘇編束網袋洗法與圍巾 $80 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/winter-scarf-fringe-tangle-wool-acrylic-wash.html",
+      "keywords": [
+        "羊毛圍巾怎麼洗",
+        "喀什米爾圍巾縮水",
+        "圍巾流蘇打結怎麼辦",
+        "洗圍巾價格"
+      ],
+      "local_intent": "全台羊絨圍巾洗護／台中冬季配件免費收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "baby-clothes-milk-stain-yellow-storage-wash",
+      "category": "guide",
+      "title": "恩典牌嬰兒服、寶寶紗布衣收半年泛出黃斑奶漬怎麼洗？蛋白預分解順序｜私享家",
+      "description": "接手親友保留下來的超可愛寶寶連身兔裝、圍兜跟紗布巾，開箱發現上次穿時以為洗淨的胸口領圍放了幾個月竟浮滿淡淡黃褐奶垢印？整理冷水酵素／溫和氧系淡化法與不可猛用芳香強劑原因。",
+      "url": "https://sixiangjialaundry.com/guides/baby-clothes-milk-stain-yellow-storage-wash.html",
+      "keywords": [
+        "嬰兒衣服泛黃怎麼洗",
+        "恩典牌黃漬奶垢",
+        "寶寶衣服奶漬淡化",
+        "過碳酸鈉洗嬰兒衣服"
+      ],
+      "local_intent": "全台嬰兒衣物去奶黃漬／台中兒童用品冬衣收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "school-uniform-white-shirt-collar-ring-wash",
+      "category": "guide",
+      "title": "學生白制服、上班白襯衫領口跟腋下汗黑圈怎麼洗？乾燥先預處理才有用｜私享家",
+      "description": "每天穿的學生白襯衫跟上班族牛津襯衫，才穿一個月後頸領邊就浮出一圈黑黃黑黃的油污圈、腋下還微發硬！直接丟進機洗十次都不會掉，關鍵都在下水前「乾燥先塗一點油脂乳化」。",
+      "url": "https://sixiangjialaundry.com/guides/school-uniform-white-shirt-collar-ring-wash.html",
+      "keywords": [
+        "白襯衫領口黃怎麼洗",
+        "學生白制服衣領黑",
+        "上班襯衫怎麼保養",
+        "台中洗襯衫價格"
+      ],
+      "local_intent": "全台白制服與襯衫清洗／台中襯衫整燙收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "chef-coat-apron-heavy-kitchen-grease-wash",
+      "category": "guide",
+      "title": "餐飲廚師服、工作圍裙卡滿厚重油煙油耗味怎麼洗？溫水預溶與烘衣禁忌｜私享家",
+      "description": "廚房內場每天穿的厚帆布圍裙、白色雙排釦廚師服，洗完乾了一摸還是滑黏黏、有一股濃濃舊炸鍋油耗味？最怕洗沒乾淨直接丟高熱烘衣機引發高風險！整理安全洗油脂法與專業處理界線。",
+      "url": "https://sixiangjialaundry.com/guides/chef-coat-apron-heavy-kitchen-grease-wash.html",
+      "keywords": [
+        "廚師服重油怎麼洗",
+        "餐飲圍裙油耗味",
+        "工作服去油方法",
+        "台中商用工作服送洗"
+      ],
+      "local_intent": "全台廚師工作服去油知識／台中店家工作服收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "hair-salon-spa-towel-oil-odor-fire-risk-wash",
+      "category": "guide",
+      "title": "美髮沙龍與按摩店毛巾卡精油油耗味還發硬怎麼洗？殘油氧化與送洗考量｜私享家",
+      "description": "美容 SPA 按摩巾、理髮店擦髮浴巾每天沾滿植物推拿油與造型慕斯髮蠟，洗好放摺起來摸著還是微油甚至散出濃重油耗味？提醒殘油堆疊後不可再丟高熱大烘機之高危知識與正確預洗順序。",
+      "url": "https://sixiangjialaundry.com/guides/hair-salon-spa-towel-oil-odor-fire-risk-wash.html",
+      "keywords": [
+        "SPA毛巾精油味怎麼洗",
+        "美容院毛巾硬",
+        "理髮店毛巾清洗",
+        "台中洗店家毛巾"
+      ],
+      "local_intent": "全台沙龍精油毛巾清洗知識／台中店家商用布品收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "backpack-shoulder-strap-sweat-salt-foam-wash",
+      "category": "guide",
+      "title": "後背包背帶與背部海綿墊滿是白鹽汗漬印怎麼洗？泡棉手壓清與禁烘｜私享家",
+      "description": "天天背去通勤、爬山或背電腦的機能尼龍後背包，兩側厚實減壓背帶跟網布背墊乾後浮滿一圈白白硬硬的汗鹽印跟汗酸味！整理不讓夾層泡棉碎爛變形的正確清洗方法與背包 $500 參考價。",
+      "url": "https://sixiangjialaundry.com/guides/backpack-shoulder-strap-sweat-salt-foam-wash.html",
+      "keywords": [
+        "後背包怎麼洗",
+        "背包背帶白色汗漬",
+        "後背包泡棉洗完碎",
+        "台中洗後背包價格"
+      ],
+      "local_intent": "全台後背包清洗保養／台中洗包免費收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "suede-snow-boot-water-stain-salt-mark-care",
+      "category": "guide",
+      "title": "雪靴與麂皮短靴出國踩融雪沾到白鹽圈與雨水漬怎麼辦？塞紙吸潮｜私享家洗衣店",
+      "description": "趁寒假飛日本韓國或歐美賞雪踩進融雪鹽水裡，麂皮短靴跟羊皮毛一體雪靴一回到飯店全乾後，鞋頭竟然結出一圈硬硬白白的水線跟融雪鹽巴痕！整理馬上塞報紙吸水與麂皮禁強擦清理極限。",
+      "url": "https://sixiangjialaundry.com/guides/suede-snow-boot-water-stain-salt-mark-care.html",
+      "keywords": [
+        "雪靴水痕白圈怎麼辦",
+        "麂皮鹽漬清洗",
+        "北海道雪靴發白",
+        "台中洗雪靴價格"
+      ],
+      "local_intent": "全台雪靴與麂皮鹽漬處理／台中洗靴收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "silk-pillowcase-hair-oil-dull-handwash-care",
+      "category": "guide",
+      "title": "真絲蠶絲枕頭套越洗越粗硬暗沉？沾護髮油與手洗中性冷壓守則｜私享家洗衣店",
+      "description": "為了護膚少摩擦特別換了真絲 純桑蠶絲枕頭套，才洗三四次原本漂亮光澤不見了、貼臉區域變得像砂紙粗硬還留一大塊護髮油印？整理蛋白真絲禁酵素太陽與冷水手按清原則。",
+      "url": "https://sixiangjialaundry.com/guides/silk-pillowcase-hair-oil-dull-handwash-care.html",
+      "keywords": [
+        "真絲枕頭套怎麼洗",
+        "蠶絲洗完粗糙暗沉",
+        "桑蠶絲枕套變黃",
+        "絲質衣物洗劑推薦"
+      ],
+      "local_intent": "全台真絲蠶絲寢具洗護／台中精緻枕套床組收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "weighted-blanket-glass-beads-washer-limit",
+      "category": "guide",
+      "title": "重力被（加重毯）裡面裝玻璃珠可以丟洗衣機洗嗎？超重傷機與被套分拆法｜私享家",
+      "description": "舒壓助眠的 7 到 10 公斤加重重力被（Weighted Blanket），表布卡滿流汗灰塵卻重得要命，塞進家裡洗衣槽或投幣機洗會把滾筒軸承直接操爆還是壓破裡面小格子灑出一堆微玻璃砂？一次釐清禁忌。",
+      "url": "https://sixiangjialaundry.com/guides/weighted-blanket-glass-beads-washer-limit.html",
+      "keywords": [
+        "重力被可以洗嗎",
+        "加重毯怎麼洗",
+        "玻璃珠棉被丟洗衣機",
+        "加重被送洗"
+      ],
+      "local_intent": "全台重力被清洗須知／台中厚重被套收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "quilted-liner-jacket-onion-stitch-break-wash",
+      "category": "guide",
+      "title": "葫蘆紋衍縫外套、鋪棉內膽輕薄夾克洗完車線斷掉、鋪棉結團怎麼辦？｜私享家",
+      "description": "這兩年超熱門的軍綠色波浪紋／葫蘆格衍縫（Quilted）鋪棉外套與大衣內膽，好容易一勾斷一根車線整塊棉就往外掉鬆或洗完縮成幾球？整理勾線防護法、看懂羽絨vs化纖內膽洗標差別。",
+      "url": "https://sixiangjialaundry.com/guides/quilted-liner-jacket-onion-stitch-break-wash.html",
+      "keywords": [
+        "葫蘆紋外套怎麼洗",
+        "衍縫夾克線斷掉",
+        "鋪棉內膽洗完扁掉",
+        "衍縫外套清洗價格"
+      ],
+      "local_intent": "全台衍縫夾克保養知識／台中冬衣專業收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "linen-tablecloth-napkin-oil-tea-stain-press",
+      "category": "guide",
+      "title": "亞麻桌巾、棉麻餐墊沾茶漬菜油又皺得像梅干菜怎麼洗燙挺直？｜私享家洗衣店",
+      "description": "重視居家生活感換上天然純亞麻或厚棉麻餐桌布、餐墊巾，招待親友吃飯卻滴上幾點熱湯茶水，洗完一晾縮了一截還皺巴巴燙不開！整理天然亞麻抗縮冷水洗、微濕反面重壓整形技巧。",
+      "url": "https://sixiangjialaundry.com/guides/linen-tablecloth-napkin-oil-tea-stain-press.html",
+      "keywords": [
+        "亞麻桌巾怎麼洗",
+        "棉麻餐墊燙不平",
+        "亞麻布縮水怎麼辦",
+        "台中整燙桌巾"
+      ],
+      "local_intent": "全台亞麻桌巾與餐墊清潔／台中大布品整燙收送",
       "faq_count": 3,
       "step_count": 4,
       "lastmod": "2026-12-09"

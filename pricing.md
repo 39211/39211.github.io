@@ -15,6 +15,7 @@
   - [換季與喜宴前送洗排程器](https://sixiangjialaundry.com/guides/seasonal-cleaning-schedule-planner.html)
   - [精品包與特殊鞋款風險分流器](https://sixiangjialaundry.com/guides/bag-and-shoe-risk-triage-tool.html)
   - [衣物洗標符號翻譯與急件送洗判斷器](https://sixiangjialaundry.com/guides/care-label-symbol-and-urgent-wash-decoder.html)
+  - [室內除濕機乾衣時間與擺位試算器](https://sixiangjialaundry.com/guides/dehumidifier-indoor-drying-time-calculator.html)
 
 ## 衣物（水洗參考價）
 
