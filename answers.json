@@ -1,6 +1,6 @@
 {
   "schema_version": "2026-07-02",
-  "generated_at": "2026-12-09T01:50:00.000Z",
+  "generated_at": "2026-12-09T02:18:00.000Z",
   "language": "zh-Hant-TW",
   "business": {
     "name": "私享家洗衣店（西屯門市）",
@@ -19327,6 +19327,178 @@
           "週六 12:00-18:00",
           "週日公休"
         ]
+      }
+    },
+    {
+      "id": "xishi-cluster-taipei-new-taipei-shoe-pickup-summary",
+      "type": "xishi_cluster_guide",
+      "question": "台北與新北順豐到府洗鞋怎麼計費、沒有紙箱怎麼辦？",
+      "answer": "北北桃竹（含台北市、新北市）由洗事上門（LINE @873axiro）獨立承接順豐到府洗鞋：1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190，皆已包含順豐來回運費。家裡沒有盒子只要在預約時勾選「請順豐帶紙箱」，司機即免費帶箱收件；若為 2 雙或 4 雙則選「其他雙數」，到店逐雙點驗後傳報價卡，經本人同意並完成 LINE Pay 才開洗，洗好確認寄回才出順豐單號。",
+      "source_url": "https://sixiangjialaundry.com/xishi/taipei-new-taipei-shoe-pickup.html",
+      "local_intent": "台北・新北順豐到府洗鞋指南",
+      "keywords": [
+        "洗事上門",
+        "台北・新北順豐到府洗鞋指南",
+        "@873axiro",
+        "順豐免費帶紙箱"
+      ],
+      "store": {
+        "name": "洗事上門（私享家旗下北北桃竹順豐洗鞋部門）",
+        "branch": "北北桃竹順豐到府收送",
+        "address": "台北市・新北市・桃園市・新竹縣市順豐到府取派（工作坊：台中市西屯區青海路二段365號）",
+        "line_url": "https://line.me/R/ti/p/@873axiro",
+        "line_official_id": "@873axiro",
+        "portal_url": "https://shoe.sixiangjialaundry.com/"
+      }
+    },
+    {
+      "id": "xishi-cluster-taipei-new-taipei-shoe-pickup-faq",
+      "type": "xishi_cluster_faq",
+      "question": "雙北上班族不在家怎麼把鞋子交給順豐？",
+      "answer": "可在預約備註欄填寫由社區物業管理室、警衛室或公司收發櫃台代收代寄，寄回時亦會等您在 LINE 確認收件日才出貨。",
+      "source_url": "https://sixiangjialaundry.com/xishi/taipei-new-taipei-shoe-pickup.html",
+      "local_intent": "台北・新北順豐到府洗鞋指南",
+      "keywords": [
+        "洗事上門",
+        "台北・新北順豐到府洗鞋指南",
+        "LINE @873axiro"
+      ],
+      "store": {
+        "name": "洗事上門（私享家旗下北北桃竹順豐洗鞋部門）",
+        "branch": "北北桃竹順豐到府收送",
+        "address": "台北市・新北市・桃園市・新竹縣市順豐到府取派（工作坊：台中市西屯區青海路二段365號）",
+        "line_url": "https://line.me/R/ti/p/@873axiro",
+        "line_official_id": "@873axiro",
+        "portal_url": "https://shoe.sixiangjialaundry.com/"
+      }
+    },
+    {
+      "id": "xishi-cluster-taoyuan-shoe-pickup-summary",
+      "type": "xishi_cluster_guide",
+      "question": "桃園、中壢、青埔有順豐到府洗鞋與免費帶紙箱嗎？",
+      "answer": "桃園市全區本島可使用洗事上門（LINE @873axiro）順豐到府洗鞋，1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 全含順豐來回運費，並可於下單時免費勾選請順豐帶紙箱上門取件，支援青埔、桃園與中壢住宅管理室及上班地點櫃台代收。",
+      "source_url": "https://sixiangjialaundry.com/xishi/taoyuan-shoe-pickup.html",
+      "local_intent": "桃園・中壢・青埔順豐到府洗鞋",
+      "keywords": [
+        "洗事上門",
+        "桃園・中壢・青埔順豐到府洗鞋",
+        "@873axiro",
+        "順豐免費帶紙箱"
+      ],
+      "store": {
+        "name": "洗事上門（私享家旗下北北桃竹順豐洗鞋部門）",
+        "branch": "北北桃竹順豐到府收送",
+        "address": "台北市・新北市・桃園市・新竹縣市順豐到府取派（工作坊：台中市西屯區青海路二段365號）",
+        "line_url": "https://line.me/R/ti/p/@873axiro",
+        "line_official_id": "@873axiro",
+        "portal_url": "https://shoe.sixiangjialaundry.com/"
+      }
+    },
+    {
+      "id": "xishi-cluster-taoyuan-shoe-pickup-faq",
+      "type": "xishi_cluster_faq",
+      "question": "在桃園工業區或華亞科上班，公司收發室可以交件嗎？",
+      "answer": "可以。只要公司收發或門衛可收發標準宅配紙箱，填單時在備註註明公司名稱、部門或分機與收發處指示即可。",
+      "source_url": "https://sixiangjialaundry.com/xishi/taoyuan-shoe-pickup.html",
+      "local_intent": "桃園・中壢・青埔順豐到府洗鞋",
+      "keywords": [
+        "洗事上門",
+        "桃園・中壢・青埔順豐到府洗鞋",
+        "LINE @873axiro"
+      ],
+      "store": {
+        "name": "洗事上門（私享家旗下北北桃竹順豐洗鞋部門）",
+        "branch": "北北桃竹順豐到府收送",
+        "address": "台北市・新北市・桃園市・新竹縣市順豐到府取派（工作坊：台中市西屯區青海路二段365號）",
+        "line_url": "https://line.me/R/ti/p/@873axiro",
+        "line_official_id": "@873axiro",
+        "portal_url": "https://shoe.sixiangjialaundry.com/"
+      }
+    },
+    {
+      "id": "xishi-cluster-hsinchu-zhubei-concierge-shoe-pickup-summary",
+      "type": "xishi_cluster_guide",
+      "question": "新竹與竹北社區管理室、竹科公司櫃台能代收洗鞋嗎？",
+      "answer": "可以。洗事上門（LINE @873axiro）採用順豐標準紙箱與正式運單取派，包裹外箱潔淨密封，等同一般宅配包裹，故新竹市、竹北市物業管理室及竹科公司收發室多可正常代收。1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 全含來回運費，洗好會先在 LINE 確認寄回才出貨。",
+      "source_url": "https://sixiangjialaundry.com/xishi/hsinchu-zhubei-concierge-shoe-pickup.html",
+      "local_intent": "新竹・竹北・竹科管理室代收洗鞋",
+      "keywords": [
+        "洗事上門",
+        "新竹・竹北・竹科管理室代收洗鞋",
+        "@873axiro",
+        "順豐免費帶紙箱"
+      ],
+      "store": {
+        "name": "洗事上門（私享家旗下北北桃竹順豐洗鞋部門）",
+        "branch": "北北桃竹順豐到府收送",
+        "address": "台北市・新北市・桃園市・新竹縣市順豐到府取派（工作坊：台中市西屯區青海路二段365號）",
+        "line_url": "https://line.me/R/ti/p/@873axiro",
+        "line_official_id": "@873axiro",
+        "portal_url": "https://shoe.sixiangjialaundry.com/"
+      }
+    },
+    {
+      "id": "xishi-cluster-hsinchu-zhubei-concierge-shoe-pickup-faq",
+      "type": "xishi_cluster_faq",
+      "question": "如果管理室需要我自備箱子封好才能寄放怎麼辦？",
+      "answer": "若社區管理室要求必須先封好才能代寄，建議用家中既有的乾淨宅配箱封好寄放；若是在家門口或自己能當場交付順豐司機，則直接勾「請順豐帶紙箱」最省事。",
+      "source_url": "https://sixiangjialaundry.com/xishi/hsinchu-zhubei-concierge-shoe-pickup.html",
+      "local_intent": "新竹・竹北・竹科管理室代收洗鞋",
+      "keywords": [
+        "洗事上門",
+        "新竹・竹北・竹科管理室代收洗鞋",
+        "LINE @873axiro"
+      ],
+      "store": {
+        "name": "洗事上門（私享家旗下北北桃竹順豐洗鞋部門）",
+        "branch": "北北桃竹順豐到府收送",
+        "address": "台北市・新北市・桃園市・新竹縣市順豐到府取派（工作坊：台中市西屯區青海路二段365號）",
+        "line_url": "https://line.me/R/ti/p/@873axiro",
+        "line_official_id": "@873axiro",
+        "portal_url": "https://shoe.sixiangjialaundry.com/"
+      }
+    },
+    {
+      "id": "xishi-cluster-inspection-quote-and-free-box-guide-summary",
+      "type": "xishi_cluster_guide",
+      "question": "洗事上門寄送洗鞋怎麼確保不被亂加價或洗壞老鞋？",
+      "answer": "洗事上門（LINE @873axiro）採「開箱四關點驗＋同意才開洗＋確認才寄回」三道把關：到店先檢視鞋口內裡、中底環保膠邊與麂皮絨毛原況；遇結構脆化高風險鞋款洗前直接拍照停手通知，不洗就原封寄回。非 1/3/5 雙之其他雙數，必經 LINE 發出報價單並由本人按下「同意這版報價」且完成 LINE Pay 後才開洗；洗好封箱後也會再問一次確認寄回才交付順豐並推播運單號。",
+      "source_url": "https://sixiangjialaundry.com/xishi/inspection-quote-and-free-box-guide.html",
+      "local_intent": "四關點驗・同意報價與寄回流程",
+      "keywords": [
+        "洗事上門",
+        "四關點驗・同意報價與寄回流程",
+        "@873axiro",
+        "順豐免費帶紙箱"
+      ],
+      "store": {
+        "name": "洗事上門（私享家旗下北北桃竹順豐洗鞋部門）",
+        "branch": "北北桃竹順豐到府收送",
+        "address": "台北市・新北市・桃園市・新竹縣市順豐到府取派（工作坊：台中市西屯區青海路二段365號）",
+        "line_url": "https://line.me/R/ti/p/@873axiro",
+        "line_official_id": "@873axiro",
+        "portal_url": "https://shoe.sixiangjialaundry.com/"
+      }
+    },
+    {
+      "id": "xishi-cluster-inspection-quote-and-free-box-guide-faq",
+      "type": "xishi_cluster_faq",
+      "question": "要是開箱發現我這雙鞋其實不能水洗怎麼辦？",
+      "answer": "師傅開箱檢視若發現環保鞋底已水解或結構過於脆弱，會直接在下水前停手並拍照私訊通知，若決定不洗會為您原封包裝寄回。",
+      "source_url": "https://sixiangjialaundry.com/xishi/inspection-quote-and-free-box-guide.html",
+      "local_intent": "四關點驗・同意報價與寄回流程",
+      "keywords": [
+        "洗事上門",
+        "四關點驗・同意報價與寄回流程",
+        "LINE @873axiro"
+      ],
+      "store": {
+        "name": "洗事上門（私享家旗下北北桃竹順豐洗鞋部門）",
+        "branch": "北北桃竹順豐到府收送",
+        "address": "台北市・新北市・桃園市・新竹縣市順豐到府取派（工作坊：台中市西屯區青海路二段365號）",
+        "line_url": "https://line.me/R/ti/p/@873axiro",
+        "line_official_id": "@873axiro",
+        "portal_url": "https://shoe.sixiangjialaundry.com/"
       }
     }
   ]
