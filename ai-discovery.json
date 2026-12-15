@@ -1,7 +1,7 @@
 {
   "schema_version": "2026-07-02",
   "standard_level": "standard",
-  "generated_at": "2026-12-09T02:40:00.000Z",
+  "generated_at": "2026-12-15T00:45:00.000Z",
   "website": {
     "name": "私享家洗衣店",
     "business_name": "私享家洗衣店",
@@ -4450,10 +4450,11 @@
     {
       "slug": "suede-jacket-water-wash-or-dry-clean",
       "category": "guide",
-      "title": "麂皮外套怎麼洗？可以水洗還是要乾洗？真皮與仿麂皮洗護判斷｜私享家洗衣店",
-      "description": "麂皮外套怎麼洗？先分辨是天然動物麂皮還是聚酯仿麂皮。真皮麂皮不能整件丟水洗或家用洗衣機，遇水容易硬化、縮水、產生水痕圈與掉色；聚酯仿麂皮雖較耐水，仍需防倒毛與吐色。真皮麂皮依皮衣清潔參考價 $1200、特殊皮衣 $2000（乾洗、柔洗、發霉與特殊污漬另計）；仿麂皮薄外套 $150、厚外套 $180（水洗參考價，乾洗、柔洗另計，看過實品再報價）。免費收送、沒有最低消費。",
+      "title": "麂皮外套怎麼洗？真皮禁水洗 vs 仿麂皮洗標判讀與專業送洗評估｜私享家洗衣店",
+      "description": "真皮麂皮禁水洗防硬化水痕（皮衣參考價 $1200、特殊皮衣 $2000），聚酯仿麂皮依洗標柔洗（薄外套 $150、厚外套 $180 水洗參考價，看過實品再報價）。西屯門市、台中免費收送、沒有最低消費。",
       "url": "https://sixiangjialaundry.com/guides/suede-jacket-water-wash-or-dry-clean.html",
-      "lastmod": "2026-11-25"
+      "lastmod": "2026-11-25",
+      "faq_count": 5
     },
     {
       "slug": "suede-jacket-mold-and-oil-stain",
@@ -4538,10 +4539,11 @@
     {
       "slug": "plush-doll-washing-machine-risk",
       "category": "guide",
-      "title": "娃娃可以用洗衣機洗嗎？洗壞結塊、脫線、五官刮花風險分析｜私享家洗衣店",
-      "description": "絨毛娃娃可以用家用洗衣機洗嗎？雖然洗標沒禁止的聚酯小玩偶偶爾用洗衣袋洗得過，但高速離心脫水常把棉花甩向四肢變硬塊，塑膠黑眼睛或鼻頭會在滾筒碰撞下刮花霧掉，熱熔膠飾品也會瞬間鬆脫。先看材質、配件與電子機芯，別拿寶貝安撫玩偶去賭。",
+      "title": "絨毛娃娃可以用洗衣機洗嗎？棉花結塊、機芯進水風險與台中免費收送｜私享家洗衣店",
+      "description": "絨毛娃娃丟家用洗衣機高速脫水易讓填充棉甩歪結塊、刮花塑膠眼鼻與拉鬆熱熔膠。先拍洗標、五官與尺寸傳 LINE @454foyks 評估（台中免費收送、無低消，看過實品再報價）。",
       "url": "https://sixiangjialaundry.com/guides/plush-doll-washing-machine-risk.html",
-      "lastmod": "2026-11-25"
+      "lastmod": "2026-11-25",
+      "faq_count": 5
     },
     {
       "slug": "plush-doll-battery-music-box-care",
@@ -4682,10 +4684,11 @@
     {
       "slug": "ballpoint-pen-ink-on-clothes",
       "category": "guide",
-      "title": "衣服畫到原子筆怎麼洗？別先加水搓開｜襯衫 $70 參考價｜私享家洗衣店",
-      "description": "襯衫口袋原子筆漏水、褲子或外套不小心畫到原子筆怎麼洗？千萬別先沖水拿肥皂猛搓，也別直接倒酒精讓墨水沿布紋暈成一片大藍印！先停手墊乾紙巾吸走表面浮墨，拍近照與洗標傳 LINE @454foyks。襯衫 $70、長褲 $70、薄外套 $150（水洗參考價，特殊去墨另計，看過實品再報價）。",
+      "title": "衣服畫到原子筆怎麼洗？別先沖水或倒酒精暈開｜3 種筆墨急救對照｜私享家洗衣店",
+      "description": "衣服畫到原子筆別先沖水拿肥皂搓或整瓶倒酒精！先用乾紙巾吸浮墨、對照油性／中性／水性筆種類決定送洗。襯衫 $70、長褲 $70、薄外套 $150（水洗參考價，特污另計，看實品再報價），台中免費收送無低消。",
       "url": "https://sixiangjialaundry.com/guides/ballpoint-pen-ink-on-clothes.html",
-      "lastmod": "2026-11-25"
+      "lastmod": "2026-11-25",
+      "faq_count": 5
     },
     {
       "slug": "jeans-dye-transfer-on-shoes-and-bags",
@@ -4714,10 +4717,11 @@
     {
       "slug": "mesh-and-knit-sneaker-cleaning-price",
       "category": "guide",
-      "title": "洗鞋子價格怎麼算？網布、編織球鞋 $250／皮類運動鞋 $300 參考價｜私享家洗衣店",
-      "description": "洗鞋子價格怎麼算？私享家洗衣店公開全鞋類參考價：童鞋 $150、一般運動鞋（網布／編織）$250、皮類運動鞋 $300、混合運動鞋 $350、休閒鞋 $350、皮鞋 $400、麂皮鞋 $400、名牌鞋 $600（乾洗、柔洗、發霉與特殊污漬另計，看過實品再報價）。鞋帶與鞋墊拆洗，洗鞋一般約 7 天，台中免費收送。",
+      "title": "洗鞋價格怎麼算？網布編織球鞋 $250、皮面運動鞋 $300 水洗參考價｜私享家洗衣店",
+      "description": "網布與編織運動鞋水洗參考價 $250、皮類運動鞋 $300、混合運動鞋 $350、名牌鞋 $600（看實品再報價），拆洗鞋帶鞋墊防殘劑曬黃，洗鞋交期約 7 天，台中免費收送、沒有最低消費。",
       "url": "https://sixiangjialaundry.com/guides/mesh-and-knit-sneaker-cleaning-price.html",
-      "lastmod": "2026-11-25"
+      "lastmod": "2026-11-25",
+      "faq_count": 5
     },
     {
       "slug": "taichung-beitun-nantun-shoe-pickup",
@@ -4834,10 +4838,11 @@
     {
       "slug": "down-duvet-machine-wash-and-price",
       "category": "guide",
-      "title": "羽絨被可以洗衣機洗嗎？不結塊乾燥關鍵與 $600 參考價｜私享家洗衣店",
-      "description": "羽絨被可以丟洗衣機洗嗎？家用直立式攪拌棒易拉破防絨表布導致鑽絨，且羽絨含水結團若沒分段低溫翻烘拍散就會發臭發扁。私享家洗衣店羽絨被水洗參考價 $600（乾洗、柔洗另計，看過實品再報價），台中免費收送。",
+      "title": "羽絨被可以用洗衣機洗嗎？12kg 塞爆與沒烘透發臭風險｜水洗 $600 參考價｜私享家洗衣店",
+      "description": "羽絨被能不能丟洗衣機洗？12kg 以下機台易塞爆拉破表布與攪斷格線，且沒分段低溫翻烘必發臭結團。羽絨被水洗參考價 $600（乾洗、柔洗另計，看實品再報價），台中免費收送、沒有最低消費。",
       "url": "https://sixiangjialaundry.com/guides/down-duvet-machine-wash-and-price.html",
-      "lastmod": "2026-11-25"
+      "lastmod": "2026-11-25",
+      "faq_count": 5
     },
     {
       "slug": "cotton-duvet-mold-laundry-service",
@@ -4930,10 +4935,11 @@
     {
       "slug": "nubuck-vs-suede-shoe-care-guide",
       "category": "guide",
-      "title": "牛巴戈皮是什麼？與麂皮鞋差別、登山鞋清潔與 $400 參考價｜私享家洗衣店",
-      "description": "買了黃靴、休閒靴或登山鞋看到材質寫「牛巴戈皮（Nubuck）」不知道怎麼顧？牛巴戈是真皮表層細緻打磨的磨砂皮，與反毛麂皮同樣怕泡水結硬、怕油漬吃色。私享家麂皮鞋 $400、一般登山鞋 $350、高筒登山鞋 $500（參考價，看過實品再報價）。",
+      "title": "牛巴戈皮 vs 麂皮鞋怎麼分？禁水刷急救步驟與洗鞋 $400 參考價｜私享家洗衣店",
+      "description": "牛巴戈皮（Nubuck）為正面細磨砂真皮、麂皮絨毛較長，兩者皆怕泡水刷硬與油漬吃色。麂皮鞋 $400、一般登山鞋 $350、高筒登山鞋 $500（參考價，看過實品再報價），台中免費收送無低消。",
       "url": "https://sixiangjialaundry.com/guides/nubuck-vs-suede-shoe-care-guide.html",
-      "lastmod": "2026-11-25"
+      "lastmod": "2026-11-25",
+      "faq_count": 5
     },
     {
       "slug": "school-backpack-washing-machine-risk",
@@ -4962,10 +4968,11 @@
     {
       "slug": "bag-peeling-vs-clean-limit",
       "category": "guide",
-      "title": "皮包掉皮、提把脫皮與油邊裂開怎麼辦？清潔 vs 修補界線｜私享家洗衣店",
-      "description": "包包提把脫皮、背帶掉屑或側邊油邊裂開，送洗包包店可以處理嗎？先分清楚是合成皮整體水解剝落、提把封邊油老化龜裂，還是真皮角磨掉色。一般包 $600（水洗參考價）、皮包包 $1000、名牌包 $1500 起（清潔參考價，另有補色修補另計，看過實品再報價）。",
+      "title": "皮包掉皮、合成皮脫皮與油邊裂開還能洗嗎？清潔 vs 修補停損界線｜私享家洗衣店",
+      "description": "合成皮水解掉屑屬老化不可逆，真皮磨損與提把油邊龜裂可評估清潔與修護補色界線；一般包 $600、皮包包 $1000、名牌包 $1500（參考價，看實品再報價），台中免費收送、無低消。",
       "url": "https://sixiangjialaundry.com/guides/bag-peeling-vs-clean-limit.html",
-      "lastmod": "2026-11-25"
+      "lastmod": "2026-11-25",
+      "faq_count": 5
     },
     {
       "slug": "bag-zipper-stuck-and-hardware-tarnish",
@@ -5002,10 +5009,11 @@
     {
       "slug": "fengyuan-donghai-laundry-and-shoe-pickup",
       "category": "guide",
-      "title": "豐原洗衣店、東海洗鞋與北區送洗怎麼約？免費收送無低消｜私享家洗衣店",
-      "description": "在台中豐原、東海商圈或北區想找洗衣店推薦、洗鞋、襯衫送洗或改衣服，卻不想特地載著大包小包跑門市？私享家唯一門市在西屯區青海路二段365號（至善國中對面），東海、豐原、北區無實體分店，均由門市專車提供免費收送、沒有最低消費。襯衫 $70、一般運動鞋 $250、整燙 $50、修改 $60 起（參考價，看過實品再報價）。",
+      "title": "豐原洗衣、東海洗鞋免費收送怎麼約？無低消、單件可收（東海僅收送）｜私享家洗衣店",
+      "description": "豐原、東海與北區洗衣洗鞋免費收送、沒有最低消費！襯衫 $70、一般運動鞋 $250、整燙 $50、修改 $60（水洗參考價，看實品再報價），由西屯青海路二段365號門市專車收送，東海只有收送。",
       "url": "https://sixiangjialaundry.com/guides/fengyuan-donghai-laundry-and-shoe-pickup.html",
-      "lastmod": "2026-11-25"
+      "lastmod": "2026-11-25",
+      "faq_count": 5
     },
     {
       "slug": "valet-laundry-pricing-guide",
@@ -7111,6 +7119,278 @@
       "faq_count": 3,
       "step_count": 4,
       "lastmod": "2026-12-09"
+    },
+    {
+      "slug": "stain-emergency-first-aid-and-do-not-do-triage-tool",
+      "category": "guide",
+      "title": "衣服沾到污漬急救自檢器｜30秒查冷溫水按壓、禁忌動作與送洗臨界點｜私享家洗衣店",
+      "description": "剛沾到經血、原子筆、咖哩油漬、紅酒咖啡或粉底不知道該沖冷水還是用去漬筆？選擇污漬類型、布料材質與發生時間，30 秒判讀當下急救動作、絕對禁忌與送洗參考價（看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/stain-emergency-first-aid-and-do-not-do-triage-tool.html",
+      "keywords": [
+        "衣服沾到污漬怎麼辦",
+        "污漬急救先用冷水還是熱水",
+        "衣服沾到原子筆",
+        "衣服血漬怎麼洗"
+      ],
+      "local_intent": "全台衣服沾污急救判斷／台中西屯免費收送專業去漬評估",
+      "faq_count": 4,
+      "step_count": 0,
+      "lastmod": "2026-12-15"
+    },
+    {
+      "slug": "front-load-rubber-gasket-mold-odor-wipe-guide",
+      "category": "guide",
+      "title": "滾筒洗衣機門圈膠條發黑積水怎麼清？防霉斑刮衣與日常擦拭守則｜私享家洗衣店",
+      "description": "滾筒洗衣機前門橡膠圈溝槽囤積黑泥與積水，衣服洗完總有一股悶味？拆解膠條內部結構清潔法、禁硬刷刮破守則與寢具棉被送洗對照（棉被雙人 $500 參考價），台中免費收送。",
+      "url": "https://sixiangjialaundry.com/guides/front-load-rubber-gasket-mold-odor-wipe-guide.html",
+      "keywords": [
+        "滾筒洗衣機膠條發黑",
+        "滾筒橡膠圈清潔",
+        "洗衣機門圈發霉",
+        "洗衣機悶味清理"
+      ],
+      "local_intent": "全台滾筒洗衣機清潔保養／台中免費收送床組襯衫洗護",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-15"
+    },
+    {
+      "slug": "period-blood-stain-sheets-underwear-cold-wash",
+      "category": "guide",
+      "title": "床單與貼身衣物沾到生理期經血乾掉怎麼洗？冷水解蛋白步驟與禁熱水鐵則｜私享家",
+      "description": "半夜生理期側漏沾到純棉床單、天絲被套或保潔墊已經乾掉怎麼洗？守住「純冷水浸泡、禁直接開熱水」鐵則，對照鮮血 vs 乾固舊漬處置，保潔墊 $120、床單被套薄 $150 參考價，台中免費收送。",
+      "url": "https://sixiangjialaundry.com/guides/period-blood-stain-sheets-underwear-cold-wash.html",
+      "keywords": [
+        "經血怎麼洗",
+        "床單血漬乾掉",
+        "生理期床單洗法",
+        "血液污漬冷水洗"
+      ],
+      "local_intent": "全台生理期血漬急救指南／台中免費收送床單保潔墊清潔",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-15"
+    },
+    {
+      "slug": "black-jeans-dark-clothes-fading-inside-out-wash",
+      "category": "guide",
+      "title": "黑褲與深色衣服越洗越白起白痕怎麼辦？翻反面冷水少洗劑護色洗法｜私享家",
+      "description": "黑色牛仔褲、深藍襯衫與深灰帽T洗沒幾次就起一條條白條紋或霧白褪色？拆解洗粉未溶、機壁摩擦與直曬褪色主因，牛仔褲 $80、長褲 $70、襯衫 $70 水洗參考價，台中免費收送。",
+      "url": "https://sixiangjialaundry.com/guides/black-jeans-dark-clothes-fading-inside-out-wash.html",
+      "keywords": [
+        "黑褲洗完起白痕",
+        "深色衣服褪色",
+        "黑衣服泛白洗法",
+        "牛仔褲護色"
+      ],
+      "local_intent": "全台深色衣物洗護指引／台中免費收送西裝與牛仔褲洗護",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-15"
+    },
+    {
+      "slug": "electric-heated-blanket-controller-detach-wash",
+      "category": "guide",
+      "title": "電熱毯可以洗嗎？拔控制器線組核對洗標、禁扭乾禁乾洗安全守則｜私享家",
+      "description": "冬天常用的電熱毯發黃有汗味到底能不能清洗？先看原廠洗標能否「拔除控制器電源線」與機洗限制，全面禁用乾洗、烘乾與強力擰轉！搭保潔墊與薄被套參考價 $120–$180，台中免費收送。",
+      "url": "https://sixiangjialaundry.com/guides/electric-heated-blanket-controller-detach-wash.html",
+      "keywords": [
+        "電熱毯可以洗嗎",
+        "電熱毯清洗方法",
+        "電熱毯乾洗",
+        "電熱毯收納"
+      ],
+      "local_intent": "全台電熱毯安全洗護與保養指南／台中免費收送寢具整理",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-15"
+    },
+    {
+      "slug": "uncoated-canvas-eco-tote-bag-shrink-wrinkle-care",
+      "category": "guide",
+      "title": "胚布袋與厚棉帆布包洗完縮水皺成一團怎麼辦？局部去污與微濕整平法｜私享家",
+      "description": "沒經過防縮處理的純棉胚布環保袋、厚帆布托特包一下水就皺成菜乾、提把變窄還吐黑印？拆解單點局部清潔、禁脫水硬曬技巧與帆布包包清洗界線（一般包 $600、全布包 $550 參考價）。",
+      "url": "https://sixiangjialaundry.com/guides/uncoated-canvas-eco-tote-bag-shrink-wrinkle-care.html",
+      "keywords": [
+        "帆布袋縮水怎麼辦",
+        "胚布袋清洗皺掉",
+        "帆布托特包清潔",
+        "帆布包能不能洗"
+      ],
+      "local_intent": "全台帆布袋與胚布包洗護指南／台中免費收送包包清潔",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-15"
+    },
+    {
+      "slug": "leather-gloves-winter-rain-stiff-mold-care-guide",
+      "category": "guide",
+      "title": "真皮手套淋雨變硬、換季長白點怎麼顧？內裡羊絨清潔界線與防龜裂守則｜私享家",
+      "description": "騎車淋濕或出國滑雪用的真皮手套乾掉硬得像木板、內裡羊毛有汗味又長黴點怎麼清？禁拿吹風機烤乾或泡進大水，對照皮件與精品清潔界線（看過實品再報價），台中免費收送無低消。",
+      "url": "https://sixiangjialaundry.com/guides/leather-gloves-winter-rain-stiff-mold-care-guide.html",
+      "keywords": [
+        "真皮手套清洗",
+        "皮手套變硬怎麼辦",
+        "羊皮手套保養",
+        "真皮手套發霉"
+      ],
+      "local_intent": "全台真皮手套與冬季皮件照護／台中免費收送專業評估",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-15"
+    },
+    {
+      "slug": "ski-snowboard-jacket-pants-water-repellent-wash",
+      "category": "guide",
+      "title": "滑雪外套與雪褲穿完怎麼洗？防潑水機能膜清洗、禁柔軟精與熱風烘護重點｜私享家",
+      "description": "出國滑雪穿完的 Gore-Tex 雪衣雪褲，回台灣前要洗還是送洗？拆解防潑水膜（DWR）怕柔軟精堵塞、禁氯漂及 G-T 外套 $250／G-T 兩件式 $450 水洗參考價（看實品再報價），台中免費收送。",
+      "url": "https://sixiangjialaundry.com/guides/ski-snowboard-jacket-pants-water-repellent-wash.html",
+      "keywords": [
+        "滑雪外套清洗",
+        "雪衣怎麼洗",
+        "Gore-Tex防潑水清洗",
+        "雪褲保養"
+      ],
+      "local_intent": "全台滑雪外套與機能雪褲洗護指引／台中免費收送整理",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-15"
+    },
+    {
+      "slug": "car-seat-cushion-headrest-cover-sweat-oil-clean",
+      "category": "guide",
+      "title": "汽車布椅套與頭枕套頭油汗漬怎麼洗？魔鬼氈防勾與海綿芯禁水界線｜私享家",
+      "description": "車用布座墊套、網眼透氣椅墊與頭枕套沾滿深色頭油和零食漬想拆下清洗？先黏合所有魔鬼氈綁帶、確認是否縫死厚海綿夾層防破洗；可搭配居家局部按洗或台中免費收送評估（看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/car-seat-cushion-headrest-cover-sweat-oil-clean.html",
+      "keywords": [
+        "汽車椅套清洗",
+        "車用頭枕發黑頭油",
+        "汽車坐墊套可以機洗嗎",
+        "椅套魔鬼氈起毛球"
+      ],
+      "local_intent": "全台車用布套與枕套清潔指南／台中免費收送大件織品整理",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-15"
+    },
+    {
+      "slug": "baby-carrier-hip-seat-drool-pad-buckle-wash",
+      "category": "guide",
+      "title": "嬰兒揹巾與腰凳口水巾發黃怎麼洗？抽除硬凳芯、扣具套網袋安全洗法｜私享家",
+      "description": "寶寶每天啃咬的揹巾護帶口水巾奶垢發黃、背帶汗味重怎麼洗？拆出腰凳硬塑膠芯、對扣安全插扣入網袋、禁螢光增白與柔軟精守則，屬複合扣具育兒配件，拍正反面與洗標傳 LINE 看實品再報價，台中免費收送。",
+      "url": "https://sixiangjialaundry.com/guides/baby-carrier-hip-seat-drool-pad-buckle-wash.html",
+      "keywords": [
+        "嬰兒揹巾怎麼洗",
+        "腰凳清洗方法",
+        "寶寶揹巾口水巾發黃",
+        "揹巾可以丟洗衣機嗎"
+      ],
+      "local_intent": "全台嬰兒揹巾安全洗護指南／台中免費收送育兒織品整理",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-15"
+    },
+    {
+      "slug": "office-mesh-chair-fabric-cushion-dust-sweat-clean",
+      "category": "guide",
+      "title": "電腦網椅與辦公椅布坐墊卡灰汗漬怎麼清？不可拆泡棉按壓吸污法｜私享家",
+      "description": "居家辦公坐久的人體工學全網椅／布面厚泡棉坐墊泛黃、卡滿皮屑粉塵與潮味怎麼清？拆解不可倒一大桶水灌洗底板鐵件守則、乾吸配微量泡沫按壓吸污法與商用布件送洗對照（台中免費收送）。",
+      "url": "https://sixiangjialaundry.com/guides/office-mesh-chair-fabric-cushion-dust-sweat-clean.html",
+      "keywords": [
+        "電腦網椅清潔",
+        "辦公椅布坐墊清洗",
+        "人體工學椅網布髒",
+        "電競椅發臭怎麼洗"
+      ],
+      "local_intent": "全台辦公椅與網椅清潔指南／台中企業可拆布套免費收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-15"
+    },
+    {
+      "slug": "mosquito-net-bed-canopy-dust-snag-gentle-wash",
+      "category": "guide",
+      "title": "防蚊帳與蒙古包蚊帳卡灰發黃怎麼洗？抽出鋼絲骨架、大網袋柔洗防破網指南｜私享家",
+      "description": "夏季吊掛蚊帳與可折疊蒙古包蚊帳網紗卡滿細灰塵和黃斑怎麼洗？拆離記憶彈力鋼絲支架、摺疊套入寬大尺寸細網袋並禁脫水高溫烘！可搭配涼被 $180／床組清潔一併整理，台中免費收送。",
+      "url": "https://sixiangjialaundry.com/guides/mosquito-net-bed-canopy-dust-snag-gentle-wash.html",
+      "keywords": [
+        "蚊帳怎麼洗",
+        "蒙古包蚊帳清洗",
+        "防蚊帳破洞預防",
+        "蚊帳可以丟洗衣機嗎"
+      ],
+      "local_intent": "全台防蚊帳與換季寢具洗護指引／台中免費收送整理",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-15"
+    },
+    {
+      "slug": "graduation-gown-academic-hood-wrinkle-press-care",
+      "category": "guide",
+      "title": "學士服、碩士服與披肩摺痕怎麼燙？低溫隔布蒸氣整燙與領巾防縮洗法｜私享家",
+      "description": "租來或買來的學士服、碩士袍與畢業彩色披肩（學位垂布）從袋子拿出來滿是深死摺痕、領巾又容易沾粉底口紅？拆解聚酯黑袍防燙亮起反光守則與整燙參考價 $50／襯衫 $70，台中免費收送無低消。",
+      "url": "https://sixiangjialaundry.com/guides/graduation-gown-academic-hood-wrinkle-press-care.html",
+      "keywords": [
+        "學士服怎麼燙",
+        "學士服可以洗嗎",
+        "碩士服披肩清洗",
+        "畢業服整燙注意"
+      ],
+      "local_intent": "全台學士服與畢業典禮服整燙清洗指南／台中西屯逢甲東海免費收送",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-15"
+    },
+    {
+      "slug": "cheongsam-silk-brocade-embroidery-color-bleed-care",
+      "category": "guide",
+      "title": "傳統旗袍、刺繡禮服與織錦緞流蘇怎麼洗？盤扣防吐色與專業乾洗評估｜私享家",
+      "description": "婚宴訂製真絲旗袍、立體亮片織錦緞洋裝與中式手工盤扣穿完不敢下水怕整件吐色縮歪？拆解水洗爆縮染花主因、旗袍 $200／禮服 $450（水洗參考價，乾洗柔洗另看實品再報價），台中免費收送。",
+      "url": "https://sixiangjialaundry.com/guides/cheongsam-silk-brocade-embroidery-color-bleed-care.html",
+      "keywords": [
+        "旗袍怎麼洗",
+        "真絲旗袍可以水洗嗎",
+        "織錦緞清潔保養",
+        "中式禮服乾洗"
+      ],
+      "local_intent": "全台旗袍與中式禮服洗護指南／台中免費收送精緻禮服乾洗",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-15"
+    },
+    {
+      "slug": "camping-sleeping-bag-synthetic-down-loft-wash",
+      "category": "guide",
+      "title": "露營睡袋洗完結團不保暖怎麼辦？化纖睡袋與羽絨睡袋清洗乾燥差異｜私享家",
+      "description": "高山露營穿蓋完的羽絨睡袋跟中空棉化纖睡袋沾滿營火煙味和潮泥怎麼洗？不可扭擰、先看洗標、分層拍鬆打散防扁塌，睡袋 $250、羽絨睡袋 $200 水洗參考價（看實品再報價），台中免費收送。",
+      "url": "https://sixiangjialaundry.com/guides/camping-sleeping-bag-synthetic-down-loft-wash.html",
+      "keywords": [
+        "露營睡袋怎麼洗",
+        "羽絨睡袋清洗",
+        "睡袋結塊不保暖",
+        "化纖睡袋可以烘嗎"
+      ],
+      "local_intent": "全台露營睡袋安全洗烘指引／台中免費收送睡袋清洗整理",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-15"
+    },
+    {
+      "slug": "kendo-judo-martial-arts-gi-indigo-dye-sweat-wash",
+      "category": "guide",
+      "title": "柔道服、劍道服與空手道服厚重汗鹽與藍染掉色怎麼洗？單獨冷水浸泡守則｜私享家",
+      "description": "厚磅刺子織純棉劍道服、柔道服藍染吐色染花白衣服？或是純白道服領口累積汗鹽黃印發硬？拆解天然正藍染禁洗衣粉漂劑鐵則、道袴百褶護摺法，特殊藍染與重磅道服須看實品報價，台中免費收送。",
+      "url": "https://sixiangjialaundry.com/guides/kendo-judo-martial-arts-gi-indigo-dye-sweat-wash.html",
+      "keywords": [
+        "劍道服怎麼洗",
+        "柔道服發黃清洗",
+        "藍染道服掉色",
+        "道袴摺線保養"
+      ],
+      "local_intent": "全台劍道與柔道服護色清理指引／台中免費收送特殊衣物整理",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-15"
     }
   ],
   "content_contract": {
