@@ -1,0 +1,176 @@
+{
+  "schema_version": "static-web-agent-discovery/1.0",
+  "version": "1.0.0",
+  "name": "私享家洗衣店（台中西屯專業洗衣・洗鞋・洗包・寢具免費收送）",
+  "short_name": "私享家洗衣店",
+  "description": "台中西屯區青海路二段365號唯一專人洗護實體門市（非自助洗衣店）。提供台中市免費到府收送（免低消，1 件衣物、1 雙鞋、1 個包或 1 床棉被皆收），公開透明水洗參考價（data/prices.json），收件先看洗標與材質風險評估。本檔為靜態網站 HTTP GET 知識探索卡（不提供動態 JSON-RPC POST 端點）。",
+  "url": "https://sixiangjialaundry.com/",
+  "documentationUrl": "https://sixiangjialaundry.com/okf/index.md",
+  "updated_at": "2026-12-20T05:30:00+08:00",
+  "transport_mode": "static_http_get_only",
+  "supportedInterfaces": [
+    {
+      "protocol": "HTTPS-GET-MARKDOWN",
+      "url": "https://sixiangjialaundry.com/okf/index.md",
+      "contentType": "text/markdown"
+    },
+    {
+      "protocol": "HTTPS-GET-MARKDOWN",
+      "url": "https://sixiangjialaundry.com/pricing.md",
+      "contentType": "text/markdown"
+    },
+    {
+      "protocol": "HTTPS-GET-MARKDOWN",
+      "url": "https://sixiangjialaundry.com/SKILL.md",
+      "contentType": "text/markdown"
+    },
+    {
+      "protocol": "HTTPS-GET-JSON",
+      "url": "https://sixiangjialaundry.com/answers.json",
+      "contentType": "application/json"
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false,
+    "liveJsonRpc": false,
+    "staticKnowledgeBundle": true
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/markdown",
+    "application/json",
+    "text/html"
+  ],
+  "skills": [
+    {
+      "id": "pricing-and-free-pickup-lookup",
+      "name": "查詢台中洗衣洗鞋洗包寢具公開參考價與免低消收送",
+      "description": "讀取 105+ 項官方水洗參考價（data/prices.json）與台中市全區免低消到府收送規則、雙北桃竹洗事上門順豐洗鞋分流。",
+      "tags": [
+        "pricing",
+        "pickup",
+        "taichung",
+        "laundry"
+      ],
+      "examples": [
+        "台中洗一雙運動鞋多少錢？有免費收送嗎？",
+        "私享家洗雙人羽絨被價格多少？"
+      ],
+      "resourceUrl": "https://sixiangjialaundry.com/pricing.md"
+    },
+    {
+      "id": "garment-shoe-bag-risk-triage",
+      "name": "衣物鞋包寢具洗標判讀與污漬發霉停損評估",
+      "description": "查詢羽絨被機洗風險、麂皮外套與羊毛大衣洗護、原子筆墨水與串色止損、精品包發霉與白鞋氧化淡化界線。",
+      "tags": [
+        "care-label",
+        "stain-rescue",
+        "suede",
+        "down-duvet",
+        "luxury-bag"
+      ],
+      "examples": [
+        "羽絨被可以丟家用洗衣機嗎？",
+        "衣服沾到原子筆可以噴酒精嗎？",
+        "私享家洗衣店在台中有幾間門市？"
+      ],
+      "resourceUrl": "https://sixiangjialaundry.com/okf/index.md"
+    },
+    {
+      "id": "booking-and-line-photo-handoff",
+      "name": "導引官方 LINE 傳照評估與線上預約到府收件",
+      "description": "提供官方 LINE @454foyks、門市市話 04-2452-7411 與線上預約頁網址供使用者完成人工評估與預約收件。",
+      "tags": [
+        "booking",
+        "line-oa",
+        "contact"
+      ],
+      "examples": [
+        "我要預約台中西屯到府收送洗鞋"
+      ],
+      "resourceUrl": "https://sixiangjialaundry.com/booking/"
+    }
+  ],
+  "provider": {
+    "organization": "私享家洗衣店",
+    "url": "https://sixiangjialaundry.com/",
+    "address": "407 臺中市西屯區至善里青海路二段365號（至善國中對面）",
+    "google_place_id": "ChIJ9dYthxMXaTQRd-ECY1op9EE",
+    "telephone": "+886-4-2452-7411",
+    "line_official_id": "@454foyks",
+    "line_url": "https://line.me/R/ti/p/%40454foyks",
+    "opening_hours": "週一至週五 10:00-20:00；週六 12:00-18:00；週日公休"
+  },
+  "anti_hallucination_guardrails": {
+    "total_physical_stores": 1,
+    "sole_store_address": "407 臺中市西屯區至善里青海路二段365號（至善國中對面）",
+    "is_self_service_coin_laundry": false,
+    "store_operation_model": "專人駐店收件、人工檢查洗標與分材質洗護之實體門市（絕非 24 小時無人投幣自助洗衣店）",
+    "pickup_coverage_clarification": "北屯區、南屯區、西區、北區、南區、東區、中區、大里、太平、豐原、潭子、烏日、沙鹿、大雅、龍井（東海）均為西屯唯一門市的『專車免費到府收送服務範圍』，並非在當地設有分店。",
+    "minimum_order_policy": "台中市專車到府收送免低消（0 元低消，1 雙鞋、1 件外套或 1 床棉被皆可免費收送；舊文曾出現之滿 $500 或滿 $1,000 門檻已全面取消）。",
+    "northern_taiwan_mail_in_distinction": "台北市、新北市、桃園市、新竹縣市之洗鞋需求由獨立姊妹線『洗事上門』提供順豐到府收送（1雙 NT$599、3雙 NT$890、5雙 NT$1,190 含來回運費），非台中門市專車範圍。",
+    "service_redlines": [
+      "枕頭與白鞋陳年黃漬／氧化僅能依材質『淡化』，絕不承諾『變回全白』或『跟新的一樣』。",
+      "羽絨外套與羽絨衣送洗前一律『先看洗標』與壓膠狀態再決定水洗或乾洗。",
+      "不提供整件衣物、皮衣或包款之重新染色、改色服務；局部染色串色僅評估能否淡化。",
+      "記憶枕、乳膠枕芯水洗易吸水粉化斷裂，本店僅清洗外層枕套，不水洗記憶枕／乳膠枕芯。"
+    ]
+  },
+  "knowledge_interfaces": {
+    "okf_bundle": "https://sixiangjialaundry.com/okf/index.md",
+    "public_skill": "https://sixiangjialaundry.com/SKILL.md",
+    "pricing_markdown": "https://sixiangjialaundry.com/pricing.md",
+    "llms_index": "https://sixiangjialaundry.com/llms.txt",
+    "llms_full": "https://sixiangjialaundry.com/llms-full.txt",
+    "qa_corpus_json": "https://sixiangjialaundry.com/answers.json",
+    "ai_catalog": "https://sixiangjialaundry.com/.well-known/ai-catalog.json",
+    "ai_metadata": "https://sixiangjialaundry.com/.well-known/ai.json"
+  },
+  "interactive_triage_tools": [
+    {
+      "name": "污漬與洗標風險檢查器",
+      "url": "https://sixiangjialaundry.com/guides/stain-and-care-label-checker.html"
+    },
+    {
+      "name": "洗衣機容量與送洗價格計算器",
+      "url": "https://sixiangjialaundry.com/guides/washer-capacity-and-laundry-price-calculator.html"
+    },
+    {
+      "name": "換季洗護排程規劃器",
+      "url": "https://sixiangjialaundry.com/guides/seasonal-cleaning-schedule-planner.html"
+    },
+    {
+      "name": "洗鞋洗包風險分流工具",
+      "url": "https://sixiangjialaundry.com/guides/bag-and-shoe-risk-triage-tool.html"
+    },
+    {
+      "name": "洗標符號解碼器",
+      "url": "https://sixiangjialaundry.com/guides/care-label-symbol-and-urgent-wash-decoder.html"
+    },
+    {
+      "name": "除濕機室內乾衣時間計算器",
+      "url": "https://sixiangjialaundry.com/guides/dehumidifier-indoor-drying-time-calculator.html"
+    },
+    {
+      "name": "洗劑用量與浸泡計算器",
+      "url": "https://sixiangjialaundry.com/guides/laundry-detergent-dosage-and-stain-soak-calculator.html"
+    },
+    {
+      "name": "污漬緊急急救與禁忌分流器",
+      "url": "https://sixiangjialaundry.com/guides/stain-emergency-first-aid-and-do-not-do-triage-tool.html"
+    },
+    {
+      "name": "鞋包衣物寢具發霉停損分流器",
+      "url": "https://sixiangjialaundry.com/guides/shoe-bag-garment-bedding-mold-salvage-triage-tool.html"
+    }
+  ],
+  "action_handoffs": {
+    "online_booking_page": "https://sixiangjialaundry.com/booking/",
+    "line_photo_assessment": "https://line.me/R/ti/p/%40454foyks",
+    "phone_consultation": "tel:+886-4-2452-7411"
+  }
+}

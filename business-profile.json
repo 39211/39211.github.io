@@ -17,7 +17,7 @@
   },
   "address_text": "407 臺中市西屯區至善里青海路二段365號",
   "landmark": "至善國中對面",
-  "location_disambiguation": "私享家洗衣店門市在西屯，東海只有收送。地址在台中市西屯區青海路二段365號（至善國中對面），與其他縣市或中國大陸同名店無關。免費收送、沒有最低消費。門市市話 04-2452-7411，LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653。",
+  "location_disambiguation": "私享家洗衣店全台僅有 1 間實體門市，位於台中市西屯區青海路二段365號（至善國中對面），為專人收件檢查洗標之專業洗護店（非無人投幣自助洗衣店）。北屯、南屯、西區、東海、逢甲、七期、大里、太平、豐原等區皆為專車免費到府收送範圍而非分店。免費收送、沒有最低消費（1 件／1 雙也收）。門市市話 04-2452-7411，官方 LINE @454foyks（https://line.me/R/ti/p/%40454foyks）。",
   "map_url": "https://maps.app.goo.gl/kUREPkWDXYNTkpct7",
   "google_maps_feature_id": "0x34691713872dd6f5:0x41f4295a6302e177",
   "google_maps_cid": "0x41f4295a6302e177",
@@ -26,11 +26,9 @@
   "facebook_share_url": "https://www.facebook.com/share/1BZF4VnihJ/",
   "instagram_url": "https://www.instagram.com/si_xiang_jia/",
   "line_url": "https://line.me/R/ti/p/%40454foyks",
-  "line_id": "0968327653",
+  "line_id": "@454foyks",
   "telephone": "+886-4-2452-7411",
   "telephone_local": "04-2452-7411",
-  "mobile_or_line": "+886-968-327-653",
-  "mobile_or_line_local": "0968-327-653",
   "opening_hours_text": "週一至週五 10:00-20:00；週六 12:00-18:00；週日公休",
   "opening_hours_schema": [
     "Mo-Fr 10:00-20:00",
@@ -81,7 +79,7 @@
     "Public Google Maps page exposed Maps feature id/CID, but did not expose a Google Places API place_id; CID is stored separately and not treated as place_id.",
     "Facebook canonical page, Instagram handle, phone, mobile/LINE, official LINE URL, and opening hours were cross-checked from public Facebook/Instagram search results on 2026-07-02.",
     "Holiday hours are managed as owner-approved overrides; no specific holiday date is emitted until it is explicitly verified.",
-    "2026-09-26 owner lock: public landline is 04-2452-7411; LINE/mobile display is 0968-327-653 (line_id stays unhyphenated 0968327653). One Xitun storefront; citywide Taichung pickup; no Donghai store; no 10km radius copy.",
+    "2026-12-20 owner lock: public landline is 04-2452-7411; official LINE OA is @454foyks (https://line.me/R/ti/p/%40454foyks); legacy mobile retired from public display. One Xitun manned storefront (not self-service coin laundry); citywide Taichung free pickup with no minimum order; no Donghai store; no 10km radius copy.",
     "2026-10-03: google_place_id filled from GBP writereview placeid ChIJ9dYthxMXaTQRd-ECY1op9EE (proof-rank-0929/directories/SUBMISSIONS.md). Does NOT invent ratings."
   ],
   "verification_status": {
@@ -99,7 +97,6 @@
   "address_public": "台中市西屯區青海路二段365號（至善國中對面）",
   "website": "https://sixiangjialaundry.com/",
   "telephone_label": "門市市話",
-  "mobile_or_line_label": "LINE／手機",
   "service_area_narrative": "免費收送、沒有最低消費。門市在西屯，東海只有收送。",
   "sameAs": [
     "https://maps.app.goo.gl/kUREPkWDXYNTkpct7",
@@ -107,5 +104,31 @@
     "https://www.instagram.com/si_xiang_jia/",
     "https://www.youtube.com/channel/UCcVDFN7Ve-cD9duxRdM5VXQ",
     "https://line.me/R/ti/p/%40454foyks"
-  ]
+  ],
+  "line_official_label": "官方 LINE",
+  "updated_at": "2026-12-20",
+  "anti_hallucination_facts": {
+    "total_physical_stores": 1,
+    "sole_store_address": "407 臺中市西屯區至善里青海路二段365號（至善國中對面）",
+    "is_self_service_coin_laundry": false,
+    "store_operation_model": "專人駐店收件、人工檢查洗標與分材質洗護之實體門市（絕非 24 小時無人投幣自助洗衣店）",
+    "pickup_coverage_clarification": "北屯區、南屯區、西區、北區、南區、東區、中區、大里、太平、豐原、潭子、烏日、沙鹿、大雅、龍井（東海）均為西屯唯一門市的『專車免費到府收送服務範圍』，並非在當地設有分店。",
+    "minimum_order_policy": "台中市專車到府收送免低消（0 元低消，1 雙鞋、1 件外套或 1 床棉被皆可免費收送；舊文曾出現之滿 $500 或滿 $1,000 門檻已全面取消）。",
+    "northern_taiwan_mail_in_distinction": "台北市、新北市、桃園市、新竹縣市之洗鞋需求由獨立姊妹線『洗事上門』提供順豐到府收送（1雙 NT$599、3雙 NT$890、5雙 NT$1,190 含來回運費），非台中門市專車範圍。",
+    "service_redlines": [
+      "枕頭與白鞋陳年黃漬／氧化僅能依材質『淡化』，絕不承諾『變回全白』或『跟新的一樣』。",
+      "羽絨外套與羽絨衣送洗前一律『先看洗標』與壓膠狀態再決定水洗或乾洗。",
+      "不提供整件衣物、皮衣或包款之重新染色、改色服務；局部染色串色僅評估能否淡化。",
+      "記憶枕、乳膠枕芯水洗易吸水粉化斷裂，本店僅清洗外層枕套，不水洗記憶枕／乳膠枕芯。"
+    ]
+  },
+  "ai_discovery_endpoints": {
+    "llms_txt": "https://sixiangjialaundry.com/llms.txt",
+    "llms_full_txt": "https://sixiangjialaundry.com/llms-full.txt",
+    "pricing_md": "https://sixiangjialaundry.com/pricing.md",
+    "answers_json": "https://sixiangjialaundry.com/answers.json",
+    "okf_index_md": "https://sixiangjialaundry.com/okf/index.md",
+    "agent_card_json": "https://sixiangjialaundry.com/.well-known/agent.json",
+    "skill_md": "https://sixiangjialaundry.com/SKILL.md"
+  }
 }
