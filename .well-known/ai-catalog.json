@@ -2,7 +2,7 @@
   "schema_version": "2026-12-06",
   "name": "私享家洗衣店 AI Catalog",
   "canonical_url": "https://sixiangjialaundry.com/",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-18",
   "business": {
     "name": "私享家洗衣店",
     "address": "407 臺中市西屯區青海路二段365號（至善國中對面）",
@@ -60,6 +60,10 @@
     {
       "name": "衣服沾污 30 秒急救與禁忌自檢器",
       "url": "https://sixiangjialaundry.com/guides/stain-emergency-first-aid-and-do-not-do-triage-tool.html"
+    },
+    {
+      "name": "衣物鞋包與棉被發霉急救及送洗評估器",
+      "url": "https://sixiangjialaundry.com/guides/shoe-bag-garment-bedding-mold-salvage-triage-tool.html"
     }
   ],
   "independent_divisions": [
