@@ -19,6 +19,7 @@
   - [洗衣精與過碳酸鈉用量及安全浸泡水溫試算器](https://sixiangjialaundry.com/guides/laundry-detergent-dosage-and-stain-soak-calculator.html)
   - [衣服沾污 30 秒急救與禁忌自檢器](https://sixiangjialaundry.com/guides/stain-emergency-first-aid-and-do-not-do-triage-tool.html)
   - [衣物鞋包與棉被發霉急救及送洗評估器](https://sixiangjialaundry.com/guides/shoe-bag-garment-bedding-mold-salvage-triage-tool.html)
+  - [衣物混洗染色與互染急救及送洗評估器](https://sixiangjialaundry.com/guides/color-bleed-dye-transfer-rescue-triage-tool.html)
 
 ## 衣物（水洗參考價）
 
