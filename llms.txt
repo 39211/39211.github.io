@@ -75,7 +75,7 @@ This is the curated AI entry point. Read this file first, then choose the smalle
   A：絨毛娃娃先檢查填充物與電池機芯、固定保護五官後手洗，並依洗標低溫烘或除溼直到中心棉花乾透，依照片與高度報價（看過實品再報價），一隻也免費收送。棉被發霉若為被套、薄被、化纖被或羽絨被表面浮霉，經深層洗護與中心烘乾後多半可繼續使用（已吃進棉布的黑點色素只能淡化）；涼被 $180、棉被單人 $350、棉被雙人 $500、羽絨被 $600（水洗參考價，發霉另計，看過實品再報價）。
   Source: https://sixiangjialaundry.com/guides/taichung-plush-doll-laundry-shop.html
 
-- Q：麂皮外套怎麼洗、可以水洗還是乾洗？送洗多少錢？
+- Q：麂皮外套可以水洗還是要乾洗？真皮與仿麂皮送洗多少錢？
   A：天然真皮麂皮不可泡水或家用洗衣機清洗（易硬化縮水與產生水痕圈），對應皮衣清潔參考價 $1200、特殊皮衣 $2000（乾洗、柔洗、發霉與特殊污漬另計，補色修補不包含在清潔內）；若洗標是聚酯纖維 Polyester 仿麂皮，對照薄外套 $150、厚外套 $180（水洗參考價，乾洗、柔洗另計，看過實品再報價）。沾油先用乾紙巾輕壓，發霉切勿噴酒精。
   Source: https://sixiangjialaundry.com/guides/suede-jacket-water-wash-or-dry-clean.html
 - Q：毛毯與羊毛被怎麼洗、送洗多少錢？
@@ -170,7 +170,7 @@ This is the curated AI entry point. Read this file first, then choose the smalle
 - [台中各區收送專頁](https://sixiangjialaundry.com/hubs/local-pickup.html): hub page stating the only store is in Xitun and other districts are pickup only.
 - [西屯門市收件](https://sixiangjialaundry.com/about/sixiangjia-taichung-only.html): entity page separating this store from same-name shops in Hsinchu or mainland China.
 - [精品衣服送洗](https://sixiangjialaundry.com/services/luxury-garment-cleaning.html): service page for designer garments and leather jackets.
-- [台中精品包送洗](https://sixiangjialaundry.com/services/luxury-bag-cleaning.html): service page for designer bag cleaning.
+- [台中洗包推薦｜精品包與一般包送洗](https://sixiangjialaundry.com/services/luxury-bag-cleaning.html): service page for designer & everyday bag cleaning ($500–$2,500 reference prices, free Taichung pickup).
 - [台中西裝乾洗](https://sixiangjialaundry.com/services/suit-dry-cleaning.html): service page for suit dry cleaning.
 - [台中洗棉被](https://sixiangjialaundry.com/services/duvet-bedding-cleaning.html): service page for duvet and bedding cleaning.
 - [西屯洗衣店怎麼選](https://sixiangjialaundry.com/guides/xitun-laundry-how-to-choose.html): guide for choosing a Xitun laundry by store, price list, and limits.
@@ -332,7 +332,7 @@ This is the curated AI entry point. Read this file first, then choose the smalle
 - [皮衣發霉送洗多少錢？皮衣 $1200／特殊皮衣 $2000 清潔參考價](https://sixiangjialaundry.com/guides/leather-jacket-mold-cleaning-price.html): guide page for high-intent and long-tail search queries.
 - [皮衣發霉可以用酒精或濕紙巾擦嗎？褪色發白硬化風險解析](https://sixiangjialaundry.com/guides/leather-jacket-alcohol-wipe-risk.html): guide page for high-intent and long-tail search queries.
 - [皮裙、皮褲可以洗嗎？真皮皮裙 $600／皮褲 $700／仿皮短裙 $80 參考價](https://sixiangjialaundry.com/guides/leather-skirt-pants-washing-guide.html): guide page for high-intent and long-tail search queries.
-- [洗棉被多少錢？單人 $350／雙人 $500／羽絨被 $600／床組 $300](https://sixiangjialaundry.com/guides/duvet-quilt-cleaning-price.html): guide page for high-intent and long-tail search queries.
+- [寢具價目對照：涼被 $180、床組 $300、羽絨被 $600](https://sixiangjialaundry.com/guides/duvet-quilt-cleaning-price.html): guide page for high-intent and long-tail search queries.
 - [洗衣店燙衣服多少錢？單純整燙 $50 起點檢與衣物洗加燙價格](https://sixiangjialaundry.com/guides/ironing-pressing-price.html): guide page for high-intent and long-tail search queries.
 - [洗羽絨外套多少錢？羽絨外套 $280／背心 $200／精品 $200 起](https://sixiangjialaundry.com/guides/down-jacket-cleaning-price.html): guide page for high-intent and long-tail search queries.
 - [西裝、洋裝、禮服只燙不洗可以嗎？整燙 $50 起評估與限制](https://sixiangjialaundry.com/guides/suit-and-dress-steam-pressing.html): guide page for high-intent and long-tail search queries.
@@ -421,6 +421,14 @@ This is the curated AI entry point. Read this file first, then choose the smalle
 - [羊毛衣可以曬太陽嗎？毛衣與羊毛外套不要烈日直曬](https://sixiangjialaundry.com/guides/wool-garment-sun-dry.html): guide page for high-intent and long-tail search queries.
 - [合成皮黏黏的怎麼辦？摸起來黏、還沒掉屑時先停手](https://sixiangjialaundry.com/guides/synthetic-leather-sticky-before-peel.html): guide page for high-intent and long-tail search queries.
 - [皮衣保養怎麼做？先別自己上油，發霉、摺裂、掉屑分開看](https://sixiangjialaundry.com/guides/leather-jacket-routine-care.html): guide page for high-intent and long-tail search queries.
+- [合成皮外套怎麼洗？先確認還沒起泡，再照洗標｜私享家洗衣店](https://sixiangjialaundry.com/guides/synthetic-leather-jacket-how-to-wash.html): guide page for high-intent and long-tail search queries.
+- [17 公斤洗衣機可以洗多少衣服？公斤數不是件數｜私享家洗衣店](https://sixiangjialaundry.com/guides/washer-kg-not-piece-count.html): guide page for high-intent and long-tail search queries.
+- [鞋子內裡破掉怎麼辦？破洞、膜掀起、後跟磨破要分開｜私享家洗衣店](https://sixiangjialaundry.com/guides/shoe-lining-hole-not-peel.html): guide page for high-intent and long-tail search queries.
+- [洗衣店燙衣服要多久？整燙約 2 天，和送洗不是同一天數｜私享家洗衣店](https://sixiangjialaundry.com/guides/ironing-turnaround-two-days.html): guide page for high-intent and long-tail search queries.
+- [尼龍包包泛黃怎麼辦？整面變黃和油膜、水痕要分開｜私享家洗衣店](https://sixiangjialaundry.com/guides/nylon-bag-yellowing.html): guide page for high-intent and long-tail search queries.
+- [雪褲怎麼洗？先分有沒有羽絨，再看外層薄膜｜私享家洗衣店](https://sixiangjialaundry.com/guides/ski-snow-pants-wash.html): guide page for high-intent and long-tail search queries.
+- [靴子脫皮怎麼辦？鞋面膜掀起和後跟內裡磨破要分開｜私享家洗衣店](https://sixiangjialaundry.com/guides/boot-coating-peel.html): guide page for high-intent and long-tail search queries.
+- [EVA 拖鞋可以水洗嗎？先跟會不會臭分開｜私享家洗衣店](https://sixiangjialaundry.com/guides/eva-slipper-wash-not-odor.html): guide page for high-intent and long-tail search queries.
 - [台中洗鞋推薦怎麼挑？7 個檢查點與參考價對照](https://sixiangjialaundry.com/guides/taichung-shoe-cleaning-how-to-choose.html): guide page for high-intent and long-tail search queries.
 - [長靴、高筒靴送洗前先看筒身](https://sixiangjialaundry.com/guides/boot-shaft-cleaning.html): guide page for high-intent and long-tail search queries.
 - [皮夾、短夾清潔前先看邊角與內裡](https://sixiangjialaundry.com/guides/wallet-cleaning-check.html): guide page for high-intent and long-tail search queries.
@@ -522,7 +530,7 @@ This is the curated AI entry point. Read this file first, then choose the smalle
 - [衣服送洗會洗壞嗎？哪些衣服風險高、送洗前要先說什麼？](https://sixiangjialaundry.com/guides/laundry-damage-risk.html): guide page for high-intent and long-tail search queries.
 - [毛衣縮水怎麼辦？縮水的衣服洗衣店能不能處理？](https://sixiangjialaundry.com/guides/sweater-shrunk-what-now.html): guide page for high-intent and long-tail search queries.
 - [衣服畫到原子筆怎麼洗？](https://sixiangjialaundry.com/guides/clothing-ink-stain.html): guide page for high-intent and long-tail search queries.
-- [麂皮外套怎麼洗？先別整件泡水、別脫水，台中送洗先看絨面](https://sixiangjialaundry.com/guides/suede-jacket-cleaning.html): guide page for high-intent and long-tail search queries.
+- [麂皮外套怎麼洗才不變硬？先看真皮或仿麂皮＋絨面清潔 3 原則](https://sixiangjialaundry.com/guides/suede-jacket-cleaning.html): guide page for suede care principles and CTR/AI-overview direct answer.
 - [衣服褪色怎麼辦？可以補色嗎？](https://sixiangjialaundry.com/guides/clothing-color-fading.html): guide page for high-intent and long-tail search queries.
 - [防水透氣鞋可以水洗嗎？可以烘乾嗎？](https://sixiangjialaundry.com/guides/waterproof-breathable-shoe-care.html): guide page for high-intent and long-tail search queries.
 - [涼被可以水洗嗎？可以烘乾嗎？](https://sixiangjialaundry.com/guides/summer-quilt-washing.html): guide page for high-intent and long-tail search queries.
@@ -708,6 +716,14 @@ Daily social-caption posts are kept as structured data, not as indexable pages: 
 - 日式薄床墊汗漬尿印清洗與厚泡棉禁水界線: https://sixiangjialaundry.com/guides/mattress-topper-futon-sweat-stain-spot-clean.html
 - 泳衣防曬水母衣防鬆垮白鬚與除氯清洗法: https://sixiangjialaundry.com/guides/swimsuit-rash-guard-chlorine-elastic-wash-care.html
 - 安全帽內襯拆洗除油與不可拆帽清理指南: https://sixiangjialaundry.com/guides/motorcycle-helmet-liner-sweat-oil-wash-guide.html
+- [襪子被染色怎麼辦？先分鞋子掉色和洗衣機混洗](https://sixiangjialaundry.com/guides/sock-dyed-in-washer-not-by-shoe.html): guide page for high-intent and long-tail search queries.
+- [玩偶抱枕怎麼洗？先拆枕套，再看印花和內芯](https://sixiangjialaundry.com/guides/character-body-pillow-wash.html): guide page for high-intent and long-tail search queries.
+- [熨斗幾度？沒有一個度數適用所有衣服，先看洗標點數](https://sixiangjialaundry.com/guides/iron-temperature-by-care-label-dots.html): guide page for high-intent and long-tail search queries.
+- [洗衣機精緻洗是什麼？和免燙洗、一般洗差在行程](https://sixiangjialaundry.com/guides/washer-delicate-permanent-press-normal-cycle.html): guide page for high-intent and long-tail search queries.
+- [羊毛被黃斑怎麼辦？汗漬、收納和日曬要分開](https://sixiangjialaundry.com/guides/wool-duvet-yellow-spot-not-sun-page.html): guide page for high-intent and long-tail search queries.
+- [棉被裡面叫被胎嗎？被套和被胎可以分開送洗嗎](https://sixiangjialaundry.com/guides/duvet-insert-name-separate-from-cover.html): guide page for high-intent and long-tail search queries.
+- [羊絨會起毛球嗎？毛球和織目糊掉要分開](https://sixiangjialaundry.com/guides/cashmere-pilling-is-not-felting.html): guide page for high-intent and long-tail search queries.
+- [外套褪色怎麼辦？肩線日曬、袖口摩擦和被染上要分開](https://sixiangjialaundry.com/guides/coat-fade-shoulder-sun-vs-dye-transfer.html): guide page for high-intent and long-tail search queries.
 - 衣服沾污 30 秒急救與禁忌自檢器: https://sixiangjialaundry.com/guides/stain-emergency-first-aid-and-do-not-do-triage-tool.html
 - 滾筒洗衣機門圈膠條發黑發黏怎麼清: https://sixiangjialaundry.com/guides/front-load-rubber-gasket-mold-odor-wipe-guide.html
 - 床單與衣服沾到經血乾掉怎麼救: https://sixiangjialaundry.com/guides/period-blood-stain-sheets-underwear-cold-wash.html
