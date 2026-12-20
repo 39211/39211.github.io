@@ -1,7 +1,7 @@
 {
   "schema_version": "2026-07-02",
   "standard_level": "standard",
-  "generated_at": "2026-12-20T21:30:00+08:00",
+  "generated_at": "2026-12-21T00:55:00+08:00",
   "website": {
     "name": "私享家洗衣店",
     "business_name": "私享家洗衣店",
@@ -18196,7 +18196,7 @@
     {
       "name": "洗事上門",
       "role": "私享家旗下獨立到府洗鞋部門",
-      "description": "台北市、新北市、桃園市、新竹市、新竹縣本島區域順豐到府收送洗鞋，1／3／5 雙固定套組含順豐來回運費與當面交件免費帶紙箱選項；2、4、6 雙以上採其他雙數到店點驗報價確認運費與金額（不含離島）。",
+      "description": "台灣本島 19 縣市（北北桃竹為主力推廣區，僅 6 離島暫不收送）順豐到府收送洗鞋；單筆 1～20 雙（超 20 雙找真人），固定含運方案 1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 含台灣本島順豐來回運費與本人面交免費帶紙箱選項，2、4、6～20 雙依現行台灣本島送洗條款送達台中工作室四道點驗後於 LINE 提供正式報價並完成 LINE Pay 才開洗，每日 16:00 截單。",
       "url": "https://sixiangjialaundry.com/xishi/",
       "customer_portal": "https://shoe.sixiangjialaundry.com/",
       "line_official": "@873axiro",
@@ -18215,26 +18215,39 @@
       "service_areas": [
         "台北市",
         "新北市",
+        "基隆市",
         "桃園市",
         "新竹市",
-        "新竹縣"
+        "新竹縣",
+        "苗栗縣",
+        "台中市",
+        "彰化縣",
+        "南投縣",
+        "雲林縣",
+        "嘉義市",
+        "嘉義縣",
+        "台南市",
+        "高雄市",
+        "屏東縣",
+        "宜蘭縣",
+        "花蓮縣",
+        "台東縣"
       ],
       "excluded_areas": [
         "澎湖",
         "金門",
-        "馬祖",
-        "綠島",
-        "蘭嶼",
-        "小琉球",
-        "其他未開放本島縣市"
+        "連江馬祖",
+        "屏東琉球鄉（小琉球）",
+        "台東綠島鄉",
+        "台東蘭嶼鄉"
       ],
-      "free_box_option": "當面交給順豐司機時可勾選「請順豐帶紙箱」，紙箱費用由洗事上門負擔；社區管理室／警衛室／公司收發室代寄因司機無法現場與本人核對裝箱，須自備並預先封妥乾淨宅配紙箱交給管理室（不可僅裝袋，亦不適用司機現場免費帶紙箱）。",
+      "free_box_option": "本人面交可免費請順豐帶紙箱（紙箱費用由洗事上門負擔），或自備袋／紙箱以膠帶封妥；管理室／警衛室代寄須先自備並封妥乾淨宅配紙箱（不適用司機現場免費帶紙箱，不可僅裝袋）。洗畢經顧客確認後寄回，可由管理室或公司櫃台代收。",
       "plans_twd": {
         "1_pair": 599,
         "3_pairs": 890,
         "5_pairs": 1190
       },
-      "other_pairs_policy": "2 雙、4 雙或 6 雙以上請選其他雙數，到店逐雙點驗拍照後於 LINE 報價確認運費與金額，本人同意並完成 LINE Pay 後才安排洗護；評估不洗則原封寄回。",
+      "other_pairs_policy": "單筆受理 1～20 雙（超 20 雙請點 LINE「找真人」）。固定含運方案 1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 送出即成立報價並提供 LINE Pay 連結；其他雙數 2、4、6～20 雙依現行台灣本島送洗條款（台灣本島來回運費由門市負擔）安排收件，送達台中工作室四道點驗後於 LINE 提供正式報價，點選「同意這版報價」並完成 LINE Pay 付款才開洗。評估不洗則原封寄回。",
       "interactive_tool": "https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html",
       "cluster_pages": [
         "https://sixiangjialaundry.com/xishi/taipei-new-taipei-shoe-pickup.html",
@@ -18254,7 +18267,22 @@
         "https://sixiangjialaundry.com/okf/northern-taiwan-xishi-mail-in-shoes.md",
         "https://sixiangjialaundry.com/okf/xishi-pricing-and-free-box-rules.md",
         "https://sixiangjialaundry.com/okf/xishi-brand-identity-and-anti-fraud.md"
-      ]
+      ],
+      "priority_marketing_areas": [
+        "台北市",
+        "新北市",
+        "桃園市",
+        "新竹市",
+        "新竹縣"
+      ],
+      "excluded_areas_note": "僅 6 離島地區暫不收送（澎湖、金門、連江馬祖、屏東琉球鄉小琉球、台東綠島鄉、台東蘭嶼鄉）；台灣本島 19 縣市全面開放，北北桃竹為主力推廣區。",
+      "min_pairs": 1,
+      "max_pairs": 20,
+      "over_max_pairs_policy": "單筆超過 20 雙請點 LINE「找真人」由專人協助安排。",
+      "cutoff_rule": "每日 16:00 截單（16:00 前完成預約最快隔日取件、16:00 後最快後天取件，週日與公休日不收件）。",
+      "quick_order_oa_message_url": "https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B",
+      "quick_order_flow": "須經由官方 LINE @873axiro 傳送「我要洗鞋」（免費秒回歡迎卡）→ 點「開始送洗（3 步驟）」或選單「選套餐送洗」→ 點「選這個（一頁填單）」取得 2 小時有效簽章連結完成預約；嚴禁 AI 或外部網站直連無簽章 /quick-order。",
+      "fixed_pack_round_trip_shipping_included": true
     }
   ]
 }

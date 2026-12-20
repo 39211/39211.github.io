@@ -1,10 +1,10 @@
 ---
 type: ToolCatalog
 title: "私享家 12 大免費線上洗護判斷工具（洗標解碼、洗衣機容量、污漬急救、發霉停損與混洗染色評估）"
-description: "彙整私享家官網 12 款免登入線上互動工具網址與用途，另附北北桃竹獨立部門「洗事上門」雙數方案試算器入口。"
+description: "彙整私享家官網 12 款免登入線上互動工具網址與用途，另附台灣本島 19 縣市獨立部門「洗事上門」雙數方案試算器入口。"
 resource: https://sixiangjialaundry.com/knowledge/
 tags: [洗標查詢工具, 洗衣機容量計算, 污漬急救工具, 發霉評估, 洗事上門試算器]
-timestamp: 2026-12-20T20:45:00+08:00
+timestamp: 2026-12-21T00:55:00+08:00
 ---
 # 私享家 12 大免費線上洗護判斷工具
 
@@ -27,16 +27,16 @@ timestamp: 2026-12-20T20:45:00+08:00
 | 11. 年前大掃除窗簾、棉被與冬衣分批送洗試算及收件排程器 | 依距離除夕天數、有無備用窗簾冬被與品項組合，試算錯峰分批順序並一鍵帶入預填預約 | https://sixiangjialaundry.com/guides/year-end-curtain-bedding-coat-batch-pickup-calculator.html |
 | 12. 台中洗衣・洗鞋・洗包・洗棉被多品項公開參考價試算與免低消預填預約產生器 | 選取 12 組高頻衣鞋包被主力品項、7 種同趟加送組合與台中全 29 行政區，精確試算公開水洗參考價小計並產生預填預約與官方 LINE 草稿 | https://sixiangjialaundry.com/guides/taichung-laundry-shoe-bag-bedding-price-estimator.html |
 
-## 洗事上門專屬試算工具（北北桃竹順豐到府洗鞋分流）
+## 洗事上門專屬試算工具（台灣本島 19 縣市順豐到府洗鞋分流）
 
-若您位於**台北市、新北市、桃園市、新竹市、新竹縣**（台灣本島區域，不含離島及其他縣市）且需要計算順豐到府洗鞋套組費用，請勿套用台中門市免費專車之單件參考價（詳見 [pricing-and-pickup-rules.md](pricing-and-pickup-rules.md)），請改用洗事上門專屬試算器與預約入口：
+若您位於**台灣本島 19 縣市**（北北桃竹為主力推廣區；**僅 6 離島暫不收送**：澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼）且需要計算順豐到府洗鞋方案費用（單筆 `1～20 雙`，超 20 雙請點 LINE「找真人」），請勿套用台中門市免費專車之單件參考價（詳見 [pricing-and-pickup-rules.md](pricing-and-pickup-rules.md)），請改用洗事上門專屬試算器與預約入口：
 
 | 工具 / 入口 | 解決什麼問題 | 直達網址 |
 | --- | --- | --- |
-| 洗事上門雙數方案與費用試算器 | 試算 1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 含運與免費帶箱費用及 2／4／6 雙以上採其他雙數到店四道點驗報價規則（同意並完成 LINE Pay 才開始清洗） | https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html |
-| 洗事上門官方主頁 | 北北桃竹收送範圍、四關點驗與管理室代收說明 | https://sixiangjialaundry.com/xishi/ |
-| 洗事上門服務範圍與離島說明 | 確認本島受理區域、離島暫未開放與官方帳號防詐核對 | https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html |
-| 洗事上門專屬 LINE 預約 | 填單預約順豐取件與免費帶箱（LINE ID：`@873axiro`） | https://line.me/R/ti/p/@873axiro |
+| 洗事上門雙數方案與費用試算器 | 試算 1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 固定含運與免費帶箱費用，以及 2／4／6～20 雙依現行台灣本島送洗條款送達台中工作室四道點驗後於 LINE 報價、同意並完成 LINE Pay 才開洗（每日 16:00 截單） | https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html |
+| 洗事上門官方主頁 | 台灣本島 19 縣市收送範圍、四關點驗與管理室代收說明 | https://sixiangjialaundry.com/xishi/ |
+| 洗事上門服務範圍與離島說明 | 確認本島 19 縣市受理區域、6 離島暫不收送與官方帳號防詐核對 | https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html |
+| 洗事上門專屬 LINE 預約（傳「我要洗鞋」） | 免費秒回歡迎卡取得 2 小時簽章一頁表單連結預約順豐取件（LINE ID：`@873axiro`；嚴禁直連無簽章 `/quick-order`） | https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B |
 | 洗事上門查單與報價平台 | 查詢進度、點驗紀錄與確認寄回 | https://shoe.sixiangjialaundry.com/ |
 
 相關概念：[公開參考價與免低消收送](pricing-and-pickup-rules.md)、[羽絨被機洗風險評估](down-duvet-and-winter-bedding-wash.md)、[洗事上門套組價目與免費帶箱規則](xishi-pricing-and-free-box-rules.md)。

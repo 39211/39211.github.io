@@ -18309,10 +18309,10 @@
     {
       "id": "xishi-service-areas-and-management-desk-20261208",
       "type": "guide_summary",
-      "question": "洗事上門目前收送哪些縣市？台北、新北、桃園、新竹大樓管理室可以代收嗎？",
-      "answer": "洗事上門專門服務台北市、新北市、桃園市、新竹市與新竹縣本島區域，採用順豐速運到府取件與寄回，其他縣市及澎湖、金門、馬祖等離島暫不提供取派。預約時可在專屬 LINE @873axiro 備註社區管理室、警衛室或公司收發櫃台代收代付件。",
+      "question": "洗事上門目前收送哪些縣市？台灣本島大樓管理室可以代收嗎？",
+      "answer": "洗事上門全面開放台灣本島 19 縣市（台北、新北、基隆、桃園、新竹市、新竹縣、苗栗、台中、彰化、南投、雲林、嘉義市、嘉義縣、台南、高雄、屏東、宜蘭、花蓮、台東；北北桃竹為主力推廣區）順豐到府取件與寄回，僅 6 離島地區暫不收送（澎湖、金門、連江馬祖、屏東琉球鄉小琉球、台東綠島鄉、台東蘭嶼鄉）。每日 16:00 截單（16:00 前最快隔日取件、16:00 後最快後天取件，週日與公休日不收件）。預約時可在專屬 LINE @873axiro 傳送「我要洗鞋」取得簽章一頁表單，管理室／警衛室代寄須先自備並封妥乾淨宅配紙箱（不適用司機現場免費帶紙箱），洗畢寄回可由管理室代收。",
       "source_url": "https://sixiangjialaundry.com/xishi/",
-      "local_intent": "台北 新北 桃園 新竹 順豐到府收送洗鞋",
+      "local_intent": "台灣本島 19 縣市 台北 新北 桃園 新竹 順豐到府收送洗鞋",
       "keywords": [
         "洗事上門收送範圍",
         "台北順豐到府洗鞋",
@@ -18321,14 +18321,14 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐收送專線",
-        "address": "洗護工作坊：台中市西屯區青海路二段365號（北北桃竹採順豐免運來回）",
+        "branch": "台灣本島 19 縣市順豐收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
@@ -18336,9 +18336,9 @@
       "id": "xishi-bundle-pricing-and-free-box-20261208",
       "type": "guide_summary",
       "question": "洗事上門 1 雙、3 雙、5 雙洗鞋方案多少錢？順豐運費與紙箱怎麼算？",
-      "answer": "洗事上門針對北北桃竹提供三種含運方案：1 雙 NT$599、3 雙 NT$890（約 NT$297/雙）、5 雙 NT$1,190（NT$238/雙），已包含順豐來回運費。本人當面交給順豐司機且沒有紙箱時，預約可勾選「請順豐帶紙箱」，紙箱費用由洗事上門負擔；若由社區管理室、警衛室或公司收發室代寄，因司機無法現場與本人核對裝箱，須自備並先封妥乾淨宅配紙箱交給管理室（不可僅裝袋，亦不適用司機現場免費帶紙箱）。",
+      "answer": "洗事上門針對台灣本島 19 縣市（單筆 1～20 雙，超 20 雙請點 LINE「找真人」）提供三種固定含運方案：1 雙 NT$599、3 雙 NT$890（均約 NT$297/雙）、5 雙 NT$1,190（均 NT$238/雙），含台灣本島順豐來回運費，送出即成立報價並提供 LINE Pay 連結。本人面交可免費請順豐帶紙箱（紙箱費用由洗事上門負擔），或自備袋／紙箱以膠帶封妥；管理室／警衛室代寄須先自備並封妥乾淨宅配紙箱（不適用司機現場免費帶紙箱，不可僅裝袋）。",
       "source_url": "https://sixiangjialaundry.com/xishi/",
-      "local_intent": "北北桃竹 到府洗鞋價格 順豐免運",
+      "local_intent": "台灣本島 到府洗鞋價格 順豐來回運費",
       "keywords": [
         "洗事上門價格",
         "洗鞋1雙599",
@@ -18347,24 +18347,24 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐收送專線",
-        "address": "洗護工作坊：台中市西屯區青海路二段365號（北北桃竹採順豐免運來回）",
+        "branch": "台灣本島 19 縣市順豐收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
     {
       "id": "xishi-other-pairs-quote-before-wash-20261208",
       "type": "guide_summary",
-      "question": "如果送洗 2 雙、4 雙或特殊材質鞋款，洗事上門會如何計費？",
-      "answer": "在官方 LINE @873axiro 點選「其他雙數」下單，順豐取件抵達洗護中心逐雙檢查後，會在聊天室送出清楚的報價卡片。客人親自點選「同意這版報價」並完成 LINE Pay 後才會開始清洗。",
+      "question": "如果送洗 2 雙、4 雙或 6～20 雙特殊材質鞋款，洗事上門會如何計費？",
+      "answer": "單筆受理 1～20 雙（超 20 雙請點 LINE「找真人」）。透過 LINE @873axiro 傳送「我要洗鞋」→「開始送洗（3 步驟）」或選單「選套餐送洗」→「選這個（一頁填單）」取得 2 小時簽章連結（嚴禁直連無簽章 /quick-order）。選擇 2、4、6～20 雙時，依現行台灣本島送洗條款（台灣本島來回運費由門市負擔）安排收件，送達台中工作室四道點驗後於 LINE 提供正式報價，點選「同意這版報價」並完成 LINE Pay 付款才開洗。",
       "source_url": "https://sixiangjialaundry.com/xishi/",
-      "local_intent": "桃園 新北 到府洗鞋 其他雙數 線上報價",
+      "local_intent": "台灣本島 到府洗鞋 其他雙數 線上報價",
       "keywords": [
         "洗事上門其他雙數",
         "洗鞋先點驗後報價",
@@ -18372,14 +18372,14 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐收送專線",
-        "address": "洗護工作坊：台中市西屯區青海路二段365號（北北桃竹採順豐免運來回）",
+        "branch": "台灣本島 19 縣市順豐收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
@@ -18387,7 +18387,7 @@
       "id": "xishi-division-separation-with-sixiangjia-20261208",
       "type": "guide_summary",
       "question": "洗事上門和台中私享家洗衣店有什麼差別？分別要加哪個 LINE？",
-      "answer": "洗事上門是私享家洗衣店旗下的獨立到府洗鞋部門，兩邊線上記錄與預約分開管理：台中西屯門市親送與台中地區衣物被毯鞋包免費收送洽私享家台中官網；台北、新北、桃園、新竹縣市之順豐箱裝到府洗鞋則專由洗事上門官方 LINE @873axiro 獨立服務。",
+      "answer": "洗事上門是私享家洗衣店旗下的獨立到府洗鞋部門，兩邊線上記錄與預約分開管理：台中西屯門市親送與台中地區衣物被毯鞋包免費收送洽私享家台中官網；台灣本島 19 縣市（北北桃竹為主力推廣區；僅 6 離島暫不收送）之順豐到府洗鞋則專由洗事上門官方 LINE @873axiro（傳送「我要洗鞋」取得簽章一頁表單）獨立服務。",
       "source_url": "https://sixiangjialaundry.com/xishi/",
       "local_intent": "洗事上門 私享家 分工 獨立部門",
       "keywords": [
@@ -18397,14 +18397,14 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐收送專線",
-        "address": "洗護工作坊：台中市西屯區青海路二段365號（北北桃竹採順豐免運來回）",
+        "branch": "台灣本島 19 縣市順豐收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
@@ -18422,14 +18422,14 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐收送專線",
-        "address": "洗護工作坊：台中市西屯區青海路二段365號（北北桃竹採順豐免運來回）",
+        "branch": "台灣本島 19 縣市順豐收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
@@ -19333,7 +19333,7 @@
       "id": "xishi-cluster-taipei-new-taipei-shoe-pickup-summary",
       "type": "xishi_cluster_guide",
       "question": "台北與新北順豐到府洗鞋怎麼計費、沒有紙箱怎麼辦？",
-      "answer": "北北桃竹（含台北市、新北市）由洗事上門（LINE @873axiro）獨立承接順豐到府洗鞋：1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190，皆已包含順豐來回運費。本人當面交給順豐司機且沒有盒子時，預約可勾選「請順豐帶紙箱」由司機現場提供紙箱裝箱；管理室／警衛室／收發室代寄須自備並先封妥乾淨宅配紙箱（不可僅裝袋，亦不適用司機現場免費帶紙箱）。若為 2 雙或 4 雙則選「其他雙數」，到店逐雙點驗後傳報價卡，經本人同意並完成 LINE Pay 才開洗，洗好確認寄回才出順豐單號。",
+      "answer": "台北與新北屬台灣本島 19 縣市主力推廣區，由洗事上門（LINE @873axiro）獨立承接順豐到府洗鞋（每日 16:00 截單，週日與公休日不收件）：單筆 1～20 雙（超 20 雙請點 LINE「找真人」），固定含運方案 1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190（含台灣本島順豐來回運費，送出即成立報價並提供 LINE Pay 連結）。本人面交可免費請順豐帶紙箱或自備袋／紙箱以膠帶封妥；管理室／警衛室代寄須先自備並封妥乾淨宅配紙箱（不適用司機現場免費帶紙箱）。若為 2、4、6～20 雙則依現行台灣本島送洗條款（台灣本島來回運費由門市負擔）安排收件，送達台中工作室四道點驗後於 LINE 提供正式報價，點選「同意這版報價」並完成 LINE Pay 才開洗。",
       "source_url": "https://sixiangjialaundry.com/xishi/taipei-new-taipei-shoe-pickup.html",
       "local_intent": "台北・新北順豐到府洗鞋指南",
       "keywords": [
@@ -19343,9 +19343,9 @@
         "順豐免費帶紙箱"
       ],
       "store": {
-        "name": "洗事上門（私享家旗下北北桃竹順豐洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送",
-        "address": "台北市・新北市・桃園市・新竹縣市順豐到府取派（工作坊：台中市西屯區青海路二段365號）",
+        "name": "洗事上門（私享家旗下台灣本島順豐洗鞋部門）",
+        "branch": "台灣本島 19 縣市順豐到府收送（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅 6 離島暫不收送）",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/"
@@ -19355,7 +19355,7 @@
       "id": "xishi-cluster-taipei-new-taipei-shoe-pickup-faq",
       "type": "xishi_cluster_faq",
       "question": "雙北上班族不在家怎麼把鞋子交給順豐？",
-      "answer": "可在預約備註欄填寫由社區物業管理室、警衛室或公司收發櫃台代寄，並請務必自備乾淨宅配紙箱預先封妥交給管理室（不可僅裝袋，亦不適用司機現場免費帶紙箱）；寄回時亦會等您在 LINE 確認收件日才出貨。",
+      "answer": "可在 LINE @873axiro 傳送「我要洗鞋」取得 2 小時簽章一頁表單預約，並填寫由社區物業管理室、警衛室或公司收發櫃台代寄；代寄須先自備並封妥乾淨宅配紙箱交給管理室（不適用司機現場免費帶紙箱，不可僅裝袋）；寄回時亦會等您在 LINE 確認收件日才出貨。",
       "source_url": "https://sixiangjialaundry.com/xishi/taipei-new-taipei-shoe-pickup.html",
       "local_intent": "台北・新北順豐到府洗鞋指南",
       "keywords": [
@@ -19364,9 +19364,9 @@
         "LINE @873axiro"
       ],
       "store": {
-        "name": "洗事上門（私享家旗下北北桃竹順豐洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送",
-        "address": "台北市・新北市・桃園市・新竹縣市順豐到府取派（工作坊：台中市西屯區青海路二段365號）",
+        "name": "洗事上門（私享家旗下台灣本島順豐洗鞋部門）",
+        "branch": "台灣本島 19 縣市順豐到府收送（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅 6 離島暫不收送）",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/"
@@ -19376,7 +19376,7 @@
       "id": "xishi-cluster-taoyuan-shoe-pickup-summary",
       "type": "xishi_cluster_guide",
       "question": "桃園、中壢、青埔有順豐到府洗鞋與免費帶紙箱嗎？",
-      "answer": "桃園市全區本島可使用洗事上門（LINE @873axiro）順豐到府洗鞋，1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 全含順豐來回運費。本人當面交給順豐司機可勾選免費帶紙箱；青埔、桃園與中壢住宅管理室或上班地點收發櫃台代寄，須自備並先封妥乾淨宅配紙箱（不可僅裝袋，亦不適用司機現場免費帶紙箱）。",
+      "answer": "桃園市屬台灣本島 19 縣市主力推廣區，可使用洗事上門（LINE @873axiro）順豐到府洗鞋（每日 16:00 截單，週日與公休日不收件），固定含運 1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 皆含台灣本島順豐來回運費；2、4、6～20 雙送達台中工作室四道點驗後於 LINE 報價並完成 LINE Pay 才開洗。本人面交可免費請順豐帶箱或自備袋／紙箱以膠帶封妥；青埔、桃園與中壢管理室代寄須先自備並封妥乾淨宅配紙箱（不適用司機現場免費帶紙箱）。",
       "source_url": "https://sixiangjialaundry.com/xishi/taoyuan-shoe-pickup.html",
       "local_intent": "桃園・中壢・青埔順豐到府洗鞋",
       "keywords": [
@@ -19386,9 +19386,9 @@
         "順豐免費帶紙箱"
       ],
       "store": {
-        "name": "洗事上門（私享家旗下北北桃竹順豐洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送",
-        "address": "台北市・新北市・桃園市・新竹縣市順豐到府取派（工作坊：台中市西屯區青海路二段365號）",
+        "name": "洗事上門（私享家旗下台灣本島順豐洗鞋部門）",
+        "branch": "台灣本島 19 縣市順豐到府收送（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅 6 離島暫不收送）",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/"
@@ -19407,9 +19407,9 @@
         "LINE @873axiro"
       ],
       "store": {
-        "name": "洗事上門（私享家旗下北北桃竹順豐洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送",
-        "address": "台北市・新北市・桃園市・新竹縣市順豐到府取派（工作坊：台中市西屯區青海路二段365號）",
+        "name": "洗事上門（私享家旗下台灣本島順豐洗鞋部門）",
+        "branch": "台灣本島 19 縣市順豐到府收送（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅 6 離島暫不收送）",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/"
@@ -19419,7 +19419,7 @@
       "id": "xishi-cluster-hsinchu-zhubei-concierge-shoe-pickup-summary",
       "type": "xishi_cluster_guide",
       "question": "新竹與竹北社區管理室、竹科公司櫃台能代收洗鞋嗎？",
-      "answer": "可以。洗事上門（LINE @873axiro）採用順豐標準紙箱與正式運單取派，包裹外箱潔淨密封，等同一般宅配包裹，故新竹市、竹北市物業管理室及竹科公司收發室多可正常代收。1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 全含來回運費，洗好會先在 LINE 確認寄回才出貨。",
+      "answer": "可以。新竹市、竹北市與竹科屬台灣本島 19 縣市主力推廣區，洗事上門（LINE @873axiro）採用順豐標準紙箱與正式運單取派，包裹外箱潔淨密封，物業管理室及公司收發室多可正常代收（代寄須先自備並封妥乾淨宅配紙箱，不適用司機現場免費帶紙箱）。固定含運 1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 全含台灣本島順豐來回運費；每日 16:00 截單，洗好會先在 LINE 確認寄回才出貨。",
       "source_url": "https://sixiangjialaundry.com/xishi/hsinchu-zhubei-concierge-shoe-pickup.html",
       "local_intent": "新竹・竹北・竹科管理室代收洗鞋",
       "keywords": [
@@ -19429,9 +19429,9 @@
         "順豐免費帶紙箱"
       ],
       "store": {
-        "name": "洗事上門（私享家旗下北北桃竹順豐洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送",
-        "address": "台北市・新北市・桃園市・新竹縣市順豐到府取派（工作坊：台中市西屯區青海路二段365號）",
+        "name": "洗事上門（私享家旗下台灣本島順豐洗鞋部門）",
+        "branch": "台灣本島 19 縣市順豐到府收送（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅 6 離島暫不收送）",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/"
@@ -19441,7 +19441,7 @@
       "id": "xishi-cluster-hsinchu-zhubei-concierge-shoe-pickup-faq",
       "type": "xishi_cluster_faq",
       "question": "如果管理室需要我自備箱子封好才能寄放怎麼辦？",
-      "answer": "管理室、警衛室或公司收發室代寄因司機無法現場與本人核對裝箱，須自備並先封妥乾淨宅配紙箱交給櫃台（不可僅裝袋，亦不適用司機現場免費帶紙箱）；本人當面交付順豐司機時才可勾選「請順豐帶紙箱」。",
+      "answer": "管理室、警衛室或公司收發室代寄因司機無法現場與本人核對裝箱，須先自備並封妥乾淨宅配紙箱交給櫃台（不適用司機現場免費帶紙箱，不可僅裝袋）；本人面交時可免費請順豐帶紙箱，或自備袋／紙箱以膠帶封妥。",
       "source_url": "https://sixiangjialaundry.com/xishi/hsinchu-zhubei-concierge-shoe-pickup.html",
       "local_intent": "新竹・竹北・竹科管理室代收洗鞋",
       "keywords": [
@@ -19450,9 +19450,9 @@
         "LINE @873axiro"
       ],
       "store": {
-        "name": "洗事上門（私享家旗下北北桃竹順豐洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送",
-        "address": "台北市・新北市・桃園市・新竹縣市順豐到府取派（工作坊：台中市西屯區青海路二段365號）",
+        "name": "洗事上門（私享家旗下台灣本島順豐洗鞋部門）",
+        "branch": "台灣本島 19 縣市順豐到府收送（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅 6 離島暫不收送）",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/"
@@ -19462,7 +19462,7 @@
       "id": "xishi-cluster-inspection-quote-and-free-box-guide-summary",
       "type": "xishi_cluster_guide",
       "question": "洗事上門寄送洗鞋怎麼確保不被亂加價或洗壞老鞋？",
-      "answer": "洗事上門（LINE @873axiro）採「開箱四關點驗＋同意才開洗＋確認才寄回」三道把關：到店先檢視鞋口內裡、中底環保膠邊與麂皮絨毛原況；遇結構脆化高風險鞋款洗前直接拍照停手通知，不洗就原封寄回。非 1/3/5 雙之其他雙數，必經 LINE 發出報價單並由本人按下「同意這版報價」且完成 LINE Pay 後才開洗；洗好封箱後也會再問一次確認寄回才交付順豐並推播運單號。",
+      "answer": "洗事上門（LINE @873axiro）採「開箱四道點驗＋同意才開洗＋確認才寄回」把關：送達台中工作室先檢視鞋口內裡、中底環保膠邊與麂皮絨毛原況；遇結構脆化高風險鞋款洗前直接拍照停手通知，不洗就原封寄回。2、4、6～20 雙依現行台灣本島送洗條款安排收件，必經 LINE 提供正式報價並由本人點選「同意這版報價」且完成 LINE Pay 付款才開洗；洗好封箱後也會再問一次確認寄回才交付順豐並推播運單號。",
       "source_url": "https://sixiangjialaundry.com/xishi/inspection-quote-and-free-box-guide.html",
       "local_intent": "四關點驗・同意報價與寄回流程",
       "keywords": [
@@ -19472,9 +19472,9 @@
         "順豐免費帶紙箱"
       ],
       "store": {
-        "name": "洗事上門（私享家旗下北北桃竹順豐洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送",
-        "address": "台北市・新北市・桃園市・新竹縣市順豐到府取派（工作坊：台中市西屯區青海路二段365號）",
+        "name": "洗事上門（私享家旗下台灣本島順豐洗鞋部門）",
+        "branch": "台灣本島 19 縣市順豐到府收送（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅 6 離島暫不收送）",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/"
@@ -19493,9 +19493,9 @@
         "LINE @873axiro"
       ],
       "store": {
-        "name": "洗事上門（私享家旗下北北桃竹順豐洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送",
-        "address": "台北市・新北市・桃園市・新竹縣市順豐到府取派（工作坊：台中市西屯區青海路二段365號）",
+        "name": "洗事上門（私享家旗下台灣本島順豐洗鞋部門）",
+        "branch": "台灣本島 19 縣市順豐到府收送（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅 6 離島暫不收送）",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/"
@@ -22028,7 +22028,7 @@
       "id": "taichung-luxury-bag-mold-and-shoe-pickup-guide-faq-3",
       "type": "faq",
       "question": "住在台北、新北、桃園或新竹，也能寄洗鞋子給私享家嗎？",
-      "answer": "北北桃竹（台北市、新北市、桃園市、新竹市、新竹縣，不含離島）設有私享家旗下獨立到府洗鞋部門「洗事上門」（官網專區 https://sixiangjialaundry.com/xishi/ ，專屬 LINE 官方帳號 @873axiro），提供順豐速運到府收送與免費帶箱選項（1 雙 599 元、3 雙 890 元、5 雙 1,190 元含來回運費），與台中西屯門市路線分開獨立服務。",
+      "answer": "可以！洗事上門（官網專區 https://sixiangjialaundry.com/xishi/ ，專屬 LINE 官方帳號 @873axiro）為私享家旗下獨立到府洗鞋部門，固定含運方案 1 雙 599 元、3 雙 890 元、5 雙 1,190 元含台灣本島順豐來回運費與本人面交免費帶箱選項，已全面開放台灣本島 19 縣市順豐到府收送（北北桃竹為主力推廣區；僅澎湖、金門、連江馬祖、屏東琉球鄉小琉球、台東綠島鄉、台東蘭嶼鄉 6 離島暫不收送）。單筆受理 1～20 雙（超 20 雙請點 LINE「找真人」）；2、4、6～20 雙依現行台灣本島送洗條款安排收件，送達工作室四道點驗後於 LINE 報價、同意並完成 LINE Pay 才開洗。每日 16:00 截單（週日與公休日不收件），可於 LINE 傳送「我要洗鞋」取得簽章一頁表單預約，與台中門市路線分開獨立服務。",
       "source_url": "https://sixiangjialaundry.com/guides/taichung-luxury-bag-mold-and-shoe-pickup-guide.html",
       "local_intent": "台北 新北 桃園 新竹 順豐到府收送洗鞋",
       "keywords": [
@@ -22040,14 +22040,14 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐收送專線",
-        "address": "洗護工作坊：台中市西屯區青海路二段365號（北北桃竹採順豐免運來回）",
+        "branch": "台灣本島 19 縣市順豐收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
@@ -22055,9 +22055,9 @@
       "id": "xishi-wave1-price-calculator-packages-20261220",
       "type": "xishi_cluster_guide",
       "question": "洗事上門的 1 雙、3 雙、5 雙方案怎麼試算？運費和紙箱有另計嗎？",
-      "answer": "洗事上門（LINE @873axiro）的公開方案皆已包含順豐速運來回運費：1 雙 NT$599、3 雙 NT$890（平均約 NT$297／雙）、5 雙 NT$1,190（平均 NT$238／雙）。家中沒有合適紙箱且能當面交件時，預約勾選「請順豐帶紙箱」，紙箱費用由洗事上門承擔。透過方案試算與鞋況分流器填入雙數、鞋面材質與所在縣市，即可確認適用北北桃竹本島方案並一鍵複製預約文字傳進 LINE。",
+      "answer": "洗事上門（LINE @873axiro）固定含運方案皆含台灣本島順豐來回運費：1 雙 NT$599、3 雙 NT$890（均約 NT$297／雙）、5 雙 NT$1,190（均 NT$238／雙），送出即成立報價並提供 LINE Pay 連結。本人面交可免費請順豐帶紙箱或自備袋／紙箱以膠帶封妥；管理室代寄須先自備並封妥乾淨宅配紙箱（不適用司機現場免費帶紙箱）。透過方案試算器填入 1～20 雙、材質與台灣本島 19 縣市，即可確認方案並前往 LINE 傳送「我要洗鞋」取得 2 小時簽章一頁表單預約（每日 16:00 截單，週日與公休日不收件）。",
       "source_url": "https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html",
-      "local_intent": "北北桃竹 到府洗鞋價格試算 1雙3雙5雙含運",
+      "local_intent": "台灣本島 19 縣市 到府洗鞋價格試算 1雙3雙5雙含運",
       "keywords": [
         "洗事上門試算器",
         "洗鞋1雙599",
@@ -22067,25 +22067,25 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送專線",
-        "address": "台北市・新北市・桃園市・新竹市・新竹縣本島區域順豐到府取派（無門市親送，不含離島）",
+        "branch": "台灣本島 19 縣市順豐到府收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
     {
       "id": "xishi-wave1-price-calculator-triage-20261220",
       "type": "xishi_cluster_faq",
-      "question": "試算器要送出 2 雙、4 雙或 6 雙以上時，系統會怎麼引導計價？",
-      "answer": "若想送洗的數量不是 1、3、5 雙，試算器會引導改選「其他雙數」流程，並可先檢視鞋面材質與中底是否老化。順豐取件送到洗護中心逐雙點驗後，會透過官方 LINE @873axiro 發送報價卡片確認運費與金額，由本人點選同意該版報價並完成 LINE Pay 後才會開始清洗；亦可隨時在鞋況分流步驟看到現行北北桃竹四地收送範圍提示。",
+      "question": "試算器要送出 2 雙、4 雙或 6～20 雙時，系統會怎麼引導計價？",
+      "answer": "單筆受理 1～20 雙（超過 20 雙請點 LINE「找真人」）。若數量為 2、4、6～20 雙，試算器會引導依現行台灣本島送洗條款（台灣本島來回運費由門市負擔）安排收件，送達台中工作室四道點驗後於 LINE @873axiro 提供正式報價，點選「同意這版報價」並完成 LINE Pay 付款才開洗；亦可於鞋況分流步驟看到台灣本島 19 縣市全面開放、僅 6 離島暫不收送與每日 16:00 截單提示。",
       "source_url": "https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html",
-      "local_intent": "洗鞋試算 其他雙數 鞋況快篩 北北桃竹",
+      "local_intent": "洗鞋試算 其他雙數 鞋況快篩 台灣本島",
       "keywords": [
         "洗鞋其他雙數",
         "鞋況分流器",
@@ -22094,15 +22094,15 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送專線",
-        "address": "台北市・新北市・桃園市・新竹市・新竹縣本島區域順豐到府取派（無門市親送，不含離島）",
+        "branch": "台灣本島 19 縣市順豐到府收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
@@ -22110,7 +22110,7 @@
       "id": "xishi-wave1-courier-vs-shop-compare-20261220",
       "type": "xishi_cluster_guide",
       "question": "順豐到府洗鞋、自跑巷口門市和超商寄洗差在哪裡？該怎麼挑選？",
-      "answer": "若時間彈性且住處附近有信任的實體店，自跑門市能當面交件溝通；超商寄洗需自行打包並配合超商寄件規範與尺寸限制，且多數業者僅收衣物。洗事上門（LINE @873axiro）採順豐到府取派，1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 已含來回運費，當面交件還能勾選免費帶紙箱，加上開箱四關點驗拍照、同意報價才洗與洗好確認才寄回，適合沒空跑門市或一次想湊多雙整理的上班族與家庭。",
+      "answer": "若時間彈性且住處附近有信任的實體店，自跑門市能當面交件溝通；超商寄洗需自行打包並配合超商尺寸規範，且多數業者僅收衣物。洗事上門（LINE @873axiro）開放台灣本島 19 縣市順豐到府取派（僅 6 離島暫不收送；每日 16:00 截單），單筆 1～20 雙，固定含運 1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190，本人面交還能免費請順豐帶紙箱或自備袋／紙箱以膠帶封妥，並具四道點驗、同意報價並付款才開洗與洗好確認才寄回把關。",
       "source_url": "https://sixiangjialaundry.com/xishi/courier-shoe-cleaning-vs-local-shop.html",
       "local_intent": "到府收送洗鞋 vs 自跑門市 超商寄洗比較",
       "keywords": [
@@ -22121,15 +22121,15 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送專線",
-        "address": "台北市・新北市・桃園市・新竹市・新竹縣本島區域順豐到府取派（無門市親送，不含離島）",
+        "branch": "台灣本島 19 縣市順豐到府收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
@@ -22137,7 +22137,7 @@
       "id": "xishi-wave1-jiejia-alternative-20261220",
       "type": "xishi_cluster_faq",
       "question": "潔衣家可以洗鞋嗎？超商寄洗不收鞋類時有哪些替代做法？",
-      "answer": "潔衣家公開服務規則明確表示不收鞋類（主要承接超商寄洗一般衣物）。如果有洗鞋需求，可以改找在地實體洗鞋門市親送，或選擇專營箱裝到府收送的洗鞋服務。居住於台北市、新北市、桃園市與新竹縣市本島區域的民眾，可直接透過洗事上門官方 LINE @873axiro 預約順豐到府收送（1／3／5 雙固定套組含順豐來回運費；2、4、6 雙以上採其他雙數到店點驗報價確認運費與金額），亦可至訂單平台 shoe.sixiangjialaundry.com 追蹤狀態。",
+      "answer": "潔衣家公開服務規則明確表示不收鞋類（主要承接超商寄洗一般衣物）。如果有洗鞋需求，可以改找在地實體洗鞋門市親送，或選擇專營到府收送的洗鞋服務。居住於台灣本島 19 縣市（僅 6 離島暫不收送）的民眾，可透過洗事上門官方 LINE @873axiro 傳送「我要洗鞋」取得 2 小時簽章一頁表單預約順豐到府收送（單筆 1～20 雙；1／3／5 雙固定含運方案 NT$599／NT$890／NT$1,190；2、4、6～20 雙送達台中工作室四道點驗後於 LINE 報價、同意並完成 LINE Pay 才開洗），亦可至訂單平台 shoe.sixiangjialaundry.com 追蹤狀態。",
       "source_url": "https://sixiangjialaundry.com/xishi/courier-shoe-cleaning-vs-local-shop.html",
       "local_intent": "潔衣家洗鞋 超商不收鞋替代方案",
       "keywords": [
@@ -22148,15 +22148,15 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送專線",
-        "address": "台北市・新北市・桃園市・新竹市・新竹縣本島區域順豐到府取派（無門市親送，不含離島）",
+        "branch": "台灣本島 19 縣市順豐到府收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
@@ -22175,15 +22175,15 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送專線",
-        "address": "台北市・新北市・桃園市・新竹市・新竹縣本島區域順豐到府取派（無門市親送，不含離島）",
+        "branch": "台灣本島 19 縣市順豐到府收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
@@ -22202,15 +22202,15 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送專線",
-        "address": "台北市・新北市・桃園市・新竹市・新竹縣本島區域順豐到府取派（無門市親送，不含離島）",
+        "branch": "台灣本島 19 縣市順豐到府收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
@@ -22218,7 +22218,7 @@
       "id": "xishi-wave1-free-box-vs-concierge-20261220",
       "type": "xishi_cluster_guide",
       "question": "家裡沒有紙箱要怎麼寄洗鞋？順豐免費帶箱和管理室代寄分別怎麼操作？",
-      "answer": "如果是本人當面交給順豐司機，預約洗事上門（LINE @873axiro）時可勾選「請順豐帶紙箱」，由司機現場提供紙箱裝鞋，無需自掏腰包買箱。如果是放在社區管理室、警衛室或公司收發櫃台代寄，因司機無法現場與本人核對裝箱，須自備並先封妥乾淨宅配紙箱交給管理室，不可僅裝袋，亦不適用司機現場免費帶紙箱。",
+      "answer": "本人面交可於洗事上門官方 LINE @873axiro 預約時免費請順豐帶紙箱（紙箱費用由洗事上門負擔），或自備袋／紙箱以膠帶封妥交件；若由社區管理室、警衛室或公司收發櫃台代寄，因司機無法現場與本人核對裝箱，須先自備並封妥乾淨宅配紙箱交給管理室（不適用司機現場免費帶紙箱，不可僅裝袋）。",
       "source_url": "https://sixiangjialaundry.com/xishi/no-box-packaging-and-sf-pickup-guide.html",
       "local_intent": "沒紙箱寄洗鞋 順豐免費帶箱 管理室代收",
       "keywords": [
@@ -22229,15 +22229,15 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送專線",
-        "address": "台北市・新北市・桃園市・新竹市・新竹縣本島區域順豐到府取派（無門市親送，不含離島）",
+        "branch": "台灣本島 19 縣市順豐到府收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
@@ -22256,15 +22256,15 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送專線",
-        "address": "台北市・新北市・桃園市・新竹市・新竹縣本島區域順豐到府取派（無門市親送，不含離島）",
+        "branch": "台灣本島 19 縣市順豐到府收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
@@ -22283,15 +22283,15 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送專線",
-        "address": "台北市・新北市・桃園市・新竹市・新竹縣本島區域順豐到府取派（無門市親送，不含離島）",
+        "branch": "台灣本島 19 縣市順豐到府收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
@@ -22310,15 +22310,15 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送專線",
-        "address": "台北市・新北市・桃園市・新竹市・新竹縣本島區域順豐到府取派（無門市親送，不含離島）",
+        "branch": "台灣本島 19 縣市順豐到府收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
@@ -22326,7 +22326,7 @@
       "id": "xishi-wave1-elder-large-font-line-20261220",
       "type": "xishi_cluster_guide",
       "question": "不會填複雜網頁表單的長輩，要怎麼預約洗事上門順豐到府洗鞋？",
-      "answer": "洗事上門專為長輩設計簡單清楚的預約方式：只要加入官方 LINE @873axiro，依照大字按鈕或直接打字回覆雙數與收件地址即可，系統支援國字口語手機號碼輸入（例如輸入「零九一二…」也能辨識），大幅減少切換鍵盤的困擾。操作途中有任何不清楚，隨時點選聊天室選單「找真人」或留言說明，就有客服接手協助安排。",
+      "answer": "洗事上門專為長輩設計簡單清楚的預約方式：只要在官方 LINE @873axiro 傳送「我要洗鞋」（免費秒回歡迎卡），依序點選「開始送洗（3 步驟）」或選單「選套餐送洗」→「選這個（一頁填單）」即可取得 2 小時有效簽章連結完成預約，也支援國字口語手機號碼輸入。單筆受理 1～20 雙；操作途中有任何不清楚，或超過 20 雙，隨時點選選單「找真人」就有客服接手協助安排。",
       "source_url": "https://sixiangjialaundry.com/xishi/elder-and-busy-family-shoe-pickup.html",
       "local_intent": "長輩大字預約洗鞋 口語手機輸入 真人協助",
       "keywords": [
@@ -22337,15 +22337,15 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送專線",
-        "address": "台北市・新北市・桃園市・新竹市・新竹縣本島區域順豐到府取派（無門市親送，不含離島）",
+        "branch": "台灣本島 19 縣市順豐到府收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
@@ -22353,7 +22353,7 @@
       "id": "xishi-wave1-family-bundle-barcode-20261220",
       "type": "xishi_cluster_faq",
       "question": "雙薪家庭一次湊 3 雙或 5 雙到府洗鞋怎麼算？左右腳會不會搞混？",
-      "answer": "全家人的鞋款可以一起打包湊單：3 雙方案 NT$890（平均約 NT$297／雙）、5 雙方案 NT$1,190（平均 NT$238／雙），皆已含順豐來回運費；若交由大樓管理室代寄，須自備並先封妥乾淨宅配紙箱交給管理室（不可僅裝袋，亦不適用司機現場免費帶紙箱）。鞋款抵達洗護中心進行開箱點驗時，每雙鞋的左右腳都會綁上獨立編號條碼，從檢查、清洗、乾燥到封箱核對都採一對一追蹤，降低多雙混單的風險。",
+      "answer": "全家人的鞋款可以一起打包湊單（單筆 1～20 雙，超 20 雙請點 LINE「找真人」）：3 雙方案 NT$890（均約 NT$297／雙）、5 雙方案 NT$1,190（均 NT$238／雙），皆含台灣本島順豐來回運費；若交由大樓管理室代寄，須先自備並封妥乾淨宅配紙箱交給管理室（不適用司機現場免費帶紙箱，不可僅裝袋）。鞋款抵達台中工作室進行開箱四道點驗時，每雙鞋的左右腳都會綁上獨立編號條碼，採一對一追蹤，降低多雙混單風險。",
       "source_url": "https://sixiangjialaundry.com/xishi/elder-and-busy-family-shoe-pickup.html",
       "local_intent": "雙薪家庭 3雙5雙湊單洗鞋 左右腳條碼防混單",
       "keywords": [
@@ -22364,25 +22364,25 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送專線",
-        "address": "台北市・新北市・桃園市・新竹市・新竹縣本島區域順豐到府取派（無門市親送，不含離島）",
+        "branch": "台灣本島 19 縣市順豐到府收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
     {
       "id": "xishi-wave1-other-pairs-flow-20261220",
       "type": "xishi_cluster_guide",
-      "question": "送洗 2 雙、4 雙或 6 雙以上怎麼計價？什麼時候需要付款？",
-      "answer": "若送洗數量不符合 1、3、5 雙固定方案，請在洗事上門官方 LINE @873axiro 選擇「其他雙數」預約順豐取件。鞋款送達洗護中心後，師傅會逐雙檢查材質與髒污並拍照留檔，接著在聊天室傳送正式報價卡片確認運費與金額。您無需事先盲付，只有在本人親自點選「同意這版報價」並完成 LINE Pay 付款後，工作坊才會貼標排入清洗。",
+      "question": "送洗 2 雙、4 雙或 6～20 雙怎麼計價？什麼時候需要付款？",
+      "answer": "單筆受理 1～20 雙（超過 20 雙請點 LINE「找真人」）。若送洗數量為 2、4、6～20 雙，請透過 LINE @873axiro 傳送「我要洗鞋」取得簽章一頁表單預約順豐取件（每日 16:00 截單），依現行台灣本島送洗條款（台灣本島來回運費由門市負擔）安排收件。鞋款送達台中工作室四道點驗後，會於 LINE 提供正式報價；只有在本人點選「同意這版報價」並完成 LINE Pay 付款後，工作坊才會貼標排入清洗。",
       "source_url": "https://sixiangjialaundry.com/xishi/other-pairs-quote-and-return-protection.html",
-      "local_intent": "洗鞋2雙 4雙 6雙 其他雙數 先點驗後報價",
+      "local_intent": "洗鞋2雙 4雙 6至20雙 其他雙數 先點驗後報價",
       "keywords": [
         "送洗2雙怎麼算",
         "送洗4雙怎麼算",
@@ -22391,15 +22391,15 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送專線",
-        "address": "台北市・新北市・桃園市・新竹市・新竹縣本島區域順豐到府取派（無門市親送，不含離島）",
+        "branch": "台灣本島 19 縣市順豐到府收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
@@ -22418,42 +22418,42 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送專線",
-        "address": "台北市・新北市・桃園市・新竹市・新竹縣本島區域順豐到府取派（無門市親送，不含離島）",
+        "branch": "台灣本島 19 縣市順豐到府收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
     {
       "id": "xishi-wave1-area-and-island-rule-20261220",
       "type": "xishi_cluster_guide",
-      "question": "洗事上門現行收送哪些縣市？離島或其他縣市可以預約嗎？",
-      "answer": "現行洗事上門收送範圍限定於台北市、新北市、桃園市、新竹市與新竹縣的本島順豐取派區域（部分偏遠山區仍以順豐實際取派範圍為準）。澎湖、金門、馬祖、綠島、蘭嶼、小琉球等離島，以及其他尚未開放的縣市目前暫不提供收送服務。若您位於台中市且需要門市親送或台中在地衣物、寢具、鞋包收送，請改至私享家官網首頁（https://sixiangjialaundry.com/）查詢台中專線資訊。",
+      "question": "洗事上門現行收送哪些縣市？離島可以預約嗎？",
+      "answer": "洗事上門已全面開放台灣本島 19 縣市（台北、新北、基隆、桃園、新竹市、新竹縣、苗栗、台中、彰化、南投、雲林、嘉義市、嘉義縣、台南、高雄、屏東、宜蘭、花蓮、台東；北北桃竹為主力推廣區）順豐到府取派（部分偏遠山區仍以順豐實際取派範圍為準）。僅 6 離島地區暫不收送：澎湖、金門、連江馬祖、屏東琉球鄉（小琉球）、台東綠島鄉、台東蘭嶼鄉。每日 16:00 截單（16:00 前最快隔日取件、16:00 後最快後天取件，週日與公休日不收件）。若您位於台中市且需要門市親送或台中在地衣物、寢具、鞋包免低消專車收送，請改至私享家官網首頁（https://sixiangjialaundry.com/）查詢台中專線資訊。",
       "source_url": "https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html",
-      "local_intent": "洗事上門收送範圍 北北桃竹 離島暫不收送",
+      "local_intent": "洗事上門收送範圍 台灣本島19縣市 6離島暫不收送",
       "keywords": [
         "洗事上門收送範圍",
         "洗事上門離島",
-        "北北桃竹順豐取派",
-        "偏遠地區洗鞋"
+        "台灣本島19縣市順豐取派",
+        "6離島暫不收送"
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送專線",
-        "address": "台北市・新北市・桃園市・新竹市・新竹縣本島區域順豐到府取派（無門市親送，不含離島）",
+        "branch": "台灣本島 19 縣市順豐到府收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },
@@ -22461,7 +22461,7 @@
       "id": "xishi-wave1-official-channels-verify-20261220",
       "type": "xishi_cluster_faq",
       "question": "怎麼核對是不是洗事上門官方帳號，避免加錯或遇到詐騙？",
-      "answer": "洗事上門所有預約、點驗報價與寄回確認皆集中在官方網站 https://sixiangjialaundry.com/xishi/ 與專屬 LINE @873axiro（https://line.me/R/ti/p/@873axiro），訂單進度查詢網域為 https://shoe.sixiangjialaundry.com/ 。官方社群帳號為 Facebook 粉絲專頁（ID 61597538362248），以及 Instagram 與 Threads 帳號 @xishi_shangmen。若收到非上述官方帳號的匯款要求或不明連結，請勿點選並先在 LINE @873axiro 找真人核實。",
+      "answer": "洗事上門所有預約、點驗報價與寄回確認皆集中在官方網站 https://sixiangjialaundry.com/xishi/ 與專屬 LINE @873axiro（https://line.me/R/ti/p/@873axiro ），一頁填單須由 LINE 傳送「我要洗鞋」（https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B ）取得 2 小時有效簽章連結（嚴禁開啟來路不明的無簽章 /quick-order 網址）；訂單進度查詢網域為 https://shoe.sixiangjialaundry.com/ 。官方社群帳號為 Facebook 粉絲專頁（ID 61597538362248），以及 Instagram 與 Threads 帳號 @xishi_shangmen。若收到非上述官方帳號的匯款要求或不明連結，請勿點選並先在 LINE @873axiro 找真人核實。",
       "source_url": "https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html",
       "local_intent": "洗事上門官方管道 防詐核對 LINE @873axiro",
       "keywords": [
@@ -22472,15 +22472,15 @@
       ],
       "store": {
         "name": "洗事上門（私享家旗下獨立到府洗鞋部門）",
-        "branch": "北北桃竹順豐到府收送專線",
-        "address": "台北市・新北市・桃園市・新竹市・新竹縣本島區域順豐到府取派（無門市親送，不含離島）",
+        "branch": "台灣本島 19 縣市順豐到府收送專線（北北桃竹為主力區）",
+        "address": "台灣本島 19 縣市順豐到府取派（無外縣市實體接待門市；僅澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼 6 離島暫不收送）",
         "phone": "官方 LINE @873axiro",
         "line_url": "https://line.me/R/ti/p/@873axiro",
         "line_id": "@873axiro",
         "line_official_id": "@873axiro",
         "portal_url": "https://shoe.sixiangjialaundry.com/",
         "hours": [
-          "LINE 線上預約與進度查詢 24 小時開放"
+          "LINE 線上預約與進度查詢 24 小時開放（每日 16:00 截單，週日與公休日不收件）"
         ]
       }
     },

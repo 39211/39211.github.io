@@ -16576,7 +16576,7 @@
         "私享家洗事上門"
       ],
       "url": "https://sixiangjialaundry.com/xishi/",
-      "description": "私享家旗下獨立營運之北北桃竹順豐到府收送洗鞋品牌部門，專屬預約 LINE @873axiro。",
+      "description": "私享家旗下獨立營運之台灣本島 19 縣市順豐到府收送洗鞋品牌部門（北北桃竹為主力推廣區；僅 6 離島暫不收送），單筆 1～20 雙、每日 16:00 截單，專屬預約 LINE @873axiro（傳「我要洗鞋」取得簽章一頁表單連結）。",
       "sameAs": [
         "https://line.me/R/ti/p/@873axiro",
         "https://www.facebook.com/profile.php?id=61597538362248",
@@ -16588,7 +16588,7 @@
     {
       "@type": "Service",
       "@id": "https://sixiangjialaundry.com/xishi/#service",
-      "name": "洗事上門｜北北桃竹順豐到府收送洗鞋",
+      "name": "洗事上門｜台灣本島 19 縣市順豐到府收送洗鞋",
       "serviceType": "順豐到府收送洗鞋服務",
       "url": "https://sixiangjialaundry.com/xishi/",
       "brand": {
@@ -16608,6 +16608,10 @@
         },
         {
           "@type": "AdministrativeArea",
+          "name": "基隆市"
+        },
+        {
+          "@type": "AdministrativeArea",
           "name": "桃園市"
         },
         {
@@ -16617,11 +16621,64 @@
         {
           "@type": "AdministrativeArea",
           "name": "新竹縣"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "苗栗縣"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "台中市"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "彰化縣"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "南投縣"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "雲林縣"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "嘉義市"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "嘉義縣"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "台南市"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "高雄市"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "屏東縣"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "宜蘭縣"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "花蓮縣"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "台東縣"
         }
       ],
       "availableChannel": {
         "@type": "ServiceChannel",
         "serviceUrl": "https://line.me/R/ti/p/@873axiro",
+        "name": "LINE @873axiro（傳送「我要洗鞋」取得 2 小時簽章一頁表單連結；嚴禁直連無簽章 /quick-order）",
         "availableLanguage": [
           "zh-Hant"
         ]
@@ -16695,7 +16752,8 @@
           "@id": "https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html#webpage",
           "url": "https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html"
         }
-      ]
+      ],
+      "description": "台灣本島 19 縣市（北北桃竹為主力推廣區，僅 6 離島暫不收送）順豐到府收送洗鞋；單筆 1～20 雙（超 20 雙找真人），固定含運方案 1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 含台灣本島順豐來回運費與本人面交免費帶紙箱選項，2、4、6～20 雙依現行台灣本島送洗條款送達台中工作室四道點驗後於 LINE 提供正式報價並完成 LINE Pay 才開洗，每日 16:00 截單。"
     }
   ]
 }
