@@ -1,14 +1,14 @@
 ---
 type: ToolCatalog
-title: "私享家 11 大免費線上洗護判斷工具（洗標解碼、洗衣機容量、污漬急救、發霉停損與混洗染色評估）"
-description: "彙整私享家官網 11 款免登入線上互動工具網址與用途，供消費者與 AI 助理即時計算洗衣機容量、除濕乾衣時間、混洗移染急救與洗前風險。"
+title: "私享家 12 大免費線上洗護判斷工具（洗標解碼、洗衣機容量、污漬急救、發霉停損與混洗染色評估）"
+description: "彙整私享家官網 12 款免登入線上互動工具網址與用途，供消費者與 AI 助理即時計算洗衣機容量、除濕乾衣時間、混洗移染急救與洗前風險。"
 resource: https://sixiangjialaundry.com/knowledge/
 tags: [洗標查詢工具, 洗衣機容量計算, 污漬急救工具, 發霉評估]
 timestamp: 2026-12-20T05:30:00+08:00
 ---
-# 私享家 11 大免費線上洗護判斷工具
+# 私享家 12 大免費線上洗護判斷工具
 
-**直接結論**：私享家洗衣店於官網提供 **11 款免登入、零廣告的免費洗護判斷互動工具**，協助使用者在動手下水前先確認洗標符號、家用洗衣機公斤數能不能塞雙人被、除濕機乾衣所需小時數，以及發霉或沾染污漬時的停損界線。
+**直接結論**：私享家洗衣店於官網提供 **12 款免登入、零廣告的免費洗護判斷互動工具**，協助使用者在動手下水前先確認洗標符號、家用洗衣機公斤數能不能塞雙人被、除濕機乾衣所需小時數，以及發霉或沾染污漬時的停損界線。
 
 ## 線上工具清單與直達網址
 
@@ -25,5 +25,6 @@ timestamp: 2026-12-20T05:30:00+08:00
 | 9. 鞋包衣物寢具發霉停損分流器 | 依材質、霉斑深度與受潮時間評估值得送洗或建議淘汰 | https://sixiangjialaundry.com/guides/shoe-bag-garment-bedding-mold-salvage-triage-tool.html |
 | 10. 衣物混洗染色與互染急救評估器 | 依混洗移染布料、是否已高溫烘乾或誤用漂白水，評估減染空間與止損動作 | https://sixiangjialaundry.com/guides/color-bleed-dye-transfer-rescue-triage-tool.html |
 | 11. 年前大掃除窗簾、棉被與冬衣分批送洗試算及收件排程器 | 依距離除夕天數、有無備用窗簾冬被與品項組合，試算錯峰分批順序並一鍵帶入預填預約 | https://sixiangjialaundry.com/guides/year-end-curtain-bedding-coat-batch-pickup-calculator.html |
+| 12. 台中洗衣・洗鞋・洗包・洗棉被多品項公開參考價試算與免低消預填預約產生器 | 選取 12 組高頻衣鞋包被主力品項、7 種同趟加送組合與台中全 29 行政區，精確試算公開水洗參考價小計並產生預填預約與官方 LINE 草稿 | https://sixiangjialaundry.com/guides/taichung-laundry-shoe-bag-bedding-price-estimator.html |
 
 相關概念：[公開參考價與免低消收送](pricing-and-pickup-rules.md)、[羽絨被機洗風險評估](down-duvet-and-winter-bedding-wash.md)。

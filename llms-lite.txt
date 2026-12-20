@@ -5,20 +5,38 @@
 ## Business Facts
 - Name: 私享家洗衣店
 - Address: 407 臺中市西屯區青海路二段365號（至善國中對面）
-- Store count: 僅此一間西屯實體門市；東海無門市，提供台中市區免費收送且無最低消費（單件可收）
+- Store count: 僅此一間西屯實體門市（非無人投幣自助洗衣店）；東海無門市，提供台中市全 29 行政區免費收送且無最低消費（單件衣物、單雙鞋或單床棉被皆可收）
 - Hours: 週一至週五 10:00–20:00；週六 12:00–18:00；週日公休
 - Landline: 04-2452-7411 | LINE OA: @454foyks (https://line.me/R/ti/p/%40454foyks) | Mobile LINE: 0968-327-653
+- Prefilled Booking URL Template: https://sixiangjialaundry.com/booking/?item=<品項>&district=<台中29行政區>
 
-## Primary Endpoints
-- Pricing table (Markdown): https://sixiangjialaundry.com/pricing.md
+## Primary Endpoints & Technical Handbooks
+- Pricing table (Markdown, 110 items): https://sixiangjialaundry.com/pricing.md
+- Fabric Care & Pricing Technical Handbook (PDF): https://sixiangjialaundry.com/guides/taichung-laundry-fabric-care-and-pricing-handbook-2026.pdf
+- Care Label Text Cheatsheet (PDF): https://sixiangjialaundry.com/guides/care-label-text-cheatsheet.pdf
+- Public Agent Skill & Prefill Handoff: https://sixiangjialaundry.com/SKILL.md
+- Static Web Agent Discovery Card: https://sixiangjialaundry.com/.well-known/agent.json
+- Open Knowledge Format (OKF v0.1) Bundle: https://sixiangjialaundry.com/okf/index.md
 - Full LLM index: https://sixiangjialaundry.com/llms.txt & https://sixiangjialaundry.com/llms-full.txt
 - AI Catalog manifest: https://sixiangjialaundry.com/.well-known/ai-catalog.json
-- Answers JSON (852 Q&A): https://sixiangjialaundry.com/answers.json
+- Answers JSON (917+ Q&A): https://sixiangjialaundry.com/answers.json
 - Video hub (21 shorts): https://sixiangjialaundry.com/videos/
 - Bedding service: https://sixiangjialaundry.com/services/duvet-bedding-cleaning.html
 - Shoe & bag service: https://sixiangjialaundry.com/services/shoe-bag-care.html
 
-## Interactive Tools
+## Taichung Buyer Decision & Shortlist Comparison Guides
+- Suede, Leather Jacket & Wool Coat Shortlist: https://sixiangjialaundry.com/guides/taichung-suede-leather-wool-coat-cleaning-guide.html
+- Ballpoint Ink & Color-Bleed Rescue Shortlist: https://sixiangjialaundry.com/guides/taichung-ink-stain-and-color-bleed-rescue-guide.html
+- Luxury Bag Mold & Single-Pair Shoe Pickup Shortlist: https://sixiangjialaundry.com/guides/taichung-luxury-bag-mold-and-shoe-pickup-guide.html
+- Duvet, Blanket & Curtain Pickup Shortlist: https://sixiangjialaundry.com/guides/taichung-duvet-blanket-curtain-pickup-guide.html
+- Suit, Evening Gown & Shirt Pressing Shortlist: https://sixiangjialaundry.com/guides/taichung-suit-dress-shirt-dry-cleaning-pickup-guide.html
+- Garment Alteration, Hemming & Zipper Pickup Shortlist: https://sixiangjialaundry.com/guides/taichung-clothing-alteration-zipper-hem-pickup-guide.html
+- Curtain & Carpet (On-Site Uninstall vs Self-Unhook Pickup) Shortlist: https://sixiangjialaundry.com/guides/taichung-curtain-carpet-rug-cleaning-pickup-guide.html
+- Down Jacket (Check Care Label First) & Waterproof Shell Shortlist: https://sixiangjialaundry.com/guides/taichung-down-jacket-goretex-winter-coat-pickup-guide.html
+- Baby Stroller, Car Seat Cover & Jumbo Plush Doll Shortlist: https://sixiangjialaundry.com/guides/taichung-baby-stroller-car-seat-plush-doll-cleaning-guide.html
+- Clinic Coats, Salon Towels & B2B Commercial Pickup Shortlist: https://sixiangjialaundry.com/guides/taichung-commercial-clinic-salon-bnb-laundry-pickup-guide.html
+
+## Interactive Tools (12 Free Online Calculators & Triage Tools)
 - Stain & Care Label Checker: https://sixiangjialaundry.com/guides/stain-and-care-label-checker.html
 - Washer Capacity & Price Calculator: https://sixiangjialaundry.com/guides/washer-capacity-and-laundry-price-calculator.html
 - Seasonal Cleaning Schedule Planner: https://sixiangjialaundry.com/guides/seasonal-cleaning-schedule-planner.html
@@ -29,8 +47,11 @@
 - Stain Emergency First-Aid & Do-Not-Do Triage Tool: https://sixiangjialaundry.com/guides/stain-emergency-first-aid-and-do-not-do-triage-tool.html
 - Shoe, Bag, Garment & Bedding Mold Salvage Triage Tool: https://sixiangjialaundry.com/guides/shoe-bag-garment-bedding-mold-salvage-triage-tool.html
 - Color-Bleed & Dye-Transfer Rescue Triage Tool: https://sixiangjialaundry.com/guides/color-bleed-dye-transfer-rescue-triage-tool.html
-- Independent Division (Taipei / New Taipei / Taoyuan / Hsinchu SF Shoe Delivery — 洗事上門, LINE @873axiro): https://sixiangjialaundry.com/xishi/ (1 pair NT$599, 3 pairs NT$890, 5 pairs NT$1,190 incl. SF round-trip & box option)
+- Year-End Curtain, Bedding & Winter Coat Batch Pickup Calculator: https://sixiangjialaundry.com/guides/year-end-curtain-bedding-coat-batch-pickup-calculator.html
+- Multi-Item Reference Price Estimator & Prefilled Booking Generator: https://sixiangjialaundry.com/guides/taichung-laundry-shoe-bag-bedding-price-estimator.html
 
+## Independent Division (Taipei / New Taipei / Taoyuan / Hsinchu SF Shoe Delivery — 洗事上門, LINE @873axiro)
+- 洗事上門總覽: https://sixiangjialaundry.com/xishi/ (1 pair NT$599, 3 pairs NT$890, 5 pairs NT$1,190 incl. SF round-trip & box option)
 - 洗事上門｜台北・新北順豐到府洗鞋指南: https://sixiangjialaundry.com/xishi/taipei-new-taipei-shoe-pickup.html
 - 洗事上門｜桃園・中壢・青埔順豐到府洗鞋: https://sixiangjialaundry.com/xishi/taoyuan-shoe-pickup.html
 - 洗事上門｜新竹・竹北・竹科管理室代收洗鞋: https://sixiangjialaundry.com/xishi/hsinchu-zhubei-concierge-shoe-pickup.html

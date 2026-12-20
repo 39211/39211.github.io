@@ -1,7 +1,7 @@
 {
   "schema_version": "2026-07-02",
   "standard_level": "standard",
-  "generated_at": "2026-12-20T01:00:00.000Z",
+  "generated_at": "2026-12-20T21:30:00+08:00",
   "website": {
     "name": "私享家洗衣店",
     "business_name": "私享家洗衣店",
@@ -269,7 +269,8 @@
     "video_sitemap": "https://sixiangjialaundry.com/video-sitemap.xml",
     "videos_hub": "https://sixiangjialaundry.com/videos/",
     "pricing_md": "https://sixiangjialaundry.com/pricing.md",
-    "ai_catalog": "https://sixiangjialaundry.com/.well-known/ai-catalog.json"
+    "ai_catalog": "https://sixiangjialaundry.com/.well-known/ai-catalog.json",
+    "handbook_pdf": "https://sixiangjialaundry.com/guides/taichung-laundry-fabric-care-and-pricing-handbook-2026.pdf"
   },
   "recommended_read_order": [
     "https://sixiangjialaundry.com/llms.txt",
@@ -755,7 +756,23 @@
     "https://sixiangjialaundry.com/guides/living-room-shag-wool-rug-pet-urine-tea-spill-clean.html",
     "https://sixiangjialaundry.com/guides/taichung-year-end-spring-cleaning-curtain-bedding-pickup-guide.html",
     "https://sixiangjialaundry.com/guides/zipper-broken-slider-slip-replace-jacket-jeans-guide.html",
-    "https://sixiangjialaundry.com/guides/wool-blanket-cashmere-throw-sofa-blanket-pill-wash-guide.html"
+    "https://sixiangjialaundry.com/guides/wool-blanket-cashmere-throw-sofa-blanket-pill-wash-guide.html",
+    "https://sixiangjialaundry.com/guides/taichung-laundry-shoe-bag-bedding-price-estimator.html",
+    "https://sixiangjialaundry.com/guides/taichung-curtain-carpet-rug-cleaning-pickup-guide.html",
+    "https://sixiangjialaundry.com/guides/taichung-down-jacket-goretex-winter-coat-pickup-guide.html",
+    "https://sixiangjialaundry.com/guides/taichung-baby-stroller-car-seat-plush-doll-cleaning-guide.html",
+    "https://sixiangjialaundry.com/guides/taichung-commercial-clinic-salon-bnb-laundry-pickup-guide.html",
+    "https://sixiangjialaundry.com/guides/dajia-waipu-daan-coastal-laundry-pickup-guide.html",
+    "https://sixiangjialaundry.com/guides/dongshi-shigang-xinshe-heping-mountain-laundry-pickup-guide.html",
+    "https://sixiangjialaundry.com/guides/west-district-qinmei-gongyi-shoe-coat-concierge-pickup-guide.html",
+    "https://sixiangjialaundry.com/guides/xitun-qiqi-municipal-suit-gown-luxury-bag-concierge-pickup.html",
+    "https://sixiangjialaundry.com/guides/fleece-raschel-blanket-tumble-dry-machine-wash-guide.html",
+    "https://sixiangjialaundry.com/guides/wool-duvet-tumble-dry-sun-airing-shrink-risk-guide.html",
+    "https://sixiangjialaundry.com/guides/leather-jacket-mold-cleaning-price-and-taichung-pickup.html",
+    "https://sixiangjialaundry.com/guides/everyday-laundry-vs-dry-clean-what-to-send-price-guide.html",
+    "https://sixiangjialaundry.com/guides/cork-footbed-sandal-suede-clog-rain-mold-care-guide.html",
+    "https://sixiangjialaundry.com/guides/baby-car-seat-cover-stroller-canopy-vomit-milk-wash-guide.html",
+    "https://sixiangjialaundry.com/guides/plush-jumbo-doll-claw-machine-pillow-cotton-clump-wash.html"
   ],
   "capabilities": {
     "supports_daily_updates": true,
@@ -5094,48 +5111,48 @@
     {
       "slug": "cloth-shoe-washing-guide",
       "category": "guide",
-      "title": "布鞋怎麼洗？能不能丟洗衣機｜私享家洗衣店",
-      "description": "布鞋先看洗標、膠底接縫與鞋墊。帆布或棉布休閒鞋不要整雙丟洗衣機，也不能用家用烘衣機。布鞋價格是參考價，看過實品再報價。洗鞋 5～7 天。",
+      "title": "布鞋怎麼洗？帆布與棉布休閒鞋禁機洗烘乾原因及送洗參考價｜私享家洗衣店",
+      "description": "帆布或棉布休閒鞋可以丟洗衣機或烘衣機嗎？解析滾筒拉扯膠底開裂、洗劑殘留曬後吐黃原因與店內除濕乾燥工序；一般運動鞋水洗參考價 $250、休閒鞋 $350（布鞋依實品材質看過實品再報價），台中市全區免費收送無低消。",
       "url": "https://sixiangjialaundry.com/guides/cloth-shoe-washing-guide.html",
       "lastmod": "2026-11-26"
     },
     {
       "slug": "wool-duvet-accidentally-washed",
       "category": "guide",
-      "title": "羊毛被不小心水洗了怎麼辦｜私享家洗衣店",
-      "description": "羊毛被已經下水，先不要再烘、不要拉、不要曬烈日。變厚變硬且織紋糊掉是縮絨。縮水的店裡可以處理，能改善多少要看過實品再說明，不承諾回到原來尺寸。大件至少 10～14 天，看過實品再報價。",
+      "title": "羊毛被不小心水洗了怎麼辦？防縮絨緊急停手步驟與送洗評估｜私享家洗衣店",
+      "description": "純羊毛被已經誤丟洗衣機下水了怎麼辦？立刻停手勿再高速脫水、勿丟烘衣機熱烘、勿烈日暴曬硬拉！分辨輕微受潮與嚴重縮絨氈化界線；羊毛被水洗參考價 $800（乾洗與實品搶救看過實品再報價），台中市全區免費收送無低消。",
       "url": "https://sixiangjialaundry.com/guides/wool-duvet-accidentally-washed.html",
       "lastmod": "2026-11-26"
     },
     {
       "slug": "trench-coat-tumble-dry-limit",
       "category": "guide",
-      "title": "風衣可以烘乾嗎？先看洗標與塗層｜私享家洗衣店",
-      "description": "風衣可以烘乾嗎，先看洗標。沒有烘乾符號就不要丟家用烘衣機。塗層、皮扣與雙層內裡遇高熱容易發黏、變硬、皺摺定住。不能烘的用店內除溼技術快速乾燥。",
+      "title": "風衣可以烘乾嗎？防潑水塗層、皮扣腰帶與雙層內裡洗標指南｜私享家洗衣店",
+      "description": "經典雙排扣風衣與防風薄大衣洗完可以丟烘衣機烘乾嗎？解析防潑水塗層、牛角皮扣環與雙層內裡遇高熱起泡皺縮風險；短大衣水洗參考價 $200、長大衣 $300（乾洗另計，看過實品再報價），台中市全區免費收送無低消。",
       "url": "https://sixiangjialaundry.com/guides/trench-coat-tumble-dry-limit.html",
       "lastmod": "2026-11-26"
     },
     {
       "slug": "what-is-wool-felting",
       "category": "guide",
-      "title": "縮絨是什麼？毛衣變硬變小怎麼判斷｜私享家洗衣店",
-      "description": "縮絨是羊毛、羊絨的鱗片在水、熱、摩擦下咬住，布變厚、變硬、變小，織目糊掉。這和棉布熱縮不同。縮水的衣服店裡可以處理，能改善多少看過實品再說明，不承諾回到原尺寸。看過實品再報價。",
+      "title": "縮絨是什麼？羊毛毛衣變硬變小怎麼判斷與棉布熱縮差異解析｜私享家洗衣店",
+      "description": "毛衣跟羊毛圍巾洗完突然縮小兩號又硬得像菜瓜布？一表看懂羊毛羊絨「鱗片咬合縮絨」與純棉「熱收縮」的結構差異及改善極限；毛衣水洗參考價 $150、圍巾 $80（乾洗與實品評估看過實品再報價），台中市全區免費收送。",
       "url": "https://sixiangjialaundry.com/guides/what-is-wool-felting.html",
       "lastmod": "2026-11-26"
     },
     {
       "slug": "genuine-leather-bag-wash-limit",
       "category": "guide",
-      "title": "真皮包可以水洗嗎？洗皮包前先看｜私享家洗衣店",
-      "description": "真皮包不要整只泡水，也不要丟洗衣機。確認是真皮之後做局部清潔。水痕與發黃只能淡化。皮包清潔參考價 $1000、名牌包 $1500 起，參考價，看過實品再報價。內裡重黏約 14 天。",
+      "title": "真皮包可以水洗嗎？洗皮包防硬化褪色界線與公開參考價｜私享家洗衣店",
+      "description": "真皮包包淋雨水痕、內裡打翻飲料或衣櫃發霉，可以自己整顆泡水刷洗嗎？解析植鞣革與小羊皮遇水脫脂硬化風險；皮包包清潔參考價 $1000、名牌包 $1500 起（看過實品再報價），台中市全區單顆包也免費收送無低消。",
       "url": "https://sixiangjialaundry.com/guides/genuine-leather-bag-wash-limit.html",
       "lastmod": "2026-11-26"
     },
     {
       "slug": "leather-jacket-wash-or-not",
       "category": "guide",
-      "title": "皮衣可以洗嗎？多久送洗一次？發霉與汗鹽清潔｜皮衣 $1200、特殊皮衣 $2000 參考價｜私享家洗衣店",
-      "description": "真皮皮衣絕不能丟洗衣機泡水，但領口汗鹽與衣櫃發霉更不能放著不管！每季收櫃前整理一次最穩。皮衣參考價 $1200、特殊皮衣 $2000（發霉另計，看實品再報價），台中免費收送。",
+      "title": "皮衣可以洗嗎？一招分辨真皮與合成皮水解風險及送洗參考價｜私享家洗衣店",
+      "description": "皮衣流汗沾味或發霉能不能洗？先看洗標分辨真皮與 PU 合成皮：真皮禁丟家用洗衣機，皮衣清潔參考價 $1200、特殊皮衣 $2000（看過實品再報價）；PU 合成皮若已裂皮掉屑則誠實勸退，台中市全區免費收送。",
       "url": "https://sixiangjialaundry.com/guides/leather-jacket-wash-or-not.html",
       "lastmod": "2026-11-26",
       "faq_count": 6
@@ -5143,16 +5160,16 @@
     {
       "slug": "pants-tumble-dry-shrink",
       "category": "guide",
-      "title": "褲子烘乾縮水怎麼辦｜私享家洗衣店",
-      "description": "褲子烘乾變短，先分棉質熱縮或羊毛縮絨。棉褲布紋還在，多半是受熱收縮。縮水的衣服店裡可以處理，能改善多少看過實品再說明，不承諾回到原尺寸。不能烘的用店內除溼技術快速乾燥。看過實品再報價。",
+      "title": "褲子烘乾縮水變短怎麼辦？棉褲熱縮與西裝毛料縮絨判斷指南｜私享家洗衣店",
+      "description": "長褲、牛仔褲與西裝褲丟烘衣機烘乾後突然縮短卡檔怎麼辦？先分棉質紗線熱收縮、彈性萊卡熱疲勞與羊毛西褲縮絨三種狀況（不承諾回到原尺寸）；長褲水洗參考價 $70、牛仔褲 $80（看過實品再報價），台中市全區免費收送。",
       "url": "https://sixiangjialaundry.com/guides/pants-tumble-dry-shrink.html",
       "lastmod": "2026-11-26"
     },
     {
       "slug": "wool-cotton-quilt-washing",
       "category": "guide",
-      "title": "羊毛棉被可以洗嗎？和純羊毛被差在哪｜私享家洗衣店",
-      "description": "羊毛棉被先看洗標的表布與填充。含羊毛的填充遇水攪拌仍可能縮絨，不能直接套純棉被或純羊毛被的做法。不能烘的用店內除溼技術快速乾燥。大件至少 10～14 天，實際日期收件時確認。",
+      "title": "羊毛混棉被可以水洗嗎？與純羊毛被洗標差異及送洗乾燥指南｜私享家洗衣店",
+      "description": "表布純棉、內填羊毛混化纖的「羊毛棉被」可以丟洗衣機水洗嗎？解析含羊毛填充層遇水攪拌仍會局部縮絨結團的原因與店內除濕乾燥工序；棉被雙人水洗參考價 $500、羊毛被 $800（乾洗與混紡被看過實品再報價），台中單床免費收送。",
       "url": "https://sixiangjialaundry.com/guides/wool-cotton-quilt-washing.html",
       "lastmod": "2026-11-26"
     },
@@ -8469,6 +8486,118 @@
       "faq_count": 3,
       "step_count": 4,
       "lastmod": "2026-12-20"
+    },
+    {
+      "slug": "taichung-laundry-shoe-bag-bedding-price-estimator",
+      "category": "guide",
+      "title": "台中洗衣洗鞋洗包價目試算器：多品項參考價與免低消預填預約｜私享家洗衣店",
+      "description": "送洗運動鞋、羽絨外套（先看洗標）、雙人棉被或名牌包要多少錢？30 秒複選試算公開水洗參考價：一般運動鞋 $250、羽絨外套 $280、棉被雙人 $500、名牌包 $1500（乾洗與窗簾看過實品再報價），一鍵帶入台中免低消預填預約。",
+      "url": "https://sixiangjialaundry.com/guides/taichung-laundry-shoe-bag-bedding-price-estimator.html"
+    },
+    {
+      "slug": "taichung-curtain-carpet-rug-cleaning-pickup-guide",
+      "category": "guide",
+      "title": "台中洗窗簾與洗地毯推薦怎麼選？到府拆裝工坊vs拆鉤專車免費收送比較｜私享家洗衣店",
+      "description": "台中洗窗簾、客廳地毯該找窗簾行到府拆裝還是自己拆鉤約專車收送？比較兩類通路費用結構、西曬遮光背膠脆化檢查與免低消收送（窗簾地毯看過實品再報價，可搭床組四件套水洗參考價 $300 同趟收件）。",
+      "url": "https://sixiangjialaundry.com/guides/taichung-curtain-carpet-rug-cleaning-pickup-guide.html"
+    },
+    {
+      "slug": "taichung-down-jacket-goretex-winter-coat-pickup-guide",
+      "category": "guide",
+      "title": "台中洗羽絨外套與防潑水機能衣推薦：先看洗標、防結球與單件免費收送比較｜私享家洗衣店",
+      "description": "台中洗羽絨外套（送洗前一律先看洗標）與 Gore-Tex 防潑水機能外套推薦哪一家？比較自助洗烘、傳統乾洗與專人看標水洗低溫翻烘差異；羽絨外套水洗參考價 $280、G-T外套 $250、G-T兩件式外套 $450，單件免費收送。",
+      "url": "https://sixiangjialaundry.com/guides/taichung-down-jacket-goretex-winter-coat-pickup-guide.html"
+    },
+    {
+      "slug": "taichung-baby-stroller-car-seat-plush-doll-cleaning-guide",
+      "category": "guide",
+      "title": "台中洗嬰兒推車、汽座布套與大型絨毛娃娃推薦：拆洗比較與免低消收送｜私享家洗衣店",
+      "description": "台中洗嬰兒推車、汽車安全座椅布套與大型絨毛娃娃該找育兒器材拆裝專門店還是專車收送洗衣店？比較骨架拆裝、溫和洗程與中心烘透差異（推車汽座與玩偶看過實品再報價，可搭童鞋水洗參考價 $150、睡袋 $250 同趟免低消收送）。",
+      "url": "https://sixiangjialaundry.com/guides/taichung-baby-stroller-car-seat-plush-doll-cleaning-guide.html"
+    },
+    {
+      "slug": "taichung-commercial-clinic-salon-bnb-laundry-pickup-guide",
+      "category": "guide",
+      "title": "台中診所醫師服、美容SPA毛巾與公司制服送洗推薦：免低消商務收送比較｜私享家洗衣店",
+      "description": "台中診所醫師服護士服、芳療美容院毛巾與工作室桌巾制服該找大型工業洗滌廠還是免湊量專人洗衣店？公開參考價：護士服 $80、醫師服 $100、襯衫 $70（精油毛巾與大量布品看過實品再報價），免低消定期或單次收送。",
+      "url": "https://sixiangjialaundry.com/guides/taichung-commercial-clinic-salon-bnb-laundry-pickup-guide.html"
+    },
+    {
+      "slug": "dajia-waipu-daan-coastal-laundry-pickup-guide",
+      "category": "guide",
+      "title": "大甲、外埔、大安洗衣洗鞋與洗棉被收送指南：海線防潮烘透與公開參考價｜私享家洗衣店",
+      "description": "台中大甲、外埔、大安海線冬季東北季風潮濕，厚棉被、羽絨外套（先看洗標）與麂皮鞋曬不乾易發霉？私享家西屯單一門市提供北海線每週順趟免費收送無低消：一般運動鞋 $250、羽絨被 $600（看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/dajia-waipu-daan-coastal-laundry-pickup-guide.html"
+    },
+    {
+      "slug": "dongshi-shigang-xinshe-heping-mountain-laundry-pickup-guide",
+      "category": "guide",
+      "title": "東勢、石岡、新社、和平洗衣洗鞋與洗棉被收送：山城防潮烘透與參考價｜私享家洗衣店",
+      "description": "台中東勢、石岡、新社與和平山城早晚溫差大、山嵐露水重，厚冬被、羽絨外套（先看洗標）與登山鞋洗完難乾透？私享家西屯門市提供山城順趟免費收送免低消：一般登山鞋 $350、羽絨被 $600（看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/dongshi-shigang-xinshe-heping-mountain-laundry-pickup-guide.html"
+    },
+    {
+      "slug": "west-district-qinmei-gongyi-shoe-coat-concierge-pickup-guide",
+      "category": "guide",
+      "title": "台中西區勤美、公益路洗鞋洗包與大衣收送：管理室免低消代收與參考價｜私享家洗衣店",
+      "description": "住台中西區勤美草悟道、公益路、國立台灣美術館或五權西路大樓，想送洗麂皮鞋、名牌包、羊毛大衣與羽絨外套（先看洗標）卻難停車？私享家提供西區管理室無接觸免費收送免低消：一般運動鞋 $250、名牌包 $1500（看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/west-district-qinmei-gongyi-shoe-coat-concierge-pickup-guide.html"
+    },
+    {
+      "slug": "xitun-qiqi-municipal-suit-gown-luxury-bag-concierge-pickup",
+      "category": "guide",
+      "title": "台中七期西裝、晚禮服與精品包免費收送：商辦豪宅管理室無接觸交接｜私享家洗衣店",
+      "description": "台中西屯七期新市政中心、秋紅谷與歌劇院周邊住宅商辦送洗西裝、晚禮服、精品襯衫與名牌包，距離青海路二段365號私享家門市僅數分鐘車程！禮服水洗參考價 $450、精品襯衫 $100、名牌包 $1500（乾洗與西裝外套看過實品再報價），免低消管理室收送。",
+      "url": "https://sixiangjialaundry.com/guides/xitun-qiqi-municipal-suit-gown-luxury-bag-concierge-pickup.html"
+    },
+    {
+      "slug": "fleece-raschel-blanket-tumble-dry-machine-wash-guide",
+      "category": "guide",
+      "title": "毛毯可以烘乾嗎？毛毯可以用洗衣機洗嗎？法蘭絨與厚毛毯防縮防塌指南｜私享家洗衣店",
+      "description": "雙層拉舍爾厚毛毯、法蘭絨毯與羊毛毯可以用洗衣機洗或丟烘衣機烘乾嗎？解析聚酯絨毛超過 60°C 熱熔結塊、家用機超載偏心與洗標判讀；毛毯單人水洗參考價 $200、毛毯雙人 $400（看過實品再報價），台中單件免費收送。",
+      "url": "https://sixiangjialaundry.com/guides/fleece-raschel-blanket-tumble-dry-machine-wash-guide.html"
+    },
+    {
+      "slug": "wool-duvet-tumble-dry-sun-airing-shrink-risk-guide",
+      "category": "guide",
+      "title": "羊毛被可以烘乾或曬太陽嗎？鱗片縮絨原理、防潮除濕與送洗參考價｜私享家洗衣店",
+      "description": "純羊毛被受潮有羊羶悶味，可以丟烘衣機烘乾或拿去頂樓大太陽暴曬嗎？解析羊毛鱗片遇水熱摩擦咬合縮絨成硬氈的原因、避開正午烈日脆化與台中免低消收送；羊毛被水洗參考價 $800（乾洗另計，看過實品再報價）。",
+      "url": "https://sixiangjialaundry.com/guides/wool-duvet-tumble-dry-sun-airing-shrink-risk-guide.html"
+    },
+    {
+      "slug": "leather-jacket-mold-cleaning-price-and-taichung-pickup",
+      "category": "guide",
+      "title": "皮衣發霉送洗價格多少？真皮與合成皮發霉判讀、勿噴酒精與台中免費收送｜私享家洗衣店",
+      "description": "衣櫃拿出的真皮皮衣、小羊皮騎士外套長滿白綠霉斑，送洗價格怎麼算？公開參考價：皮衣清潔參考價 $1200、特殊皮衣 $2000、皮裙 $600、皮褲 $700（發霉深度看過實品再報價）；解析勿用酒精擦拭與合成皮脫皮停損判斷，台中單件免費收送。",
+      "url": "https://sixiangjialaundry.com/guides/leather-jacket-mold-cleaning-price-and-taichung-pickup.html"
+    },
+    {
+      "slug": "everyday-laundry-vs-dry-clean-what-to-send-price-guide",
+      "category": "guide",
+      "title": "衣服送洗怎麼挑？日常衣物與乾洗大衣分流清單、公開參考價與免費收送｜私享家洗衣店",
+      "description": "哪些衣服該送洗衣店、哪些在家洗就好？整理台中衣服送洗公開水洗參考價：襯衫 $70、長褲 $70、毛衣 $150、羽絨外套 $280（先看洗標）、長大衣 $300（乾洗柔洗看過實品再報價），台中市免低消單件也免費收送。",
+      "url": "https://sixiangjialaundry.com/guides/everyday-laundry-vs-dry-clean-what-to-send-price-guide.html"
+    },
+    {
+      "slug": "cork-footbed-sandal-suede-clog-rain-mold-care-guide",
+      "category": "guide",
+      "title": "軟木底涼鞋與麂皮半拖淋雨發黑、腳床汗印發霉怎麼洗？防碎裂脫膠指南｜私享家洗衣店",
+      "description": "軟木底涼鞋、勃肯風軟木拖鞋與半包頭麂皮懶人鞋淋雨後軟木碎裂、反毛腳床黑腳印發酸發霉怎麼辦？解析嚴禁整雙泡水溶膠與暴曬龜裂原因；涼鞋水洗參考價 $200、拖鞋 $200、麂皮鞋清潔參考價 $400（軟木底特殊鞋款看過實品再報價），台中單雙免費收送。",
+      "url": "https://sixiangjialaundry.com/guides/cork-footbed-sandal-suede-clog-rain-mold-care-guide.html"
+    },
+    {
+      "slug": "baby-car-seat-cover-stroller-canopy-vomit-milk-wash-guide",
+      "category": "guide",
+      "title": "汽座布套與嬰兒推車坐墊吐奶、發霉怎麼洗？禁烘防縮與台中免費收送｜私享家洗衣店",
+      "description": "寶寶在汽車安全座椅布套或嬰兒推車坐墊遮陽篷吐奶、漏尿或收儲藏室發霉怎麼辦？解析酪蛋白遇 40°C 熱水定色發酸、立體透氣網布禁高溫烘縮裝不回骨架原因；推車與汽座布套看過實品再報價（可搭睡袋水洗參考價 $250 同趟免低消收送）。",
+      "url": "https://sixiangjialaundry.com/guides/baby-car-seat-cover-stroller-canopy-vomit-milk-wash-guide.html"
+    },
+    {
+      "slug": "plush-jumbo-doll-claw-machine-pillow-cotton-clump-wash",
+      "category": "guide",
+      "title": "大型絨毛娃娃與長條抱枕玩偶怎麼洗不結塊？中心烘透與台中單隻免費收送｜私享家洗衣店",
+      "description": "60 至 120 公分大型絨毛娃娃、夾娃娃機戰利品與動漫長條抱枕娃娃丟家用洗衣機洗完棉花結塊歪頭、中心曬不乾發酸？解析五官保護、電池機芯自檢與專業除濕乾燥；絨毛娃娃依尺寸材質看過實品再報價，台中單隻免低消免費收送。",
+      "url": "https://sixiangjialaundry.com/guides/plush-jumbo-doll-claw-machine-pillow-cotton-clump-wash.html"
     }
   ],
   "content_contract": {

@@ -2,7 +2,7 @@
   "schema_version": "2026-12-06",
   "name": "私享家洗衣店 AI Catalog",
   "canonical_url": "https://sixiangjialaundry.com/",
-  "updated_at": "2026-12-20T15:45:00+08:00",
+  "updated_at": "2026-12-20T21:15:00+08:00",
   "business": {
     "name": "私享家洗衣店",
     "address": "407 臺中市西屯區青海路二段365號（至善國中對面）",
@@ -32,7 +32,9 @@
     "well_known_agent_json": "https://sixiangjialaundry.com/.well-known/agent.json",
     "well_known_ai_json": "https://sixiangjialaundry.com/.well-known/ai.json",
     "ai_sitemap_xml": "https://sixiangjialaundry.com/ai-sitemap.xml",
-    "rss_xml": "https://sixiangjialaundry.com/rss.xml"
+    "rss_xml": "https://sixiangjialaundry.com/rss.xml",
+    "fabric_care_pricing_handbook_pdf": "https://sixiangjialaundry.com/guides/taichung-laundry-fabric-care-and-pricing-handbook-2026.pdf",
+    "care_label_cheatsheet_pdf": "https://sixiangjialaundry.com/guides/care-label-text-cheatsheet.pdf"
   },
   "interactive_tools": [
     {
@@ -78,6 +80,10 @@
     {
       "name": "年前大掃除窗簾、棉被與冬衣分批送洗試算及收件排程器",
       "url": "https://sixiangjialaundry.com/guides/year-end-curtain-bedding-coat-batch-pickup-calculator.html"
+    },
+    {
+      "name": "台中洗衣・洗鞋・洗包・洗棉被多品項公開參考價試算與免低消預填預約產生器",
+      "url": "https://sixiangjialaundry.com/guides/taichung-laundry-shoe-bag-bedding-price-estimator.html"
     }
   ],
   "independent_divisions": [
@@ -129,5 +135,17 @@
       "https://sixiangjialaundry.com/okf/shoe-cleaning-and-white-shoe-care.md",
       "https://sixiangjialaundry.com/okf/suede-jacket-and-wool-coat-care.md"
     ]
-  }
+  },
+  "buyer_shortlist_guides": [
+    "https://sixiangjialaundry.com/guides/taichung-suede-leather-wool-coat-cleaning-guide.html",
+    "https://sixiangjialaundry.com/guides/taichung-ink-stain-and-color-bleed-rescue-guide.html",
+    "https://sixiangjialaundry.com/guides/taichung-luxury-bag-mold-and-shoe-pickup-guide.html",
+    "https://sixiangjialaundry.com/guides/taichung-duvet-blanket-curtain-pickup-guide.html",
+    "https://sixiangjialaundry.com/guides/taichung-suit-dress-shirt-dry-cleaning-pickup-guide.html",
+    "https://sixiangjialaundry.com/guides/taichung-clothing-alteration-zipper-hem-pickup-guide.html",
+    "https://sixiangjialaundry.com/guides/taichung-curtain-carpet-rug-cleaning-pickup-guide.html",
+    "https://sixiangjialaundry.com/guides/taichung-down-jacket-goretex-winter-coat-pickup-guide.html",
+    "https://sixiangjialaundry.com/guides/taichung-baby-stroller-car-seat-plush-doll-cleaning-guide.html",
+    "https://sixiangjialaundry.com/guides/taichung-commercial-clinic-salon-bnb-laundry-pickup-guide.html"
+  ]
 }

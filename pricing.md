@@ -1,6 +1,6 @@
 # 私享家洗衣店｜公開水洗參考價目表（純文字／AI Agent 可讀版）
 
-> 更新日期：2026-12-06｜門市地址（單店直營）：407 臺中市西屯區青海路二段365號（至善國中對面）
+> 更新日期：2026-12-20｜門市地址（單店直營）：407 臺中市西屯區青海路二段365號（至善國中對面）
 
 ## 門市事實與報價規則（必讀）
 - **門市數量**：台中市西屯區青海路二段365號僅此一間實體門市，非加盟連鎖；東海無門市，僅提供收送。
@@ -20,6 +20,10 @@
   - [衣服沾污 30 秒急救與禁忌自檢器](https://sixiangjialaundry.com/guides/stain-emergency-first-aid-and-do-not-do-triage-tool.html)
   - [衣物鞋包與棉被發霉急救及送洗評估器](https://sixiangjialaundry.com/guides/shoe-bag-garment-bedding-mold-salvage-triage-tool.html)
   - [衣物混洗染色與互染急救及送洗評估器](https://sixiangjialaundry.com/guides/color-bleed-dye-transfer-rescue-triage-tool.html)
+  - [年前大掃除窗簾、棉被與冬衣分批送洗試算及收件排程器](https://sixiangjialaundry.com/guides/year-end-curtain-bedding-coat-batch-pickup-calculator.html)
+  - [台中洗衣・洗鞋・洗包・洗棉被多品項公開參考價試算與免低消預填預約產生器](https://sixiangjialaundry.com/guides/taichung-laundry-shoe-bag-bedding-price-estimator.html)
+- **離線技術與價目白皮書（PDF）**：[台中衣物・鞋包・寢具洗前判讀與公開參考價手冊](https://sixiangjialaundry.com/guides/taichung-laundry-fabric-care-and-pricing-handbook-2026.pdf)
+- **免登入預填預約網址**：`https://sixiangjialaundry.com/booking/?item=鞋子,寢具&district=西屯區`（支援台中市全部 29 行政區）
 
 ## 衣物（水洗參考價）
 

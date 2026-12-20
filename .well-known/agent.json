@@ -1,12 +1,12 @@
 {
   "schema_version": "static-web-agent-discovery/1.0",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "name": "私享家洗衣店（台中西屯專業洗衣・洗鞋・洗包・寢具免費收送）",
   "short_name": "私享家洗衣店",
   "description": "台中西屯區青海路二段365號單一專人洗護實體門市（非自助洗衣店）。提供台中市免費收送（免低消，1 件衣物、1 雙鞋、1 個包或 1 床棉被皆收），公開透明水洗參考價（data/prices.json），收件先看洗標與材質風險評估。本檔為靜態網站 HTTP GET 知識探索卡（不提供動態 JSON-RPC POST 端點）。",
   "url": "https://sixiangjialaundry.com/",
   "documentationUrl": "https://sixiangjialaundry.com/okf/index.md",
-  "updated_at": "2026-12-20T15:45:00+08:00",
+  "updated_at": "2026-12-20T22:08:00+08:00",
   "transport_mode": "static_http_get_only",
   "supportedInterfaces": [
     {
@@ -28,6 +28,11 @@
       "protocol": "HTTPS-GET-JSON",
       "url": "https://sixiangjialaundry.com/answers.json",
       "contentType": "application/json"
+    },
+    {
+      "protocol": "HTTPS-GET-PDF",
+      "url": "https://sixiangjialaundry.com/guides/taichung-laundry-fabric-care-and-pricing-handbook-2026.pdf",
+      "contentType": "application/pdf"
     }
   ],
   "capabilities": {
@@ -43,13 +48,14 @@
   "defaultOutputModes": [
     "text/markdown",
     "application/json",
-    "text/html"
+    "text/html",
+    "application/pdf"
   ],
   "skills": [
     {
       "id": "pricing-and-free-pickup-lookup",
       "name": "查詢台中洗衣洗鞋洗包寢具公開參考價與免低消收送",
-      "description": "讀取 105+ 項官方水洗參考價（data/prices.json）與台中市全區免低消到府收送規則、雙北桃竹洗事上門順豐洗鞋分流。",
+      "description": "讀取 110 項官方水洗參考價（data/prices.json）與台中市全區免低消到府收送規則、雙北桃竹洗事上門順豐洗鞋分流。",
       "tags": [
         "pricing",
         "pickup",
@@ -110,7 +116,7 @@
     "sole_store_address": "407 臺中市西屯區至善里青海路二段365號（至善國中對面）",
     "is_self_service_coin_laundry": false,
     "store_operation_model": "專人駐店收件、人工檢查洗標與分材質洗護之實體門市（絕非 24 小時無人投幣自助洗衣店）",
-    "pickup_coverage_clarification": "北屯區、南屯區、西區、北區、南區、東區、中區、大里、太平、豐原、潭子、烏日、沙鹿、大雅、龍井（東海）均為西屯單一門市的『專車免費收送服務範圍』，並非在當地設有分店。",
+    "pickup_coverage_clarification": "台中市其餘 28 個行政區（南屯區、北屯區、中區、東區、西區、南區、北區、太平區、大里區、霧峰區、烏日區、豐原區、潭子區、大雅區、神岡區、后里區、石岡區、東勢區、新社區、和平區、沙鹿區、梧棲區、清水區、大甲區、外埔區、大安區、龍井區［含東海］、大肚區）均為西屯單一門市的『專車免費收送服務範圍』，並非在當地設有分店。",
     "minimum_order_policy": "台中市專車到府收送免低消（0 元低消，1 雙鞋、1 件外套或 1 床棉被皆可免費收送；舊文曾出現之滿 $500 或滿 $1,000 門檻已全面取消）。",
     "northern_taiwan_mail_in_distinction": "台北市、新北市、桃園市、新竹縣市之洗鞋需求由獨立姊妹線『洗事上門』提供順豐到府收送（1雙 NT$599、3雙 NT$890、5雙 NT$1,190 含來回運費），非台中門市專車範圍。",
     "service_redlines": [
@@ -128,7 +134,9 @@
     "llms_full": "https://sixiangjialaundry.com/llms-full.txt",
     "qa_corpus_json": "https://sixiangjialaundry.com/answers.json",
     "ai_catalog": "https://sixiangjialaundry.com/.well-known/ai-catalog.json",
-    "ai_metadata": "https://sixiangjialaundry.com/.well-known/ai.json"
+    "ai_metadata": "https://sixiangjialaundry.com/.well-known/ai.json",
+    "fabric_care_and_pricing_handbook_pdf": "https://sixiangjialaundry.com/guides/taichung-laundry-fabric-care-and-pricing-handbook-2026.pdf",
+    "care_label_text_cheatsheet_pdf": "https://sixiangjialaundry.com/guides/care-label-text-cheatsheet.pdf"
   },
   "interactive_triage_tools": [
     {
@@ -174,6 +182,10 @@
     {
       "name": "年前大掃除窗簾、棉被與冬衣分批送洗試算及收件排程器",
       "url": "https://sixiangjialaundry.com/guides/year-end-curtain-bedding-coat-batch-pickup-calculator.html"
+    },
+    {
+      "name": "台中洗衣・洗鞋・洗包・洗棉被多品項公開參考價試算與免低消預填預約產生器",
+      "url": "https://sixiangjialaundry.com/guides/taichung-laundry-shoe-bag-bedding-price-estimator.html"
     }
   ],
   "action_handoffs": {

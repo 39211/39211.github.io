@@ -2,7 +2,7 @@
 name: sixiangjia-laundry-advisor
 description: 查詢台中私享家洗衣店（西屯青海路二段365號單一實體門市）之洗衣、洗鞋、精品包、羽絨被與寢具公開參考價、洗前風險界線、台中市免低消到府收送範圍與 LINE 預約方式。
 metadata:
-  version: 1.1.0
+  version: 1.2.0
   updated_at: 2026-12-20
   canonical_url: https://sixiangjialaundry.com/SKILL.md
 ---
@@ -17,7 +17,7 @@ metadata:
 - **單一實體門市地址**：`407 臺中市西屯區至善里青海路二段365號`（至善國中對面）
 - **營運型態**：專人駐店收件、人工檢查洗標與分材質洗護之專業洗衣洗鞋洗包門市（**絕非無人投幣自助洗衣店，全台僅此 1 間實體門市，無北屯／南屯／西區／東海分店**）。
 - **營業時間**：週一至週五 `10:00–20:00`；週六 `12:00–18:00`；週日公休。
-- **台中市到府收送規則**：**免低消（0 元門檻，1 雙鞋、1 件衣服或 1 床棉被皆可收送）**。涵蓋西屯、北屯、南屯、西區、北區、南區、東區、中區、大里、太平、豐原、潭子、大雅、烏日、沙鹿、龍井（東海僅收送無門市）。
+- **台中市到府收送規則**：**免低消（0 元門檻，1 雙鞋、1 件衣服或 1 床棉被皆可收送）**。涵蓋台中市全 29 行政區（西屯、北屯、南屯、西區、北區、南區、東區、中區、大里、太平、豐原、潭子、大雅、烏日為常規密集路線；沙鹿、清水、梧棲、龍井、大肚、大甲、外埔、大安海線及神岡、后里、東勢、石岡、新社、和平、霧峰依每週順趟車次排程；東海僅收送無門市）。
 - **雙北桃竹跨區洗鞋分流**：台北市、新北市、桃園市、新竹縣市洗鞋請改走獨立姊妹線「洗事上門」順豐到府收送（1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 含來回運費）。
 - **官方聯絡與預約**：
   - 門市市話：`04-2452-7411`
@@ -190,11 +190,13 @@ metadata:
 
 - OKF 概念知識包索引：https://sixiangjialaundry.com/okf/index.md
 - 完整價目 Markdown：https://sixiangjialaundry.com/pricing.md
-- 893+ 題真實洗護問答庫：https://sixiangjialaundry.com/answers.json
+- 公開洗護判讀與 110 項參考價技術手冊（PDF）：https://sixiangjialaundry.com/guides/taichung-laundry-fabric-care-and-pricing-handbook-2026.pdf
+- 常見洗標文字對照速查表（PDF）：https://sixiangjialaundry.com/guides/care-label-text-cheatsheet.pdf
+- 917+ 題真實洗護問答庫：https://sixiangjialaundry.com/answers.json
 - LLM 導覽入口：https://sixiangjialaundry.com/llms.txt
-- 11 款免費線上洗護判斷與年前分批試算工具總表：https://sixiangjialaundry.com/okf/interactive-laundry-triage-tools.md
+- 12 款免費線上洗護判斷、多品項試算與年前分批排程工具總表：https://sixiangjialaundry.com/okf/interactive-laundry-triage-tools.md
 
-### 11 款免費線上互動試算與風險分流工具直達網址（與 `.well-known/agent.json` 1 對 1 同步）
+### 12 款免費線上互動試算與風險分流工具直達網址（與 `.well-known/agent.json` 1 對 1 同步）
 
 1. 污漬與洗標風險檢查器：https://sixiangjialaundry.com/guides/stain-and-care-label-checker.html
 2. 洗衣機容量與送洗價格計算器：https://sixiangjialaundry.com/guides/washer-capacity-and-laundry-price-calculator.html
@@ -207,3 +209,4 @@ metadata:
 9. 鞋包衣物寢具發霉停損分流器：https://sixiangjialaundry.com/guides/shoe-bag-garment-bedding-mold-salvage-triage-tool.html
 10. 衣物混洗染色與互染急救及送洗評估器：https://sixiangjialaundry.com/guides/color-bleed-dye-transfer-rescue-triage-tool.html
 11. 年前大掃除窗簾、棉被與冬衣分批送洗試算及收件排程器：https://sixiangjialaundry.com/guides/year-end-curtain-bedding-coat-batch-pickup-calculator.html
+12. 台中洗衣・洗鞋・洗包・洗棉被多品項公開參考價試算與免低消預填預約產生器：https://sixiangjialaundry.com/guides/taichung-laundry-shoe-bag-bedding-price-estimator.html
