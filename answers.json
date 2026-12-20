@@ -22050,6 +22050,632 @@
           "LINE 線上預約與進度查詢 24 小時開放"
         ]
       }
+    },
+    {
+      "id": "year-end-curtain-bedding-coat-batch-pickup-calculator-page-summary",
+      "type": "guide_summary",
+      "question": "年前大掃除想洗客廳窗簾、雙人羽絨被與換季冬衣，台中怎麼分批預約免費收送才不會塞車？",
+      "answer": "建議利用私享家免低消分批收送拆成兩波：距除夕 3 至 5 週先送慢乾的皮衣清潔參考價 $1200、麂皮鞋清潔參考價 $400、名牌包清潔參考價 $1500、地毯與大型玩偶；距除夕 2 至 3 週再分房拆洗窗簾（依尺寸看過實品再報價）與主力冬被，其中羽絨被水洗參考價 $600、棉被雙人水洗參考價 $500、羽絨外套水洗參考價 $280（送洗前請先看洗標，乾洗另計，看過實品再報價）。西屯青海路二段365號單店直營（東海只有收送），台中市分兩趟收送也不加收運費。",
+      "source_url": "https://sixiangjialaundry.com/guides/year-end-curtain-bedding-coat-batch-pickup-calculator.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "年前大掃除送洗",
+        "過年洗窗簾洗棉被",
+        "台中免費收送棉被窗簾",
+        "年前洗衣排程試算"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "taichung-duvet-blanket-curtain-pickup-guide-page-summary",
+      "type": "guide_summary",
+      "question": "台中洗羽絨被跟雙人棉被推薦哪裡？只洗一床棉被也有免費收送嗎？",
+      "answer": "有的！私享家洗衣店（門市位於西屯區青海路二段365號，東海只有收送）提供台中市免費收送且沒有最低消費限制，只送一床雙人被或羽絨被也能預約專車到大樓管理室或住家收件。公開水洗參考價為：棉被單人 $350、棉被雙人 $500、羽絨被 $600、羊毛被 $800、毛毯單人 $200、毛毯雙人 $400（羊毛被多數須乾洗另計，實際費用看過實品再報價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/taichung-duvet-blanket-curtain-pickup-guide.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "台中洗棉被推薦",
+        "台中洗羽絨被免費收送",
+        "台中洗窗簾免費收送",
+        "雙人棉被送洗價格",
+        "台中免低消收送棉被"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "taichung-duvet-blanket-curtain-pickup-guide-faq-2",
+      "type": "faq",
+      "question": "客廳落地遮光窗簾跟紗簾送洗價格怎麼算？需要先自己把窗簾掛鉤拆掉嗎？",
+      "answer": "窗簾因每戶落地高度、寬度褶數、單雙層與是否有遮光背膠差異極大，不套用單一死價，請先拍下窗簾掛在窗上的全貌或丈量大致寬高片數傳至 LINE @454foyks，師傅看過實品與材質後會先報價再清洗。裝袋前請先將塑膠或金屬掛鉤取下留在家中保管，以免運送途中勾傷脆弱紗簾。",
+      "source_url": "https://sixiangjialaundry.com/guides/taichung-duvet-blanket-curtain-pickup-guide.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "台中洗棉被推薦",
+        "台中洗羽絨被免費收送",
+        "台中洗窗簾免費收送",
+        "雙人棉被送洗價格",
+        "台中免低消收送棉被"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "taichung-duvet-blanket-curtain-pickup-guide-faq-3",
+      "type": "faq",
+      "question": "天絲（萊賽爾）床包四件組跟防滲膜保潔墊可以跟著冬被一起送洗嗎？",
+      "answer": "可以同趟收送、分開洗程處理！天絲床組怕高溫烘烤與粗糙拉鍊勾紗，保潔墊則怕熱烘破壞貼合薄膜；門市收件後會依各自洗標分槽柔洗與控溫乾燥。公開水洗參考價為：床組四件套 $300、床單被套薄 $150、床單被套厚 $180、保潔墊 $120、枕套 $30（枕套陳年汗黃僅能依布況淡化，記憶枕與乳膠枕芯不水洗；看過實品再報價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/taichung-duvet-blanket-curtain-pickup-guide.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "台中洗棉被推薦",
+        "台中洗羽絨被免費收送",
+        "台中洗窗簾免費收送",
+        "雙人棉被送洗價格",
+        "台中免低消收送棉被"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "taichung-suit-dress-shirt-dry-cleaning-pickup-guide-page-summary",
+      "type": "guide_summary",
+      "question": "台中洗西裝跟白襯衫有免費收送嗎？只有一套西裝或兩件襯衫也收嗎？",
+      "answer": "收的！私享家洗衣店（門市位於台中市西屯區青海路二段365號，東海只有收送）提供台中市免費收送且沒有最低消費門檻，單套西裝、單件禮服或幾件上班襯衫都能預約到府或社區管理室代收代送。公開參考價為：襯衫水洗參考價 $70、長褲水洗參考價 $70、西裝背心水洗參考價 $80、整燙參考價 $50；正式西裝外套與乾洗柔洗費用由門市看過洗標與實品後報價。",
+      "source_url": "https://sixiangjialaundry.com/guides/taichung-suit-dress-shirt-dry-cleaning-pickup-guide.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "台中洗西裝推薦",
+        "台中西裝乾洗免費收送",
+        "台中禮服送洗",
+        "台中洗襯衫收送",
+        "西裝整燙台中"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "taichung-suit-dress-shirt-dry-cleaning-pickup-guide-faq-2",
+      "type": "faq",
+      "question": "尾牙或婚禮穿的緞面禮服、亮片洋裝與旗袍沾到紅酒醬汁，送洗前要注意什麼？",
+      "answer": "切忌拿熱水毛巾擦拭或噴灑酒精！高溫會讓紅酒單寧與肉汁蛋白質凝固咬死，酒精則容易讓醋酸纖維與真絲緞面褪色起水圈。請僅用乾紙巾輕按吸除表層多餘液體，保持未烘未燙狀態儘快傳照片至 LINE @454foyks 預約收件（短洋裝水洗參考價 $120、長洋裝水洗參考價 $180、旗袍水洗參考價 $200、禮服水洗參考價 $450，乾柔洗與特污另看實品報價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/taichung-suit-dress-shirt-dry-cleaning-pickup-guide.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "台中洗西裝推薦",
+        "台中西裝乾洗免費收送",
+        "台中禮服送洗",
+        "台中洗襯衫收送",
+        "西裝整燙台中"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "taichung-suit-dress-shirt-dry-cleaning-pickup-guide-faq-3",
+      "type": "faq",
+      "question": "送洗西裝褲或襯衫時可以順便請師傅修改褲長或補縫脫線嗎？",
+      "answer": "可以同趟辦理！私享家提供送洗結合改衣服務（修改參考價 $60，實際金額依單層褲腳、西裝暗針褲口、腰圍或換拉鍊構造現場由師傅看過實品報價）。建議在家先別好期望長度或附上合身樣褲同袋交件，洗淨整燙與修改一次完成送回。",
+      "source_url": "https://sixiangjialaundry.com/guides/taichung-suit-dress-shirt-dry-cleaning-pickup-guide.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "台中洗西裝推薦",
+        "台中西裝乾洗免費收送",
+        "台中禮服送洗",
+        "台中洗襯衫收送",
+        "西裝整燙台中"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "taichung-clothing-alteration-zipper-hem-pickup-guide-page-summary",
+      "type": "guide_summary",
+      "question": "台中修改衣服與換拉鍊價格怎麼算？有公開參考價目表嗎？",
+      "answer": "私享家洗衣店公開基礎修改參考價為 $60（實際金額依項目複雜度，例如一般褲管平車、西裝褲挑暗針、牛仔褲留原邊、增減腰圍，或裙裝／外套換拉鍊之長度與內裡層數，現場由師傅看過實品後報價確認才施作）。您可先拍下需要修改或換拉鍊的部位傳至 LINE @454foyks 初步諮詢。",
+      "source_url": "https://sixiangjialaundry.com/guides/taichung-clothing-alteration-zipper-hem-pickup-guide.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "修改衣服價目表",
+        "台中修改衣服",
+        "換拉鍊多少錢",
+        "台中換拉鍊推薦",
+        "改褲長台中免費收送"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "taichung-clothing-alteration-zipper-hem-pickup-guide-faq-2",
+      "type": "faq",
+      "question": "只改衣服或送洗順便換拉鍊，在台中可以預約免費專車到住家或管理室收送嗎？",
+      "answer": "可以！私享家（門市在西屯區青海路二段365號，東海只有收送）提供台中市免費收送且沒有最低消費限制。凡是不需本人現場試穿量身的項目（例如已別好安全別針的改褲長、附有合身樣褲對照、換損壞拉鍊或補開線），皆可搭配送洗或單獨預約專車到大樓管理室代收代送；若是需要精準抓合身度的禮服西裝改胸腰圍，則建議親臨西屯門市標記。",
+      "source_url": "https://sixiangjialaundry.com/guides/taichung-clothing-alteration-zipper-hem-pickup-guide.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "修改衣服價目表",
+        "台中修改衣服",
+        "換拉鍊多少錢",
+        "台中換拉鍊推薦",
+        "改褲長台中免費收送"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "taichung-clothing-alteration-zipper-hem-pickup-guide-faq-3",
+      "type": "faq",
+      "question": "羽絨外套拉鍊壞掉想換新拉鍊並順便清洗，送件前要注意什麼？",
+      "answer": "羽絨外套送洗前一律先看洗標（羽絨外套水洗參考價 $280，乾洗柔洗另計，換拉鍊費用現場由師傅看過拉鍊長度與門襟構造另行報價）。若拉鍊旁已有破洞漏絨或熱壓膠條老化剝落，請勿硬扯卡死的拉鍊頭以免扯破防絨表布，直接拍照傳 LINE @454foyks 一次評估換拉鍊與洗護順序。",
+      "source_url": "https://sixiangjialaundry.com/guides/taichung-clothing-alteration-zipper-hem-pickup-guide.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "修改衣服價目表",
+        "台中修改衣服",
+        "換拉鍊多少錢",
+        "台中換拉鍊推薦",
+        "改褲長台中免費收送"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "curtain-hooks-pleats-remove-before-wash-guide-page-summary",
+      "type": "guide_summary",
+      "question": "送洗窗簾之前一定要自己把背後的塑膠掛鉤或鐵鉤全部拔下來嗎？",
+      "answer": "強烈建議拔除後留在家中夾鏈袋保管！一來能徹底避免運送擠壓或試水前勾傷細緻紗簾與遮光塗層，二來您保留原本調好高低格位的掛鉤，洗淨送回後直接依拆前照片插回即可精準對齊離地高度，也不怕小零件遺失。",
+      "source_url": "https://sixiangjialaundry.com/guides/curtain-hooks-pleats-remove-before-wash-guide.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "洗窗簾掛鉤要拆嗎",
+        "窗簾掛鉤怎麼拆",
+        "過年洗窗簾注意事項",
+        "台中洗窗簾免費收送"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "year-end-tail-party-suit-gown-oil-wine-rescue-page-summary",
+      "type": "guide_summary",
+      "question": "西裝或禮服沾到紅酒已經乾掉兩三天了，送洗還能完全退掉嗎？",
+      "answer": "紅酒含有天然花青素與單寧酸，趁未受熱、未亂擦前在 24 至 48 小時內送洗的淡化效果最理想；若已放置多日氧化變褐紫色，或曾用熱水與熱風吹乾定色，實務上師傅會依布料耐受度盡力分次局部去漬淡化，但陳年氧化單寧未必能退到毫無底影，收件看過實品後會先誠實告知可改善範圍與報價。",
+      "source_url": "https://sixiangjialaundry.com/guides/year-end-tail-party-suit-gown-oil-wine-rescue.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "尾牙西裝沾到紅酒",
+        "禮服沾到醬汁怎麼辦",
+        "緞面洋裝油漬急救",
+        "台中禮服乾洗收送"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "down-vest-collar-sweat-pocket-grease-wash-guide-page-summary",
+      "type": "guide_summary",
+      "question": "台中送洗一件羽絨背心多少錢？需要先看什麼標示？",
+      "answer": "私享家洗衣店羽絨背心水洗參考價為 $200（羽絨外套水洗參考價 $280；送洗前一律先看洗標，若含羊毛真皮拼接須乾洗柔洗或有重度粉底油漬特污，由門市看過實品後再報價）。",
+      "source_url": "https://sixiangjialaundry.com/guides/down-vest-collar-sweat-pocket-grease-wash-guide.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "羽絨背心怎麼洗",
+        "羽絨背心領口粉底",
+        "羽絨背心送洗價格",
+        "輕羽絨背心扁塌"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "cashmere-merino-turtleneck-neck-makeup-pilling-care-page-summary",
+      "type": "guide_summary",
+      "question": "高領羊毛衣不小心丟洗衣機洗完縮水變硬了，送洗衣店還能拉回原本尺寸嗎？",
+      "answer": "誠實告知：羊毛與羊絨一旦因水洗攪拌發生『氈化縮絨』，微觀下的毛鱗片已經緊密倒鉤鎖死，屬於不可逆的物理結構改變（坊間流傳泡柔軟精硬拉往往只會拉到厚薄不均甚至斷紗）。輕微緊縮可傳照至 LINE @454foyks 評估能否透過專業蒸氣整燙微幅舒緩手感，但重度縮成童裝大小便難以還原。",
+      "source_url": "https://sixiangjialaundry.com/guides/cashmere-merino-turtleneck-neck-makeup-pilling-care.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "高領毛衣沾到粉底",
+        "羊絨衫怎麼洗",
+        "毛衣起毛球怎麼辦",
+        "台中洗毛衣免費收送"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "winter-plush-fleece-bedsheet-duvet-cover-lint-static-wash-page-summary",
+      "type": "guide_summary",
+      "question": "法蘭絨被套已經被家用烘衣機高溫烘到絨毛結塊變硬了，重洗還能變回原本滑順嗎？",
+      "answer": "誠實說明：若只是洗劑殘留或輕微壓扁結束，重新充分漂洗並低溫翻烘順毛後手感可改善；但若當時烘乾溫度過高導致聚酯絨尖已經發生『熱熔捲曲硬化』，屬於纖維物理變形，重洗無法把已熔縮的絨尖拉直回原本觸感。",
+      "source_url": "https://sixiangjialaundry.com/guides/winter-plush-fleece-bedsheet-duvet-cover-lint-static-wash.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "法蘭絨床包怎麼洗",
+        "珊瑚絨被套掉毛",
+        "刷毛床單可以烘嗎",
+        "冬天厚被套送洗台中"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "kids-winter-school-jacket-uniform-sleeve-ink-dirt-wash-page-summary",
+      "type": "guide_summary",
+      "question": "孩子冬季校服外套大多是深藍配亮黃或紅白撞色，送洗會不會互相染色？",
+      "answer": "紅藍配純白的校服確實是混洗移染高風險群！私享家收件後會先檢視深色布塊色牢度與反光條狀態，避開高溫鹼泡並採控溫分流洗程；若家長先前已在家泡過溫水導致白底微染紅藍，請切勿烘乾並儘快傳照片至 LINE @454foyks 評估淡化。",
+      "source_url": "https://sixiangjialaundry.com/guides/kids-winter-school-jacket-uniform-sleeve-ink-dirt-wash.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "制服外套袖口黑怎麼洗",
+        "學生運動服原子筆怎麼洗",
+        "小孩厚外套送洗價格",
+        "書包制服送洗台中"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "suede-loafer-ankle-boot-winter-rain-salt-stain-care-page-summary",
+      "type": "guide_summary",
+      "question": "麂皮樂福鞋不小心被我塗了一般光面皮鞋的乳狀鞋油變黑一塊，還有救嗎？",
+      "answer": "一般鞋乳與凡士林含有厚重蠟質與油脂，塗上麂皮後會把細密絨毛全部黏死塌陷成深黑油斑，屬於極難完全退清的重度油損！請立即停擦、切勿再拿吹風機加熱融蠟，儘快拍照傳 LINE @454foyks 讓師傅看實品評估能淡化到幾成。",
+      "source_url": "https://sixiangjialaundry.com/guides/suede-loafer-ankle-boot-winter-rain-salt-stain-care.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "麂皮樂福鞋淋雨",
+        "麂皮短靴水痕怎麼辦",
+        "麂皮鞋變硬怎麼救",
+        "台中洗麂皮鞋免費收送"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "travel-coat-down-jacket-vacuum-bag-wrinkle-flat-recovery-page-summary",
+      "type": "guide_summary",
+      "question": "羽絨外套抽真空一個月拿出來完全扁掉還有皺摺，送洗低溫烘乾能救回幾成蓬鬆度？",
+      "answer": "羽絨外套送洗前請先看洗標！多數短期旅遊壓縮 3 至 7 天且絨朵主要因旅途汗氣油脂而黏扁的外套，經溫和洗去油汗並以大型滾筒分段低溫翻烘拍打後，蓬鬆度與表布平整度都能獲得顯著改善；但若已極限真空封存數月導致大量羽枝物理斷裂，斷裂部分則無法復原。",
+      "source_url": "https://sixiangjialaundry.com/guides/travel-coat-down-jacket-vacuum-bag-wrinkle-flat-recovery.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "羽絨衣抽真空壓扁怎麼救",
+        "羊毛大衣行李箱皺摺",
+        "出國羽絨外套壓縮袋",
+        "台中洗大衣羽絨衣收送"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "living-room-shag-wool-rug-pet-urine-tea-spill-clean-page-summary",
+      "type": "guide_summary",
+      "question": "台中洗一張客廳地毯大概多少錢？為什麼沒辦法像襯衫一樣固定單一價格？",
+      "answer": "因為居家地毯從床邊小踏墊到客廳三公尺巨型羊毛毯，面積相差十倍以上，加上長毛簇絨、平織化纖與手工純羊毛的工序與乾燥時間截然不同，因此照片與長寬尺寸僅供初步評估能否收件，地毯實際收費一律由門市看過實品再報價確認後才清洗。",
+      "source_url": "https://sixiangjialaundry.com/guides/living-room-shag-wool-rug-pet-urine-tea-spill-clean.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "客廳地毯翻倒飲料",
+        "地毯貓尿狗尿怎麼洗",
+        "羊毛地毯清洗台中",
+        "台中洗地毯免費收送"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "taichung-year-end-spring-cleaning-curtain-bedding-pickup-guide-page-summary",
+      "type": "guide_summary",
+      "question": "台中過年前送洗窗簾跟棉被大概幾號會截止收年前取件的單？",
+      "answer": "每年依農曆除夕日期與當週收件滿載狀況動態調整：一般地毯、皮衣鞋包與特殊厚窗簾因需控濕慢乾，通常會在除夕前約 10 至 14 天率先截止『年前取件』名額；一般衣物與標準床組則視產能至除夕前約一週。建議直接用互動工具 #11 試算並提早於 LINE @454foyks 確認當年度當期截單日。",
+      "source_url": "https://sixiangjialaundry.com/guides/taichung-year-end-spring-cleaning-curtain-bedding-pickup-guide.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "台中過年洗窗簾",
+        "年前大掃除送洗棉被",
+        "台中年前洗衣收送",
+        "台中洗窗簾棉被免費收送"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "zipper-broken-slider-slip-replace-jacket-jeans-guide-page-summary",
+      "type": "guide_summary",
+      "question": "外套或褲子換拉鍊大概多少錢？可以先傳照片在 LINE 估價嗎？",
+      "answer": "私享家基礎修改參考價為 $60；換拉頭或整條換拉鍊因涉及拉鍊全長（短裙褲 vs 長大衣雙開拉鍊）、塑鋼／金屬／隱形材質與是否需拆裝內裡擋片，請先拍下『整件衣物正面＋拉鍊損壞處近照』傳至 LINE @454foyks，師傅看過實品結構後會跟您確認準確報價才施作。",
+      "source_url": "https://sixiangjialaundry.com/guides/zipper-broken-slider-slip-replace-jacket-jeans-guide.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "外套拉鍊拉不起來",
+        "換拉鍊多少錢",
+        "牛仔褲拉鍊一直滑下來",
+        "隱形拉鍊卡住",
+        "台中換拉鍊"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
+    },
+    {
+      "id": "wool-blanket-cashmere-throw-sofa-blanket-pill-wash-guide-page-summary",
+      "type": "guide_summary",
+      "question": "精品流蘇大披肩（像羊毛混真絲方巾或羊絨披肩）送洗是算圍巾價還是毛毯價？",
+      "answer": "一般頸部配戴尺寸的圍巾公開水洗參考價為圍巾 $80、精品圍巾 $110；若展開面積接近單人蓋毯尺寸或屬厚重純羊毛沙發毯（毛毯單人水洗參考價 $200、毛毯雙人水洗參考價 $400），且多數含真絲羊絨款須採專業乾洗柔洗，門市看過實品尺寸與洗標後會先向您確認準確報價再施作。",
+      "source_url": "https://sixiangjialaundry.com/guides/wool-blanket-cashmere-throw-sofa-blanket-pill-wash-guide.html",
+      "local_intent": "台中市免費收送",
+      "keywords": [
+        "羊毛蓋毯怎麼洗",
+        "沙發蓋毯清洗",
+        "羊絨披肩流蘇怎麼洗",
+        "台中洗羊毛毯免費收送"
+      ],
+      "store": {
+        "name": "私享家洗衣店",
+        "branch": "西屯門市",
+        "address": "台中市西屯區青海路二段365號（至善國中對面）",
+        "phone": "04-2452-7411",
+        "line_url": "https://lin.ee/w8qGVqM",
+        "line_id": "0968327653",
+        "line_official_id": "@454foyks",
+        "hours": [
+          "週一至週五 10:00-20:00",
+          "週六 12:00-18:00",
+          "週日公休"
+        ]
+      }
     }
   ]
 }

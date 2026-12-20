@@ -2,7 +2,7 @@
   "schema_version": "2026-12-06",
   "name": "私享家洗衣店 AI Catalog",
   "canonical_url": "https://sixiangjialaundry.com/",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-20T15:45:00+08:00",
   "business": {
     "name": "私享家洗衣店",
     "address": "407 臺中市西屯區青海路二段365號（至善國中對面）",
@@ -74,6 +74,10 @@
     {
       "name": "衣物混洗染色與互染急救及送洗評估器",
       "url": "https://sixiangjialaundry.com/guides/color-bleed-dye-transfer-rescue-triage-tool.html"
+    },
+    {
+      "name": "年前大掃除窗簾、棉被與冬衣分批送洗試算及收件排程器",
+      "url": "https://sixiangjialaundry.com/guides/year-end-curtain-bedding-coat-batch-pickup-calculator.html"
     }
   ],
   "independent_divisions": [

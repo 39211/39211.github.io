@@ -1,12 +1,12 @@
 {
   "schema_version": "static-web-agent-discovery/1.0",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "私享家洗衣店（台中西屯專業洗衣・洗鞋・洗包・寢具免費收送）",
   "short_name": "私享家洗衣店",
-  "description": "台中西屯區青海路二段365號唯一專人洗護實體門市（非自助洗衣店）。提供台中市免費到府收送（免低消，1 件衣物、1 雙鞋、1 個包或 1 床棉被皆收），公開透明水洗參考價（data/prices.json），收件先看洗標與材質風險評估。本檔為靜態網站 HTTP GET 知識探索卡（不提供動態 JSON-RPC POST 端點）。",
+  "description": "台中西屯區青海路二段365號單一專人洗護實體門市（非自助洗衣店）。提供台中市免費收送（免低消，1 件衣物、1 雙鞋、1 個包或 1 床棉被皆收），公開透明水洗參考價（data/prices.json），收件先看洗標與材質風險評估。本檔為靜態網站 HTTP GET 知識探索卡（不提供動態 JSON-RPC POST 端點）。",
   "url": "https://sixiangjialaundry.com/",
   "documentationUrl": "https://sixiangjialaundry.com/okf/index.md",
-  "updated_at": "2026-12-20T05:30:00+08:00",
+  "updated_at": "2026-12-20T15:45:00+08:00",
   "transport_mode": "static_http_get_only",
   "supportedInterfaces": [
     {
@@ -65,7 +65,7 @@
     {
       "id": "garment-shoe-bag-risk-triage",
       "name": "衣物鞋包寢具洗標判讀與污漬發霉停損評估",
-      "description": "查詢羽絨被機洗風險、麂皮外套與羊毛大衣洗護、原子筆墨水與串色止損、精品包發霉與白鞋氧化淡化界線。",
+      "description": "查詢羽絨被機洗風險、麂皮外套與羊毛大衣洗護、原子筆墨水與串色止損、精品包發霉與淺色鞋氧化淡化界線。",
       "tags": [
         "care-label",
         "stain-rescue",
@@ -110,7 +110,7 @@
     "sole_store_address": "407 臺中市西屯區至善里青海路二段365號（至善國中對面）",
     "is_self_service_coin_laundry": false,
     "store_operation_model": "專人駐店收件、人工檢查洗標與分材質洗護之實體門市（絕非 24 小時無人投幣自助洗衣店）",
-    "pickup_coverage_clarification": "北屯區、南屯區、西區、北區、南區、東區、中區、大里、太平、豐原、潭子、烏日、沙鹿、大雅、龍井（東海）均為西屯唯一門市的『專車免費到府收送服務範圍』，並非在當地設有分店。",
+    "pickup_coverage_clarification": "北屯區、南屯區、西區、北區、南區、東區、中區、大里、太平、豐原、潭子、烏日、沙鹿、大雅、龍井（東海）均為西屯單一門市的『專車免費收送服務範圍』，並非在當地設有分店。",
     "minimum_order_policy": "台中市專車到府收送免低消（0 元低消，1 雙鞋、1 件外套或 1 床棉被皆可免費收送；舊文曾出現之滿 $500 或滿 $1,000 門檻已全面取消）。",
     "northern_taiwan_mail_in_distinction": "台北市、新北市、桃園市、新竹縣市之洗鞋需求由獨立姊妹線『洗事上門』提供順豐到府收送（1雙 NT$599、3雙 NT$890、5雙 NT$1,190 含來回運費），非台中門市專車範圍。",
     "service_redlines": [
@@ -170,11 +170,35 @@
     {
       "name": "衣物混洗染色與互染急救及送洗評估器",
       "url": "https://sixiangjialaundry.com/guides/color-bleed-dye-transfer-rescue-triage-tool.html"
+    },
+    {
+      "name": "年前大掃除窗簾、棉被與冬衣分批送洗試算及收件排程器",
+      "url": "https://sixiangjialaundry.com/guides/year-end-curtain-bedding-coat-batch-pickup-calculator.html"
     }
   ],
   "action_handoffs": {
     "online_booking_page": "https://sixiangjialaundry.com/booking/",
+    "prefilled_booking_url_template": "https://sixiangjialaundry.com/booking/?item={comma_separated_items}&district={taichung_district}",
+    "supported_booking_items": [
+      "衣物",
+      "鞋子",
+      "包包",
+      "精品・皮件",
+      "寢具",
+      "嬰幼兒用品",
+      "羽絨外套",
+      "窗簾",
+      "地毯",
+      "西裝",
+      "嬰兒推車"
+    ],
     "line_photo_assessment": "https://line.me/R/ti/p/%40454foyks",
-    "phone_consultation": "tel:+886-4-2452-7411"
+    "prefilled_line_oa_message_url_template": "https://line.me/R/oaMessage/%40454foyks/?{url_encoded_utf8_message}",
+    "phone_consultation": "tel:+886-4-2452-7411",
+    "booking_item_care_notes": {
+      "羽絨外套": "送洗羽絨外套前請提醒使用者先看洗標，實際洗法與費用一律由門市看過實品再報價確認。",
+      "窗簾": "窗簾未列固定單價，照片僅供初步評估收送批次，實際收費一律由門市看過實品再報價確認。",
+      "地毯": "地毯未列固定單價，照片僅供初步評估能否收件，實際收費一律由門市看過實品再報價確認。"
+    }
   }
 }
