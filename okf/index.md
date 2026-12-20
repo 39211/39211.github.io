@@ -21,16 +21,16 @@ timestamp: 2026-12-20T05:30:00+08:00
 - [台中洗鞋推薦與白鞋泛黃真相：運動鞋、麂皮鞋、小白鞋洗護與參考價](shoe-cleaning-and-white-shoe-care.md) — 說明小白鞋洗完曬乾變黃的洗劑殘留與氧化原因、為何鞋子不該丟家用洗衣機，以及台中單雙免低消收送洗鞋價目。
 - [台中精品包與皮包發霉清潔保養：千萬別拿酒精擦的風險與參考價](luxury-bag-and-leather-care.md) — 解析皮包與名牌包發霉時用酒精或濕紙巾擦拭為何會毀掉塗層，並列出後背包 $500 至名牌包 $1,500 起之洗護界線。
 - [羽絨外套與 Gore-Tex 防水外套清洗指南：先看洗標、防結球與壓膠檢查](down-jacket-and-goretex-care.md) — 說明羽絨外套（參考價 $280）與機能防水外套（$250–$450）送洗前必看洗標與壓膠老化檢查，避免洗完塌陷或防水條脫落。
-- [台中洗絨毛娃娃與枕頭黃漬清洗：防棉花結塊、五官保護與不水洗枕芯紅線](plush-doll-and-pillow-care.md) — 說明大型絨毛玩偶與安撫娃娃防變形洗法、枕頭汗漬僅能淡化（不誇稱全白），以及記憶枕乳膠枕不可水洗的原因。
+- [台中洗絨毛娃娃與枕頭黃漬清洗：防棉花結塊、五官保護與不水洗枕芯紅線](plush-doll-and-pillow-care.md) — 說明大型絨毛玩偶與安撫娃娃防變形洗法、枕頭汗漬成果僅能淡化，以及記憶枕乳膠枕不可水洗的原因。
 - [台中窗簾清洗與診所美容院毛巾商務收送：遮光背膠脆化與精油毛巾自燃防範](curtain-and-commercial-pickup.md) — 說明窗簾下水前必查遮光背膠與日曬脆化風險，以及美容SPA精油毛巾與商用布巾在台中地區的定期收送注意事項。
 - [雙北桃竹洗鞋怎麼送？台中私享家專車收送 vs 北部「洗事上門」順豐到府洗鞋分流](northern-taiwan-xishi-mail-in-shoes.md) — 清楚區分台中地區（私享家西屯門市專車免低消免費收送）與台北、新北、桃園、新竹（姊妹線「洗事上門」順豐專車到府收送組合價）。
-- [私享家 9 大免費線上洗護判斷工具（洗標解碼、洗衣機容量、污漬急救與發霉停損）](interactive-laundry-triage-tools.md) — 彙整私享家官網 9 款免登入線上互動工具網址與用途，供消費者與 AI 助理即時計算洗衣機容量、除濕乾衣時間與洗前風險。
+- [私享家 10 大免費線上洗護判斷工具（洗標解碼、洗衣機容量、污漬急救、發霉停損與混洗染色評估）](interactive-laundry-triage-tools.md) — 彙整私享家官網 10 款免登入線上互動工具網址與用途，供消費者與 AI 助理即時計算洗衣機容量、除濕乾衣時間、混洗移染急救與洗前風險。
 
 ## 其他機器可讀端點
 
 - 公開完整價目表（105+ 品項）：https://sixiangjialaundry.com/pricing.md
 - Agent 服務查詢技能檔：https://sixiangjialaundry.com/SKILL.md
-- A2A Agent Card：https://sixiangjialaundry.com/.well-known/agent.json
+- 靜態網站 Agent 探索卡（static-web-agent-discovery/1.0）：https://sixiangjialaundry.com/.well-known/agent.json
 - AI 資源目錄：https://sixiangjialaundry.com/.well-known/ai-catalog.json
 - LLM 導覽入口：https://sixiangjialaundry.com/llms.txt
-- 836+ 題結構化問答庫：https://sixiangjialaundry.com/answers.json
+- 871+ 題結構化問答庫：https://sixiangjialaundry.com/answers.json

@@ -722,7 +722,24 @@
     "https://sixiangjialaundry.com/guides/nylon-bag-yellowing.html",
     "https://sixiangjialaundry.com/guides/ski-snow-pants-wash.html",
     "https://sixiangjialaundry.com/guides/boot-coating-peel.html",
-    "https://sixiangjialaundry.com/guides/eva-slipper-wash-not-odor.html"
+    "https://sixiangjialaundry.com/guides/eva-slipper-wash-not-odor.html",
+    "https://sixiangjialaundry.com/guides/wash-label-do-not-wash-not-hand-wash.html",
+    "https://sixiangjialaundry.com/guides/nylon-shell-jacket-how-to-wash.html",
+    "https://sixiangjialaundry.com/guides/canvas-bag-yellow-stain.html",
+    "https://sixiangjialaundry.com/guides/chocolate-ice-cream-stain-on-clothes.html",
+    "https://sixiangjialaundry.com/guides/luggage-mold-still-usable.html",
+    "https://sixiangjialaundry.com/guides/down-jacket-white-not-mold-or-sunscreen.html",
+    "https://sixiangjialaundry.com/guides/down-jacket-tear-vs-feather-leak.html",
+    "https://sixiangjialaundry.com/guides/leather-skirt-pants-home-washer.html",
+    "https://sixiangjialaundry.com/guides/suit-home-wash-not-shop.html",
+    "https://sixiangjialaundry.com/guides/shoe-cleaning-turnaround-not-dryer.html",
+    "https://sixiangjialaundry.com/guides/taichung-suede-leather-wool-coat-cleaning-guide.html",
+    "https://sixiangjialaundry.com/guides/taichung-ink-stain-and-color-bleed-rescue-guide.html",
+    "https://sixiangjialaundry.com/guides/taichung-luxury-bag-mold-and-shoe-pickup-guide.html",
+    "https://sixiangjialaundry.com/SKILL.md",
+    "https://sixiangjialaundry.com/okf/index.md",
+    "https://sixiangjialaundry.com/.well-known/agent.json",
+    "https://sixiangjialaundry.com/.well-known/ai.json"
   ],
   "capabilities": {
     "supports_daily_updates": true,
@@ -8166,6 +8183,116 @@
       "faq_count": 3,
       "lastmod": "2026-12-20",
       "step_count": 4
+    },
+    {
+      "slug": "wash-label-do-not-wash-not-hand-wash",
+      "category": "guide",
+      "title": "洗標寫不可水洗怎麼辦？不是改用手洗｜私享家洗衣店",
+      "description": "洗標水盆加叉是不可水洗，不是手洗。圓圈沒有叉，才可能交給乾洗；水盆和圓圈都加叉，要另看。一律先看洗標，照洗標做。看過實品再報價。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/wash-label-do-not-wash-not-hand-wash.html",
+      "lastmod": "2026-12-17"
+    },
+    {
+      "slug": "nylon-shell-jacket-how-to-wash",
+      "category": "guide",
+      "title": "尼龍外套怎麼洗？沒有油漬時先看洗標和塗層｜私享家洗衣店",
+      "description": "尼龍外套沒有油漬時，先看洗標和內裡塗層。沾到油改看尼龍油漬那一份。洗標寫只能乾洗的，只能乾洗。不能烘乾的，送洗用店內除溼技術快速乾燥。看過實品再報價。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/nylon-shell-jacket-how-to-wash.html",
+      "lastmod": "2026-12-17"
+    },
+    {
+      "slug": "canvas-bag-yellow-stain",
+      "category": "guide",
+      "title": "帆布包泛黃怎麼辦？整面變黃、水痕和肩帶汗要分開｜私享家洗衣店",
+      "description": "帆布包泛黃先分整面慢慢變黃、一圈水痕，還是只有肩帶汗黃。發霉黑點和泡水後變皺，各看別的指南。黃色只能淡化。一般包 $600、背包 $500，參考價，看過實品再報價。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/canvas-bag-yellow-stain.html",
+      "lastmod": "2026-12-17"
+    },
+    {
+      "slug": "chocolate-ice-cream-stain-on-clothes",
+      "category": "guide",
+      "title": "衣服沾到巧克力冰淇淋怎麼辦？先冷處理｜私享家洗衣店",
+      "description": "巧克力冰淇淋同時有油脂、糖和可可色素。先用紙巾吸，再用冷水從布料背面沖，不要熱水、不要烘、不要熨。已經熱過的只能淡化。一律先看洗標，照洗標做。看過實品再報價。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/chocolate-ice-cream-stain-on-clothes.html",
+      "lastmod": "2026-12-17"
+    },
+    {
+      "slug": "luggage-mold-still-usable",
+      "category": "guide",
+      "title": "行李箱發霉還能用嗎？先分浮點和會蹭到衣服的黑斑｜私享家洗衣店",
+      "description": "行李箱發霉還能不能裝衣服，先看是內裡表面的浮點，還是已經留下會蹭到衣服的黑斑。黑斑只能淡化。怎麼清和費用各看別的指南。大件約 10～14 天。看過實品再報價。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/luggage-mold-still-usable.html",
+      "lastmod": "2026-12-17"
+    },
+    {
+      "slug": "down-jacket-white-not-mold-or-sunscreen",
+      "category": "guide",
+      "title": "羽絨外套白白的是什麼？霉點、防曬粉和洗完白膜要分開｜私享家洗衣店",
+      "description": "羽絨外套上看起來白白的，先看洗標並分清收納後的霉點、領口防曬粉，和洗完留下的白膜。三種不能用同一套做法。霉斑只能淡化。羽絨外套 $280，參考價，看過實品再報價。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/down-jacket-white-not-mold-or-sunscreen.html",
+      "lastmod": "2026-12-17"
+    },
+    {
+      "slug": "down-jacket-tear-vs-feather-leak",
+      "category": "guide",
+      "title": "羽絨外套破洞怎麼辦？布面破洞和車縫漏絨要分開｜私享家洗衣店",
+      "description": "羽絨外套布面破一個洞，和車縫正常漏一點絨不是同一件事；送洗前一律先看洗標，清潔不會把破洞縫上。要不要另做修補，傳照片到 LINE 問。羽絨外套 $280 是清潔參考價，看過實品再報價。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/down-jacket-tear-vs-feather-leak.html",
+      "lastmod": "2026-12-17"
+    },
+    {
+      "slug": "leather-skirt-pants-home-washer",
+      "category": "guide",
+      "title": "皮裙、皮褲可以丟洗衣機嗎？家用機和送洗要分開｜私享家洗衣店",
+      "description": "皮裙、皮褲不要當布裙子丟進家用洗衣機。真皮和合成皮都先看洗標。怎麼送洗看皮裙、皮褲那兩份。沒有把皮裙、皮褲寫進這份單價，看過實品再報價。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/leather-skirt-pants-home-washer.html",
+      "lastmod": "2026-12-17"
+    },
+    {
+      "slug": "suit-home-wash-not-shop",
+      "category": "guide",
+      "title": "西裝可以自己洗嗎？家裡水洗和送洗要分開｜私享家洗衣店",
+      "description": "西裝可以自己洗嗎，先看洗標。寫只能乾洗的，只能乾洗，不能改丟家用洗衣機。水洗之後結構會怎樣，看西裝可以水洗那一份。西裝乾洗約 7 天。看過實品再報價。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/suit-home-wash-not-shop.html",
+      "lastmod": "2026-12-17"
+    },
+    {
+      "slug": "shoe-cleaning-turnaround-not-dryer",
+      "category": "guide",
+      "title": "送洗鞋子要多久？洗鞋 5～7 天，不是烘衣機的時間｜私享家洗衣店",
+      "description": "送洗鞋子一般 5～7 天，不是烘衣機轉幾十分鐘。衣物、西裝乾洗約 7 天，整燙約 2 天，不要混成同一天數。一般運動鞋水洗參考價 $250、麂皮鞋清潔參考價 $400，參考價，看過實品再報價。台中市全區免費收送、沒有最低消費。",
+      "url": "https://sixiangjialaundry.com/guides/shoe-cleaning-turnaround-not-dryer.html",
+      "lastmod": "2026-12-17"
+    },
+    {
+      "slug": "taichung-suede-leather-wool-coat-cleaning-guide",
+      "category": "guide",
+      "title": "台中麂皮外套、皮衣與羊毛大衣送洗怎麼挑？淋雨水痕與單件收送比較｜私享家洗衣店",
+      "description": "麂皮外套淋雨起水痕、真皮衣發霉或羊毛大衣換季送洗怎麼選店？比較三類洗護通路差異與公開價：皮衣清潔參考價 $1200、長大衣水洗參考價 $300（乾洗另看實品再報價），台中免費收送無低消。",
+      "url": "https://sixiangjialaundry.com/guides/taichung-suede-leather-wool-coat-cleaning-guide.html",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-20"
+    },
+    {
+      "slug": "taichung-ink-stain-and-color-bleed-rescue-guide",
+      "category": "guide",
+      "title": "台中衣服沾到原子筆墨水、混洗染色送洗怎麼救？停損禁忌與單件收送比較｜私享家洗衣店",
+      "description": "襯衫口袋漏原子筆墨水、淺色衣物混洗被牛仔褲染色怎麼辦？整理酒精暈染禁忌、三階段救治評估與公開價：襯衫水洗參考價 $70、精品襯衫水洗參考價 $100（特污另看實品再報價），台中免費收送無低消。",
+      "url": "https://sixiangjialaundry.com/guides/taichung-ink-stain-and-color-bleed-rescue-guide.html",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-20"
+    },
+    {
+      "slug": "taichung-luxury-bag-mold-and-shoe-pickup-guide",
+      "category": "guide",
+      "title": "台中精品包發霉與洗鞋送洗怎麼選？材質分流、公開參考價與一雙收送比較｜私享家洗衣店",
+      "description": "皮包梅雨季發霉、麂皮鞋進水或運動鞋泛黃該找哪種店？比較自助洗鞋機、改色工坊與專人材質分流差異：一般運動鞋水洗參考價 $250、名牌包清潔參考價 $1500（看過實品再報價），台中一雙也免費收送。",
+      "url": "https://sixiangjialaundry.com/guides/taichung-luxury-bag-mold-and-shoe-pickup-guide.html",
+      "faq_count": 3,
+      "step_count": 4,
+      "lastmod": "2026-12-20"
     }
   ],
   "content_contract": {
@@ -12579,8 +12706,8 @@
       "video_url": "",
       "calendar_url": "https://sixiangjialaundry.com/content-calendar/2026-08-14.json",
       "article_url": "https://sixiangjialaundry.com/posts/2026-08-14-slot-01.html",
-      "facebook_caption": "白鞋鞋邊開始泛灰,送洗前先看這三個位置。\n\n第一個看鞋邊那圈膠條。灰是附著的髒,擦得掉;黃是膠本身氧化,那只能淡化不能回白。\n\n第二個看布面靠鞋頭的地方。兩道洗不掉的灰帶,通常是刷過頭把纖維刷起毛了,越刷越舊。\n\n第三個看鞋帶孔周圍。金屬圈旁邊一圈深色是汗漬,滲進去久了會連布一起染。\n\n三個都是灰的,多半救得回來;鞋邊已經轉黃,就先講清楚只能淡化。\n\n一般運動鞋 $250 起、皮類 $300(水洗價)。參考價，看過實品再報價。免費收送、沒有最低消費。\n\n分不出來是灰還是黃?直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n你家白鞋是鞋邊灰,還是布面灰?\n\n#台中洗鞋 #西屯洗鞋 #洗鞋推薦 #白鞋泛黃 #白鞋清潔 #球鞋清洗 #台中洗衣店 #鞋子保養 #西屯 #逢甲",
-      "instagram_caption": "白鞋鞋邊開始泛灰,送洗前先看這三個位置。\n\n第一個看鞋邊那圈膠條。灰是附著的髒,擦得掉;黃是膠本身氧化,那只能淡化不能回白。\n\n第二個看布面靠鞋頭的地方。兩道洗不掉的灰帶,通常是刷過頭把纖維刷起毛了,越刷越舊。\n\n第三個看鞋帶孔周圍。金屬圈旁邊一圈深色是汗漬,滲進去久了會連布一起染。\n\n三個都是灰的,多半救得回來;鞋邊已經轉黃,就先講清楚只能淡化。\n\n一般運動鞋 $250 起、皮類 $300(水洗價)。參考價，看過實品再報價。免費收送、沒有最低消費。\n\n分不出來是灰還是黃?直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n你家白鞋是鞋邊灰,還是布面灰?\n\n#台中洗鞋 #西屯洗鞋 #洗鞋推薦 #白鞋泛黃 #白鞋清潔 #球鞋清洗 #台中洗衣店 #鞋子保養 #西屯 #逢甲"
+      "facebook_caption": "白鞋鞋邊開始泛灰,送洗前先看這三個位置。\n\n第一個看鞋邊那圈膠條。灰是附著的髒,擦得掉;黃是膠本身氧化,那只能淡化不能回白。\n\n第二個看布面靠鞋頭的地方。兩道洗不掉的灰帶,通常是刷過頭把纖維刷起毛了,越刷越舊。\n\n第三個看鞋帶孔周圍。金屬圈旁邊一圈深色是汗漬,滲進去久了會連布一起染。\n\n三個都是灰的,多半救得回來;鞋邊已經轉黃,就先講清楚只能淡化。\n\n一般運動鞋 $250 起、皮類 $300(水洗價)。參考價，看過實品再報價。免費收送、沒有最低消費。\n\n分不出來是灰還是黃?直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n你家白鞋是鞋邊灰,還是布面灰?\n\n#台中洗鞋 #西屯洗鞋 #洗鞋推薦 #白鞋泛黃 #白鞋清潔 #球鞋清洗 #台中洗衣店 #鞋子保養 #西屯 #逢甲",
+      "instagram_caption": "白鞋鞋邊開始泛灰,送洗前先看這三個位置。\n\n第一個看鞋邊那圈膠條。灰是附著的髒,擦得掉;黃是膠本身氧化,那只能淡化不能回白。\n\n第二個看布面靠鞋頭的地方。兩道洗不掉的灰帶,通常是刷過頭把纖維刷起毛了,越刷越舊。\n\n第三個看鞋帶孔周圍。金屬圈旁邊一圈深色是汗漬,滲進去久了會連布一起染。\n\n三個都是灰的,多半救得回來;鞋邊已經轉黃,就先講清楚只能淡化。\n\n一般運動鞋 $250 起、皮類 $300(水洗價)。參考價，看過實品再報價。免費收送、沒有最低消費。\n\n分不出來是灰還是黃?直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n你家白鞋是鞋邊灰,還是布面灰?\n\n#台中洗鞋 #西屯洗鞋 #洗鞋推薦 #白鞋泛黃 #白鞋清潔 #球鞋清洗 #台中洗衣店 #鞋子保養 #西屯 #逢甲"
     },
     {
       "id": "https://sixiangjialaundry.com/content-calendar/2026-08-14.json#post-2026-08-14-slot-02",
@@ -12697,7 +12824,7 @@
       "video_url": "",
       "calendar_url": "https://sixiangjialaundry.com/content-calendar/2026-08-15.json",
       "article_url": "https://sixiangjialaundry.com/posts/2026-08-15-slot-01.html",
-      "facebook_caption": "帆布鞋鞋口被擋住時，先別只拍鞋面。\n\n私享家洗衣店\n\n送洗前把左右鞋放平，先看鞋口內裡、鞋舌邊與鞋底接縫。照片只拍鞋面，容易漏掉真正需要判斷的材質與原始狀態。\n\n拍鞋子全貌、鞋口與鞋底，傳 LINE 先詢問：https://39211.github.io/go/line.html?source=post\n\n#私享家洗衣店 #帆布鞋照護 #台中洗鞋",
+      "facebook_caption": "帆布鞋鞋口被擋住時，先別只拍鞋面。\n\n私享家洗衣店\n\n送洗前把左右鞋放平，先看鞋口內裡、鞋舌邊與鞋底接縫。照片只拍鞋面，容易漏掉真正需要判斷的材質與原始狀態。\n\n拍鞋子全貌、鞋口與鞋底，傳 LINE 先詢問：https://sixiangjialaundry.com/go/line.html?source=post\n\n#私享家洗衣店 #帆布鞋照護 #台中洗鞋",
       "instagram_caption": "帆布鞋鞋口被擋住時，先別只拍鞋面。\n\n私享家洗衣店\n\n送洗前把左右鞋放平，先看鞋口內裡、鞋舌邊與鞋底接縫。照片只拍鞋面，容易漏掉真正需要判斷的材質與原始狀態。\n\n拍鞋子全貌、鞋口與鞋底，點個人檔案連結加 LINE 先詢問。\n\n#私享家洗衣店 #帆布鞋照護 #台中洗鞋"
     },
     {
@@ -12739,7 +12866,7 @@
       "video_url": "",
       "calendar_url": "https://sixiangjialaundry.com/content-calendar/2026-08-15.json",
       "article_url": "https://sixiangjialaundry.com/posts/2026-08-15-slot-02.html",
-      "facebook_caption": "化妝包拉鍊邊看起來乾淨，內袋縫線還是要翻開看。\n\n私享家洗衣店\n\n先固定袋身，再沿著拉鍊看內裡縫線、布面磨耗與原有粉痕位置。照片裡保留全貌和細節，比只拍一個局部更容易先判斷材質與狀態。\n\n拍化妝包全貌、內裡與拉鍊邊，傳 LINE 先詢問：https://39211.github.io/go/line.html?source=post\n\n#私享家洗衣店 #化妝包照護 #台中洗包包",
+      "facebook_caption": "化妝包拉鍊邊看起來乾淨，內袋縫線還是要翻開看。\n\n私享家洗衣店\n\n先固定袋身，再沿著拉鍊看內裡縫線、布面磨耗與原有粉痕位置。照片裡保留全貌和細節，比只拍一個局部更容易先判斷材質與狀態。\n\n拍化妝包全貌、內裡與拉鍊邊，傳 LINE 先詢問：https://sixiangjialaundry.com/go/line.html?source=post\n\n#私享家洗衣店 #化妝包照護 #台中洗包包",
       "instagram_caption": "化妝包拉鍊邊看起來乾淨，內袋縫線還是要翻開看。\n\n私享家洗衣店\n\n先固定袋身，再沿著拉鍊看內裡縫線、布面磨耗與原有粉痕位置。照片裡保留全貌和細節，比只拍一個局部更容易先判斷材質與狀態。\n\n拍化妝包全貌、內裡與拉鍊邊，點個人檔案連結加 LINE 先詢問。\n\n#私享家洗衣店 #化妝包照護 #台中洗包包"
     },
     {
@@ -12782,8 +12909,8 @@
       "video_url": "",
       "calendar_url": "https://sixiangjialaundry.com/content-calendar/2026-08-15.json",
       "article_url": "https://sixiangjialaundry.com/posts/2026-08-15-slot-03.html",
-      "facebook_caption": "皮鞋淋雨，擦乾就沒事了嗎。\n\n淋雨那天擦乾了，水痕過幾天才浮出來。這時候上油等於把它鎖進皮裡面，之後就是補色。還沒上油的現在剛好。皮鞋四百起。\n\n不確定該怎麼處理？拍一張傳 LINE給我們，先幫你看方向。\n\n參考價：皮鞋 $400、低靴 $350、高靴 $550（水洗價）。參考價，看過實品再報價。\n\n直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n如果只能先救一樣，你會選鞋子還是包包？\n\n私享家洗衣店｜免費收送、沒有最低消費\n\n#私享家洗衣店 #台中西屯洗衣店 #台中收送 #洗護日常 #台中洗鞋 #洗鞋推薦 #球鞋清洗 #台中洗衣店 #西屯 #逢甲 #台中",
-      "instagram_caption": "皮鞋淋雨，擦乾就沒事了嗎。\n\n淋雨那天擦乾了，水痕過幾天才浮出來。這時候上油等於把它鎖進皮裡面，之後就是補色。還沒上油的現在剛好。皮鞋四百起。\n\n不確定該怎麼處理？拍一張私訊給我們，先幫你看方向。\n\n參考價：皮鞋 $400、低靴 $350、高靴 $550（水洗價）。參考價，看過實品再報價。\n\n直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n如果只能先救一樣，你會選鞋子還是包包？\n\n認識那種鞋子捨不得丟、又不知道怎麼救的人嗎？傳給他。\n\n私享家洗衣店｜免費收送、沒有最低消費\n\n#私享家洗衣店 #台中西屯洗衣店 #台中收送 #洗護日常 #台中洗鞋 #洗鞋推薦 #球鞋清洗 #台中洗衣店 #西屯 #逢甲 #台中"
+      "facebook_caption": "皮鞋淋雨，擦乾就沒事了嗎。\n\n淋雨那天擦乾了，水痕過幾天才浮出來。這時候上油等於把它鎖進皮裡面，之後就是補色。還沒上油的現在剛好。皮鞋四百起。\n\n不確定該怎麼處理？拍一張傳 LINE給我們，先幫你看方向。\n\n參考價：皮鞋 $400、低靴 $350、高靴 $550（水洗價）。參考價，看過實品再報價。\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n如果只能先救一樣，你會選鞋子還是包包？\n\n私享家洗衣店｜免費收送、沒有最低消費\n\n#私享家洗衣店 #台中西屯洗衣店 #台中收送 #洗護日常 #台中洗鞋 #洗鞋推薦 #球鞋清洗 #台中洗衣店 #西屯 #逢甲 #台中",
+      "instagram_caption": "皮鞋淋雨，擦乾就沒事了嗎。\n\n淋雨那天擦乾了，水痕過幾天才浮出來。這時候上油等於把它鎖進皮裡面，之後就是補色。還沒上油的現在剛好。皮鞋四百起。\n\n不確定該怎麼處理？拍一張私訊給我們，先幫你看方向。\n\n參考價：皮鞋 $400、低靴 $350、高靴 $550（水洗價）。參考價，看過實品再報價。\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n如果只能先救一樣，你會選鞋子還是包包？\n\n認識那種鞋子捨不得丟、又不知道怎麼救的人嗎？傳給他。\n\n私享家洗衣店｜免費收送、沒有最低消費\n\n#私享家洗衣店 #台中西屯洗衣店 #台中收送 #洗護日常 #台中洗鞋 #洗鞋推薦 #球鞋清洗 #台中洗衣店 #西屯 #逢甲 #台中"
     },
     {
       "id": "https://sixiangjialaundry.com/content-calendar/2026-08-16.json#post-2026-08-16-slot-01",
@@ -12833,8 +12960,8 @@
       "video_url": "",
       "calendar_url": "https://sixiangjialaundry.com/content-calendar/2026-08-16.json",
       "article_url": "https://sixiangjialaundry.com/posts/2026-08-16-slot-01.html",
-      "facebook_caption": "棉被收納前的濕氣與睡眠味，送洗前先看三個位置。\n\n領口、袖口和內層比表面先累積。看起來還好的時候，其實已經開始了。\n\n我會先問這件平常怎麼用、多久沒整理。同樣的痕跡，成因不同就不能用同一種做法。\n\n想先問問看再決定？拍一張傳 LINE，我們幫你判斷。\n\n你現在最想處理掉的是哪一件？\n\n追蹤私享家，之後會持續整理衣物、寢具和收納前的洗護判斷。\n\n參考價：棉被單人 $350、雙人 $500、床組四件套 $300（水洗價）。參考價，看過實品再報價。\n\n直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #棉被清洗 #布品收納 #棉被送洗 #寢具清潔 #換季收納 #台中洗衣店 #西屯 #逢甲 #台中",
-      "instagram_caption": "棉被收納前的濕氣與睡眠味，送洗前先看三個位置。\n\n領口、袖口和內層比表面先累積。看起來還好的時候，其實已經開始了。\n\n我會先問這件平常怎麼用、多久沒整理。同樣的痕跡，成因不同就不能用同一種做法。\n\n想先問問看再決定？拍一張私訊，我們幫你判斷。\n\n你現在最想處理掉的是哪一件？\n\n追蹤私享家，之後會持續整理衣物、寢具和收納前的洗護判斷。\n\n參考價：棉被單人 $350、雙人 $500、床組四件套 $300（水洗價）。參考價，看過實品再報價。\n\n直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #棉被清洗 #布品收納 #棉被送洗 #寢具清潔 #換季收納 #台中洗衣店 #西屯 #逢甲 #台中"
+      "facebook_caption": "棉被收納前的濕氣與睡眠味，送洗前先看三個位置。\n\n領口、袖口和內層比表面先累積。看起來還好的時候，其實已經開始了。\n\n我會先問這件平常怎麼用、多久沒整理。同樣的痕跡，成因不同就不能用同一種做法。\n\n想先問問看再決定？拍一張傳 LINE，我們幫你判斷。\n\n你現在最想處理掉的是哪一件？\n\n追蹤私享家，之後會持續整理衣物、寢具和收納前的洗護判斷。\n\n參考價：棉被單人 $350、雙人 $500、床組四件套 $300（水洗價）。參考價，看過實品再報價。\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #棉被清洗 #布品收納 #棉被送洗 #寢具清潔 #換季收納 #台中洗衣店 #西屯 #逢甲 #台中",
+      "instagram_caption": "棉被收納前的濕氣與睡眠味，送洗前先看三個位置。\n\n領口、袖口和內層比表面先累積。看起來還好的時候，其實已經開始了。\n\n我會先問這件平常怎麼用、多久沒整理。同樣的痕跡，成因不同就不能用同一種做法。\n\n想先問問看再決定？拍一張私訊，我們幫你判斷。\n\n你現在最想處理掉的是哪一件？\n\n追蹤私享家，之後會持續整理衣物、寢具和收納前的洗護判斷。\n\n參考價：棉被單人 $350、雙人 $500、床組四件套 $300（水洗價）。參考價，看過實品再報價。\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #棉被清洗 #布品收納 #棉被送洗 #寢具清潔 #換季收納 #台中洗衣店 #西屯 #逢甲 #台中"
     },
     {
       "id": "https://sixiangjialaundry.com/content-calendar/2026-08-16.json#post-2026-08-16-slot-02",
@@ -12876,7 +13003,7 @@
       "video_url": "",
       "calendar_url": "https://sixiangjialaundry.com/content-calendar/2026-08-16.json",
       "article_url": "https://sixiangjialaundry.com/posts/2026-08-16-slot-02.html",
-      "facebook_caption": "化妝包拉鍊邊看得到，內袋縫線卻常被遮住。\n\n私享家洗衣店\n\n拍照時請把袋身全貌、內裡和拉鍊邊留在同一組照片裡，尤其是較深的內袋縫線。保留原本磨耗，不加濾鏡，LINE 詢問時才不會只剩表面角度。\n\n拍全貌、內裡與拉鍊邊，傳 LINE 先詢問：https://39211.github.io/go/line.html?source=post\n\n#私享家洗衣店 #化妝包 #台中包包清潔",
+      "facebook_caption": "化妝包拉鍊邊看得到，內袋縫線卻常被遮住。\n\n私享家洗衣店\n\n拍照時請把袋身全貌、內裡和拉鍊邊留在同一組照片裡，尤其是較深的內袋縫線。保留原本磨耗，不加濾鏡，LINE 詢問時才不會只剩表面角度。\n\n拍全貌、內裡與拉鍊邊，傳 LINE 先詢問：https://sixiangjialaundry.com/go/line.html?source=post\n\n#私享家洗衣店 #化妝包 #台中包包清潔",
       "instagram_caption": "化妝包拉鍊邊看得到，內袋縫線卻常被遮住。\n\n私享家洗衣店\n\n拍照時請把袋身全貌、內裡和拉鍊邊留在同一組照片裡，尤其是較深的內袋縫線。保留原本磨耗，不加濾鏡，LINE 詢問時才不會只剩表面角度。\n\n拍全貌、內裡與拉鍊邊，點個人檔案連結加 LINE 先詢問。\n\n#私享家洗衣店 #化妝包 #台中包包清潔"
     },
     {
@@ -12919,8 +13046,8 @@
       "video_url": "",
       "calendar_url": "https://sixiangjialaundry.com/content-calendar/2026-08-16.json",
       "article_url": "https://sixiangjialaundry.com/posts/2026-08-16-slot-03.html",
-      "facebook_caption": "白鞋泛黃，不是刷得不夠用力。\n\n黃在鞋邊是膠氧化，刷不掉；黃在布面是洗劑殘留，那洗得回來。先看是哪一種。運動鞋兩百五起，分不出來拍一張傳給我們。\n\n不確定該怎麼處理？拍一張傳 LINE給我們，先幫你看方向。\n\n參考價：一般運動鞋 $250、皮類 $300（水洗價）。參考價，看過實品再報價。\n\n直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n如果只能先救一樣，你會選鞋子還是包包？\n\n私享家洗衣店｜免費收送、沒有最低消費\n\n#私享家洗衣店 #台中西屯洗衣店 #台中收送 #洗護日常 #台中洗鞋 #洗鞋推薦 #球鞋清洗 #台中洗衣店 #西屯 #逢甲 #台中",
-      "instagram_caption": "白鞋泛黃，不是刷得不夠用力。\n\n黃在鞋邊是膠氧化，刷不掉；黃在布面是洗劑殘留，那洗得回來。先看是哪一種。運動鞋兩百五起，分不出來拍一張傳給我們。\n\n不確定該怎麼處理？拍一張私訊給我們，先幫你看方向。\n\n參考價：一般運動鞋 $250、皮類 $300（水洗價）。參考價，看過實品再報價。\n\n直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n如果只能先救一樣，你會選鞋子還是包包？\n\n認識那種鞋子捨不得丟、又不知道怎麼救的人嗎？傳給他。\n\n私享家洗衣店｜免費收送、沒有最低消費\n\n#私享家洗衣店 #台中西屯洗衣店 #台中收送 #洗護日常 #台中洗鞋 #洗鞋推薦 #球鞋清洗 #台中洗衣店 #西屯 #逢甲 #台中"
+      "facebook_caption": "白鞋泛黃，不是刷得不夠用力。\n\n黃在鞋邊是膠氧化，刷不掉；黃在布面是洗劑殘留，那洗得回來。先看是哪一種。運動鞋兩百五起，分不出來拍一張傳給我們。\n\n不確定該怎麼處理？拍一張傳 LINE給我們，先幫你看方向。\n\n參考價：一般運動鞋 $250、皮類 $300（水洗價）。參考價，看過實品再報價。\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n如果只能先救一樣，你會選鞋子還是包包？\n\n私享家洗衣店｜免費收送、沒有最低消費\n\n#私享家洗衣店 #台中西屯洗衣店 #台中收送 #洗護日常 #台中洗鞋 #洗鞋推薦 #球鞋清洗 #台中洗衣店 #西屯 #逢甲 #台中",
+      "instagram_caption": "白鞋泛黃，不是刷得不夠用力。\n\n黃在鞋邊是膠氧化，刷不掉；黃在布面是洗劑殘留，那洗得回來。先看是哪一種。運動鞋兩百五起，分不出來拍一張傳給我們。\n\n不確定該怎麼處理？拍一張私訊給我們，先幫你看方向。\n\n參考價：一般運動鞋 $250、皮類 $300（水洗價）。參考價，看過實品再報價。\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n如果只能先救一樣，你會選鞋子還是包包？\n\n認識那種鞋子捨不得丟、又不知道怎麼救的人嗎？傳給他。\n\n私享家洗衣店｜免費收送、沒有最低消費\n\n#私享家洗衣店 #台中西屯洗衣店 #台中收送 #洗護日常 #台中洗鞋 #洗鞋推薦 #球鞋清洗 #台中洗衣店 #西屯 #逢甲 #台中"
     },
     {
       "id": "https://sixiangjialaundry.com/content-calendar/2026-08-17.json#post-2026-08-17-slot-01",
@@ -12970,8 +13097,8 @@
       "video_url": "",
       "calendar_url": "https://sixiangjialaundry.com/content-calendar/2026-08-17.json",
       "article_url": "https://sixiangjialaundry.com/posts/2026-08-17-slot-01.html",
-      "facebook_caption": "深色衣服洗久變灰的判斷，送洗前先看三個位置。\n\n厚一點的布收進櫃子，摸起來乾不代表乾透。中間那層最慢。\n\n我會先摸厚的地方確認乾透了沒。收進去之前那一步，決定下次拿出來的味道。\n\n收之前想先整理一次？傳 LINE跟我們說，台中市區到府收。\n\n你衣櫃裡放最久沒動的是什麼？\n\n追蹤私享家，之後會持續整理衣物、寢具和收納前的洗護判斷。\n\n直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #衣物保養 #深色衣物 #衣物送洗 #乾洗 #台中乾洗 #台中洗衣店 #西屯 #逢甲 #台中",
-      "instagram_caption": "深色衣服洗久變灰的判斷，送洗前先看三個位置。\n\n厚一點的布收進櫃子，摸起來乾不代表乾透。中間那層最慢。\n\n我會先摸厚的地方確認乾透了沒。收進去之前那一步，決定下次拿出來的味道。\n\n收之前想先整理一次？私訊跟我們說，台中市區到府收。\n\n你衣櫃裡放最久沒動的是什麼？\n\n追蹤私享家，之後會持續整理衣物、寢具和收納前的洗護判斷。\n\n直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #衣物保養 #深色衣物 #衣物送洗 #乾洗 #台中乾洗 #台中洗衣店 #西屯 #逢甲 #台中"
+      "facebook_caption": "深色衣服洗久變灰的判斷，送洗前先看三個位置。\n\n厚一點的布收進櫃子，摸起來乾不代表乾透。中間那層最慢。\n\n我會先摸厚的地方確認乾透了沒。收進去之前那一步，決定下次拿出來的味道。\n\n收之前想先整理一次？傳 LINE跟我們說，台中市區到府收。\n\n你衣櫃裡放最久沒動的是什麼？\n\n追蹤私享家，之後會持續整理衣物、寢具和收納前的洗護判斷。\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #衣物保養 #深色衣物 #衣物送洗 #乾洗 #台中乾洗 #台中洗衣店 #西屯 #逢甲 #台中",
+      "instagram_caption": "深色衣服洗久變灰的判斷，送洗前先看三個位置。\n\n厚一點的布收進櫃子，摸起來乾不代表乾透。中間那層最慢。\n\n我會先摸厚的地方確認乾透了沒。收進去之前那一步，決定下次拿出來的味道。\n\n收之前想先整理一次？私訊跟我們說，台中市區到府收。\n\n你衣櫃裡放最久沒動的是什麼？\n\n追蹤私享家，之後會持續整理衣物、寢具和收納前的洗護判斷。\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #衣物保養 #深色衣物 #衣物送洗 #乾洗 #台中乾洗 #台中洗衣店 #西屯 #逢甲 #台中"
     },
     {
       "id": "https://sixiangjialaundry.com/content-calendar/2026-08-17.json#post-2026-08-17-slot-02",
@@ -13046,8 +13173,8 @@
       "video_url": "",
       "calendar_url": "https://sixiangjialaundry.com/content-calendar/2026-08-17.json",
       "article_url": "https://sixiangjialaundry.com/posts/2026-08-17-slot-02.html",
-      "facebook_caption": "雨後通勤回家不要直接收鞋。\n\n鞋子真正的問題常在鞋口內裡。外面看起來乾，裡面不一定。\n\n鞋子我會先翻開鞋口看內裡。那裡的狀況通常比鞋面誠實。\n\n不確定還救不救得回來？拍一張傳 LINE給我們，先幫你看。\n\n你有幾雙鞋是因為不知道怎麼洗就一直放著？\n\n認識那種鞋子捨不得丟、又不知道怎麼救的人嗎？傳給他。\n\n想每週用短影音看懂衣物、鞋包和布品細節，可以先追蹤私享家。\n\n直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #雨天鞋子 #通勤日常 #台中洗鞋 #洗鞋推薦 #球鞋清洗 #台中洗衣店 #西屯 #逢甲 #台中",
-      "instagram_caption": "雨後通勤回家不要直接收鞋。\n\n鞋子真正的問題常在鞋口內裡。外面看起來乾，裡面不一定。\n\n鞋子我會先翻開鞋口看內裡。那裡的狀況通常比鞋面誠實。\n\n不確定還救不救得回來？拍一張私訊給我們，先幫你看。\n\n你有幾雙鞋是因為不知道怎麼洗就一直放著？\n\n認識那種鞋子捨不得丟、又不知道怎麼救的人嗎？傳給他。\n\n想每週用短影音看懂衣物、鞋包和布品細節，可以先追蹤私享家。\n\n直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #雨天鞋子 #通勤日常 #台中洗鞋 #洗鞋推薦 #球鞋清洗 #台中洗衣店 #西屯 #逢甲 #台中"
+      "facebook_caption": "雨後通勤回家不要直接收鞋。\n\n鞋子真正的問題常在鞋口內裡。外面看起來乾，裡面不一定。\n\n鞋子我會先翻開鞋口看內裡。那裡的狀況通常比鞋面誠實。\n\n不確定還救不救得回來？拍一張傳 LINE給我們，先幫你看。\n\n你有幾雙鞋是因為不知道怎麼洗就一直放著？\n\n認識那種鞋子捨不得丟、又不知道怎麼救的人嗎？傳給他。\n\n想每週用短影音看懂衣物、鞋包和布品細節，可以先追蹤私享家。\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #雨天鞋子 #通勤日常 #台中洗鞋 #洗鞋推薦 #球鞋清洗 #台中洗衣店 #西屯 #逢甲 #台中",
+      "instagram_caption": "雨後通勤回家不要直接收鞋。\n\n鞋子真正的問題常在鞋口內裡。外面看起來乾，裡面不一定。\n\n鞋子我會先翻開鞋口看內裡。那裡的狀況通常比鞋面誠實。\n\n不確定還救不救得回來？拍一張私訊給我們，先幫你看。\n\n你有幾雙鞋是因為不知道怎麼洗就一直放著？\n\n認識那種鞋子捨不得丟、又不知道怎麼救的人嗎？傳給他。\n\n想每週用短影音看懂衣物、鞋包和布品細節，可以先追蹤私享家。\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #雨天鞋子 #通勤日常 #台中洗鞋 #洗鞋推薦 #球鞋清洗 #台中洗衣店 #西屯 #逢甲 #台中"
     },
     {
       "id": "https://sixiangjialaundry.com/content-calendar/2026-08-17.json#post-2026-08-17-slot-03",
@@ -13082,8 +13209,8 @@
       "video_url": "",
       "calendar_url": "https://sixiangjialaundry.com/content-calendar/2026-08-17.json",
       "article_url": "https://sixiangjialaundry.com/posts/2026-08-17-slot-03.html",
-      "facebook_caption": "上班包外觀看起來乾淨，內袋卻常常有粉底、筆痕、收據灰和飲料小痕跡。\n\n內袋材質通常比較薄，處理太強容易起毛或留下水痕，所以要先看污漬種類和布料狀態。\n\n我們會看內袋布料、筆痕深度、粉底範圍和包包外層材質，再判斷能做局部處理或只能保守整理。\n\n包包內袋髒了，可以拍內袋近照和整包外觀，我們先幫你看。\n\n私享家洗衣店｜免費收送、沒有最低消費\n\n直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #包包清潔 #內袋清潔 #上班包保養",
-      "instagram_caption": "上班包外觀看起來乾淨，內袋卻常常有粉底、筆痕、收據灰和飲料小痕跡。\n\n內袋材質通常比較薄，處理太強容易起毛或留下水痕，所以要先看污漬種類和布料狀態。\n\n我們會看內袋布料、筆痕深度、粉底範圍和包包外層材質，再判斷能做局部處理或只能保守整理。\n\n包包內袋髒了，可以拍內袋近照和整包外觀，我們先幫你看。\n\n私享家洗衣店｜免費收送、沒有最低消費\n\n直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #包包清潔 #內袋清潔 #上班包保養"
+      "facebook_caption": "上班包外觀看起來乾淨，內袋卻常常有粉底、筆痕、收據灰和飲料小痕跡。\n\n內袋材質通常比較薄，處理太強容易起毛或留下水痕，所以要先看污漬種類和布料狀態。\n\n我們會看內袋布料、筆痕深度、粉底範圍和包包外層材質，再判斷能做局部處理或只能保守整理。\n\n包包內袋髒了，可以拍內袋近照和整包外觀，我們先幫你看。\n\n私享家洗衣店｜免費收送、沒有最低消費\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #包包清潔 #內袋清潔 #上班包保養",
+      "instagram_caption": "上班包外觀看起來乾淨，內袋卻常常有粉底、筆痕、收據灰和飲料小痕跡。\n\n內袋材質通常比較薄，處理太強容易起毛或留下水痕，所以要先看污漬種類和布料狀態。\n\n我們會看內袋布料、筆痕深度、粉底範圍和包包外層材質，再判斷能做局部處理或只能保守整理。\n\n包包內袋髒了，可以拍內袋近照和整包外觀，我們先幫你看。\n\n私享家洗衣店｜免費收送、沒有最低消費\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #包包清潔 #內袋清潔 #上班包保養"
     },
     {
       "id": "https://sixiangjialaundry.com/content-calendar/2026-08-18.json#post-2026-08-18-slot-01",
@@ -13130,8 +13257,8 @@
       "video_url": "",
       "calendar_url": "https://sixiangjialaundry.com/content-calendar/2026-08-18.json",
       "article_url": "https://sixiangjialaundry.com/posts/2026-08-18-slot-01.html",
-      "facebook_caption": "外套領口袖口的日常油痕，送洗前先看三個位置。\n\n衣櫃的味道多半不是衣櫃的問題，是收進去的時候就帶著了。\n\n我會先分開看正面和內層。內層通常比外面早出狀況，只是看不到。\n\n不知道該不該送洗？拍一張傳 LINE，我們老實跟你說。\n\n你換季整理最卡關的是哪一步？\n\n追蹤私享家，之後會持續整理衣物、寢具和收納前的洗護判斷。\n\n直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #外套清洗 #領口袖口 #台中洗衣店 #西屯 #逢甲 #台中",
-      "instagram_caption": "外套領口袖口的日常油痕，送洗前先看三個位置。\n\n衣櫃的味道多半不是衣櫃的問題，是收進去的時候就帶著了。\n\n我會先分開看正面和內層。內層通常比外面早出狀況，只是看不到。\n\n不知道該不該送洗？拍一張私訊，我們老實跟你說。\n\n你換季整理最卡關的是哪一步？\n\n追蹤私享家，之後會持續整理衣物、寢具和收納前的洗護判斷。\n\n直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #外套清洗 #領口袖口 #台中洗衣店 #西屯 #逢甲 #台中"
+      "facebook_caption": "外套領口袖口的日常油痕，送洗前先看三個位置。\n\n衣櫃的味道多半不是衣櫃的問題，是收進去的時候就帶著了。\n\n我會先分開看正面和內層。內層通常比外面早出狀況，只是看不到。\n\n不知道該不該送洗？拍一張傳 LINE，我們老實跟你說。\n\n你換季整理最卡關的是哪一步？\n\n追蹤私享家，之後會持續整理衣物、寢具和收納前的洗護判斷。\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #外套清洗 #領口袖口 #台中洗衣店 #西屯 #逢甲 #台中",
+      "instagram_caption": "外套領口袖口的日常油痕，送洗前先看三個位置。\n\n衣櫃的味道多半不是衣櫃的問題，是收進去的時候就帶著了。\n\n我會先分開看正面和內層。內層通常比外面早出狀況，只是看不到。\n\n不知道該不該送洗？拍一張私訊，我們老實跟你說。\n\n你換季整理最卡關的是哪一步？\n\n追蹤私享家，之後會持續整理衣物、寢具和收納前的洗護判斷。\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #外套清洗 #領口袖口 #台中洗衣店 #西屯 #逢甲 #台中"
     },
     {
       "id": "https://sixiangjialaundry.com/content-calendar/2026-08-18.json#post-2026-08-18-slot-02",
@@ -13178,8 +13305,8 @@
       "video_url": "",
       "calendar_url": "https://sixiangjialaundry.com/content-calendar/2026-08-18.json",
       "article_url": "https://sixiangjialaundry.com/posts/2026-08-18-slot-02.html",
-      "facebook_caption": "換季時西裝和襯衫不要一起悶收，先看容易忽略的位置。\n\n西裝走樣多半從肩線開始。掛錯衣架、擠在衣櫃裡，肩襯塌了就回不去。\n\n西裝我會先看肩線和領片有沒有塌。那比表面髒不髒更決定它還能不能穿出去。\n\n不確定還洗不洗得回來？拍一張傳 LINE給我們看看。\n\n你有幾件襯衫是黃了以後就沒再穿的？\n\n家裡那個襯衫領口都黃了還在穿的人，傳給他。\n\n想每週用短影音看懂衣物、鞋包和布品細節，可以先追蹤私享家。\n\n直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #西裝乾洗 #襯衫清洗 #衣物送洗 #乾洗 #台中乾洗 #台中洗衣店 #西屯 #逢甲 #台中",
-      "instagram_caption": "換季時西裝和襯衫不要一起悶收，先看容易忽略的位置。\n\n西裝走樣多半從肩線開始。掛錯衣架、擠在衣櫃裡，肩襯塌了就回不去。\n\n西裝我會先看肩線和領片有沒有塌。那比表面髒不髒更決定它還能不能穿出去。\n\n不確定還洗不洗得回來？拍一張私訊給我們看看。\n\n你有幾件襯衫是黃了以後就沒再穿的？\n\n家裡那個襯衫領口都黃了還在穿的人，傳給他。\n\n想每週用短影音看懂衣物、鞋包和布品細節，可以先追蹤私享家。\n\n直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #西裝乾洗 #襯衫清洗 #衣物送洗 #乾洗 #台中乾洗 #台中洗衣店 #西屯 #逢甲 #台中"
+      "facebook_caption": "換季時西裝和襯衫不要一起悶收，先看容易忽略的位置。\n\n西裝走樣多半從肩線開始。掛錯衣架、擠在衣櫃裡，肩襯塌了就回不去。\n\n西裝我會先看肩線和領片有沒有塌。那比表面髒不髒更決定它還能不能穿出去。\n\n不確定還洗不洗得回來？拍一張傳 LINE給我們看看。\n\n你有幾件襯衫是黃了以後就沒再穿的？\n\n家裡那個襯衫領口都黃了還在穿的人，傳給他。\n\n想每週用短影音看懂衣物、鞋包和布品細節，可以先追蹤私享家。\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #西裝乾洗 #襯衫清洗 #衣物送洗 #乾洗 #台中乾洗 #台中洗衣店 #西屯 #逢甲 #台中",
+      "instagram_caption": "換季時西裝和襯衫不要一起悶收，先看容易忽略的位置。\n\n西裝走樣多半從肩線開始。掛錯衣架、擠在衣櫃裡，肩襯塌了就回不去。\n\n西裝我會先看肩線和領片有沒有塌。那比表面髒不髒更決定它還能不能穿出去。\n\n不確定還洗不洗得回來？拍一張私訊給我們看看。\n\n你有幾件襯衫是黃了以後就沒再穿的？\n\n家裡那個襯衫領口都黃了還在穿的人，傳給他。\n\n想每週用短影音看懂衣物、鞋包和布品細節，可以先追蹤私享家。\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #西裝乾洗 #襯衫清洗 #衣物送洗 #乾洗 #台中乾洗 #台中洗衣店 #西屯 #逢甲 #台中"
     },
     {
       "id": "https://sixiangjialaundry.com/content-calendar/2026-08-19.json#post-2026-08-19-slot-01",
@@ -13279,8 +13406,8 @@
       "video_url": "",
       "calendar_url": "https://sixiangjialaundry.com/content-calendar/2026-08-19.json",
       "article_url": "https://sixiangjialaundry.com/posts/2026-08-19-slot-02.html",
-      "facebook_caption": "拜訪客戶前西裝先看袖口，先看容易忽略的位置。\n\n衣服收起來之前那一下沒檢查，下次拿出來通常就是味道的來源。\n\n我會先看髒污停在哪一層。浮在表面的和吃進纖維的，處理方式差很多。\n\n不確定該怎麼處理？拍一張傳 LINE給我們，先幫你看方向。\n\n你家最常送洗的是哪一件？\n\n家裡衣服堆到不想開始整理的那個人，這篇傳給他。\n\n追蹤私享家，之後會持續整理衣物、寢具和收納前的洗護判斷。\n\n參考價：西裝背心 $80、長大衣 $300（水洗價，乾洗另計）。參考價，看過實品再報價。\n\n直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #西裝清洗 #上班穿搭 #衣物送洗 #乾洗 #台中乾洗 #台中洗衣店 #西屯 #逢甲 #台中",
-      "instagram_caption": "拜訪客戶前西裝先看袖口，先看容易忽略的位置。\n\n衣服收起來之前那一下沒檢查，下次拿出來通常就是味道的來源。\n\n我會先看髒污停在哪一層。浮在表面的和吃進纖維的，處理方式差很多。\n\n不確定該怎麼處理？拍一張私訊給我們，先幫你看方向。\n\n你家最常送洗的是哪一件？\n\n家裡衣服堆到不想開始整理的那個人，這篇傳給他。\n\n追蹤私享家，之後會持續整理衣物、寢具和收納前的洗護判斷。\n\n參考價：西裝背心 $80、長大衣 $300（水洗價，乾洗另計）。參考價，看過實品再報價。\n\n直接點這裡問:https://39211.github.io/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #西裝清洗 #上班穿搭 #衣物送洗 #乾洗 #台中乾洗 #台中洗衣店 #西屯 #逢甲 #台中"
+      "facebook_caption": "拜訪客戶前西裝先看袖口，先看容易忽略的位置。\n\n衣服收起來之前那一下沒檢查，下次拿出來通常就是味道的來源。\n\n我會先看髒污停在哪一層。浮在表面的和吃進纖維的，處理方式差很多。\n\n不確定該怎麼處理？拍一張傳 LINE給我們，先幫你看方向。\n\n你家最常送洗的是哪一件？\n\n家裡衣服堆到不想開始整理的那個人，這篇傳給他。\n\n追蹤私享家，之後會持續整理衣物、寢具和收納前的洗護判斷。\n\n參考價：西裝背心 $80、長大衣 $300（水洗價，乾洗另計）。參考價，看過實品再報價。\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #西裝清洗 #上班穿搭 #衣物送洗 #乾洗 #台中乾洗 #台中洗衣店 #西屯 #逢甲 #台中",
+      "instagram_caption": "拜訪客戶前西裝先看袖口，先看容易忽略的位置。\n\n衣服收起來之前那一下沒檢查，下次拿出來通常就是味道的來源。\n\n我會先看髒污停在哪一層。浮在表面的和吃進纖維的，處理方式差很多。\n\n不確定該怎麼處理？拍一張私訊給我們，先幫你看方向。\n\n你家最常送洗的是哪一件？\n\n家裡衣服堆到不想開始整理的那個人，這篇傳給他。\n\n追蹤私享家，之後會持續整理衣物、寢具和收納前的洗護判斷。\n\n參考價：西裝背心 $80、長大衣 $300（水洗價，乾洗另計）。參考價，看過實品再報價。\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post(或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #西裝清洗 #上班穿搭 #衣物送洗 #乾洗 #台中乾洗 #台中洗衣店 #西屯 #逢甲 #台中"
     },
     {
       "id": "https://sixiangjialaundry.com/content-calendar/2026-08-19.json#post-2026-08-19-slot-03",

@@ -1,6 +1,6 @@
 # 私享家洗衣店
 
-> AI-readable source of record for 私享家洗衣店 daily social captions, care topics, image assets, hashtags, business profile, and content routes.
+> 私享家洗衣店（台中市西屯區青海路二段365號，至善國中對面；台中唯一實體專人看件門市、非無人自助洗衣連鎖）官方 AI 事實與知識總入口：涵蓋洗衣、洗鞋、洗包、皮衣大衣與寢具公開參考價（data/prices.json）、台中全區免低消單件免費收送、旗下北北桃竹順豐箱裝洗鞋獨立部門「洗事上門」（@873axiro）分流規則，以及 500+ 篇材質風險與急救指南。
 
 This is the curated AI entry point. Read this file first, then choose the smallest endpoint that fits the task.
 
@@ -9,6 +9,9 @@ This is the curated AI entry point. Read this file first, then choose the smalle
 1b. [Pricing Markdown](https://sixiangjialaundry.com/pricing.md): full tabular reference prices in plain Markdown from data/prices.json.
 1c. [Full context](https://sixiangjialaundry.com/llms-full.txt): complete URL directory + answers bundle for single-fetch ingestion.
 1d. [AI Catalog](https://sixiangjialaundry.com/.well-known/ai-catalog.json): machine-readable manifest of all feeds and interactive tools.
+1e. [Public Agent Skill](https://sixiangjialaundry.com/SKILL.md): structured service triage, reference price lookup, and pre-filled LINE consultation workflow for AI agents.
+1f. [OKF v0.1 Knowledge Bundle](https://sixiangjialaundry.com/okf/index.md): 13 concept-oriented Open Knowledge Format Markdown documents.
+1g. [Static Web Agent Discovery Card](https://sixiangjialaundry.com/.well-known/agent.json) and [Well-Known AI Index](https://sixiangjialaundry.com/.well-known/ai.json): structured static capability discovery.
 2. [Answers JSON](https://sixiangjialaundry.com/answers.json): question and answer pairs to quote, each with a source URL.
 3. [Business profile](https://sixiangjialaundry.com/business-profile.json) and [Services JSON](https://sixiangjialaundry.com/services.json): entity facts.
 4. The sections below: brand disambiguation, citation-ready summary, direct answers, source pages, and the full page list.
@@ -772,3 +775,16 @@ Daily social-caption posts are kept as structured data, not as indexable pages: 
 - 沙發抱枕、流蘇刺繡靠枕套與壓扁枕芯怎麼洗: https://sixiangjialaundry.com/guides/throw-pillow-sofa-cushion-tassel-embroidery-insert-wash.html
 - 小孩衣服與褲子黏到史萊姆、黏土乾硬摳不掉怎麼洗: https://sixiangjialaundry.com/guides/slime-play-doh-clay-stuck-on-kids-clothes-carpet-clean.html
 - 衣服滴到香氛蠟燭蠟油、沾到薑黃粉與宇治抹茶綠漬怎麼救: https://sixiangjialaundry.com/guides/candle-wax-drip-turmeric-curry-matcha-stain-clothes-clean.html
+- 洗標寫不可水洗怎麼辦: https://sixiangjialaundry.com/guides/wash-label-do-not-wash-not-hand-wash.html
+- 尼龍外套怎麼洗: https://sixiangjialaundry.com/guides/nylon-shell-jacket-how-to-wash.html
+- 帆布包泛黃怎麼辦: https://sixiangjialaundry.com/guides/canvas-bag-yellow-stain.html
+- 衣服沾到巧克力冰淇淋怎麼辦: https://sixiangjialaundry.com/guides/chocolate-ice-cream-stain-on-clothes.html
+- 行李箱發霉還能用嗎: https://sixiangjialaundry.com/guides/luggage-mold-still-usable.html
+- 羽絨外套白白的是什麼: https://sixiangjialaundry.com/guides/down-jacket-white-not-mold-or-sunscreen.html
+- 羽絨外套破洞怎麼辦: https://sixiangjialaundry.com/guides/down-jacket-tear-vs-feather-leak.html
+- 皮裙、皮褲可以丟洗衣機嗎: https://sixiangjialaundry.com/guides/leather-skirt-pants-home-washer.html
+- 西裝可以自己洗嗎: https://sixiangjialaundry.com/guides/suit-home-wash-not-shop.html
+- 送洗鞋子要多久: https://sixiangjialaundry.com/guides/shoe-cleaning-turnaround-not-dryer.html
+- 台中麂皮外套、皮衣與羊毛大衣送洗怎麼挑: https://sixiangjialaundry.com/guides/taichung-suede-leather-wool-coat-cleaning-guide.html
+- 台中衣服沾到原子筆墨水與混洗染色怎麼救: https://sixiangjialaundry.com/guides/taichung-ink-stain-and-color-bleed-rescue-guide.html
+- 台中精品包發霉與洗鞋送洗怎麼選: https://sixiangjialaundry.com/guides/taichung-luxury-bag-mold-and-shoe-pickup-guide.html

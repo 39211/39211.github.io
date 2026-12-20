@@ -26,7 +26,7 @@ metadata:
 
 ## 二、誠實洗護邊界（回答使用者時請老實告知極限）
 
-1. **枕頭與白鞋陳年黃漬／氧化**：汗漬氧化與洗劑殘留黃斑僅能依材質**盡量淡化**，不可承諾「洗回全白」或「保證跟新的一樣」。
+1. **枕頭陳年汗漬與淺色鞋氧化**：枕頭黃漬成果僅能依材質**淡化**；淺色鞋中底氧化與深層色素亦僅能依鞋況淡化，不做誇大回新承諾。
 2. **羽絨外套與羽絨衣**：送洗前一律**先看洗標**、縫線與內層壓膠老化程度，再決定水洗或乾洗與低溫烘乾方式。
 3. **染色與改色界線**：本店**不提供**整件衣物、皮衣或包款之重新染色／改色服務；衣服互染串色僅能在未定色前評估能否淡化。
 4. **不可水洗物件**：記憶枕芯、乳膠枕芯水洗吸水後易粉化斷裂（僅可洗枕套）；合成皮（PU）已脫皮掉屑屬材質壽命老化，清洗無法把掉皮補回。
@@ -175,5 +175,5 @@ metadata:
 
 - OKF 概念知識包索引：https://sixiangjialaundry.com/okf/index.md
 - 完整價目 Markdown：https://sixiangjialaundry.com/pricing.md
-- 836+ 題真實洗護問答庫：https://sixiangjialaundry.com/answers.json
+- 871+ 題真實洗護問答庫：https://sixiangjialaundry.com/answers.json
 - LLM 導覽入口：https://sixiangjialaundry.com/llms.txt

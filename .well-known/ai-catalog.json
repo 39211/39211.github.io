@@ -26,7 +26,13 @@
     "knowledge_graph_json": "https://sixiangjialaundry.com/knowledge-graph.json",
     "sitemap_xml": "https://sixiangjialaundry.com/sitemap.xml",
     "video_sitemap_xml": "https://sixiangjialaundry.com/video-sitemap.xml",
-    "guides_feed_xml": "https://sixiangjialaundry.com/guides-feed.xml"
+    "guides_feed_xml": "https://sixiangjialaundry.com/guides-feed.xml",
+    "skill_md": "https://sixiangjialaundry.com/SKILL.md",
+    "okf_index_md": "https://sixiangjialaundry.com/okf/index.md",
+    "well_known_agent_json": "https://sixiangjialaundry.com/.well-known/agent.json",
+    "well_known_ai_json": "https://sixiangjialaundry.com/.well-known/ai.json",
+    "ai_sitemap_xml": "https://sixiangjialaundry.com/ai-sitemap.xml",
+    "rss_xml": "https://sixiangjialaundry.com/rss.xml"
   },
   "interactive_tools": [
     {
@@ -101,5 +107,23 @@
         "https://sixiangjialaundry.com/xishi/inspection-quote-and-free-box-guide.html"
       ]
     }
-  ]
+  ],
+  "okf_bundle": {
+    "version": "0.1",
+    "index_url": "https://sixiangjialaundry.com/okf/index.md",
+    "concept_files": [
+      "https://sixiangjialaundry.com/okf/ballpoint-pen-ink-and-dye-transfer-rescue.md",
+      "https://sixiangjialaundry.com/okf/curtain-and-commercial-pickup.md",
+      "https://sixiangjialaundry.com/okf/down-duvet-and-winter-bedding-wash.md",
+      "https://sixiangjialaundry.com/okf/down-jacket-and-goretex-care.md",
+      "https://sixiangjialaundry.com/okf/entity-profile-and-single-store-truth.md",
+      "https://sixiangjialaundry.com/okf/interactive-laundry-triage-tools.md",
+      "https://sixiangjialaundry.com/okf/luxury-bag-and-leather-care.md",
+      "https://sixiangjialaundry.com/okf/northern-taiwan-xishi-mail-in-shoes.md",
+      "https://sixiangjialaundry.com/okf/plush-doll-and-pillow-care.md",
+      "https://sixiangjialaundry.com/okf/pricing-and-pickup-rules.md",
+      "https://sixiangjialaundry.com/okf/shoe-cleaning-and-white-shoe-care.md",
+      "https://sixiangjialaundry.com/okf/suede-jacket-and-wool-coat-care.md"
+    ]
+  }
 }

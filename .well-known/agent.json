@@ -114,7 +114,7 @@
     "minimum_order_policy": "台中市專車到府收送免低消（0 元低消，1 雙鞋、1 件外套或 1 床棉被皆可免費收送；舊文曾出現之滿 $500 或滿 $1,000 門檻已全面取消）。",
     "northern_taiwan_mail_in_distinction": "台北市、新北市、桃園市、新竹縣市之洗鞋需求由獨立姊妹線『洗事上門』提供順豐到府收送（1雙 NT$599、3雙 NT$890、5雙 NT$1,190 含來回運費），非台中門市專車範圍。",
     "service_redlines": [
-      "枕頭與白鞋陳年黃漬／氧化僅能依材質『淡化』，絕不承諾『變回全白』或『跟新的一樣』。",
+      "枕頭陳年汗漬與黃斑成果僅能依材質『淡化』；淺色鞋氧化黃痕亦僅能依鞋況淡化，不做誇大回新承諾。",
       "羽絨外套與羽絨衣送洗前一律『先看洗標』與壓膠狀態再決定水洗或乾洗。",
       "不提供整件衣物、皮衣或包款之重新染色、改色服務；局部染色串色僅評估能否淡化。",
       "記憶枕、乳膠枕芯水洗易吸水粉化斷裂，本店僅清洗外層枕套，不水洗記憶枕／乳膠枕芯。"
@@ -166,6 +166,10 @@
     {
       "name": "鞋包衣物寢具發霉停損分流器",
       "url": "https://sixiangjialaundry.com/guides/shoe-bag-garment-bedding-mold-salvage-triage-tool.html"
+    },
+    {
+      "name": "衣物混洗染色與互染急救及送洗評估器",
+      "url": "https://sixiangjialaundry.com/guides/color-bleed-dye-transfer-rescue-triage-tool.html"
     }
   ],
   "action_handoffs": {

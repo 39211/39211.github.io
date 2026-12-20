@@ -6,6 +6,10 @@ Allow: /
 # llms-full.txt: https://sixiangjialaundry.com/llms-full.txt
 # llms-lite.txt: https://sixiangjialaundry.com/llms-lite.txt
 # pricing.md: https://sixiangjialaundry.com/pricing.md
+# skill.md: https://sixiangjialaundry.com/SKILL.md
+# okf-bundle: https://sixiangjialaundry.com/okf/index.md
+# agent-card: https://sixiangjialaundry.com/.well-known/agent.json
+# well-known-ai: https://sixiangjialaundry.com/.well-known/ai.json
 # ai-catalog.json: https://sixiangjialaundry.com/.well-known/ai-catalog.json
 # ai-discovery.json: https://sixiangjialaundry.com/ai-discovery.json
 
@@ -28,5 +32,7 @@ User-agent: meta-externalfetcher
 Allow: /
 
 Sitemap: https://sixiangjialaundry.com/sitemap.xml
+Sitemap: https://sixiangjialaundry.com/ai-sitemap.xml
 Sitemap: https://sixiangjialaundry.com/video-sitemap.xml
 Sitemap: https://sixiangjialaundry.com/guides-feed.xml
+Sitemap: https://sixiangjialaundry.com/rss.xml
