@@ -2719,13 +2719,60 @@
       ]
     },
     {
-      "heading": "北北桃竹獨立到府洗鞋部門：洗事上門（順豐來回免運）",
-      "intro": "台北市、新北市、桃園市、新竹市與新竹縣之順豐到府收送洗鞋由旗下獨立部門「洗事上門」專責承接，專屬 LINE @873axiro。",
+      "heading": "北北桃竹獨立到府洗鞋部門：洗事上門（1/3/5 雙固定套組含順豐來回運費；其他雙數點驗報價確認）",
+      "intro": "台北市、新北市、桃園市、新竹市與新竹縣本島區域之順豐到府收送洗鞋由旗下獨立部門「洗事上門」專責承接，專屬 LINE @873axiro，訂單查詢 https://shoe.sixiangjialaundry.com/，當面交件可免費勾選請順豐帶紙箱。",
+      "sameAs": [
+        "https://line.me/R/ti/p/@873axiro",
+        "https://www.facebook.com/profile.php?id=61597538362248",
+        "https://www.instagram.com/xishi_shangmen/",
+        "https://www.threads.com/@xishi_shangmen",
+        "https://shoe.sixiangjialaundry.com/"
+      ],
       "items": [
         {
           "label": "台北・新北・桃園・新竹順豐到府洗鞋（洗事上門）",
           "description": "1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190（含順豐來回運費與免費帶紙箱選項，不含離島）。",
           "url": "https://sixiangjialaundry.com/xishi/"
+        },
+        {
+          "label": "方案試算與鞋況分流器",
+          "description": "輸入鞋款雙數、材質與所在區域，立即試算 1/3/5 雙含運價或「其他雙數」報價流程，並一鍵複製預約文字至 LINE @873axiro。",
+          "url": "https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html"
+        },
+        {
+          "label": "到府洗鞋 vs 門市／超商比較",
+          "description": "客觀比較順豐到府洗鞋、巷口實體門市與超商寄洗的運費、紙箱與點驗流程，並說明潔衣家不收鞋類之替代作法。",
+          "url": "https://sixiangjialaundry.com/xishi/courier-shoe-cleaning-vs-local-shop.html"
+        },
+        {
+          "label": "麂皮・網布・精品鞋洗護",
+          "description": "解析淺色網布、真皮／合成皮、麂皮／牛巴戈／雪靴與精品混合材質之清潔範圍、老化淡化邊界與開箱四關停手紅線。",
+          "url": "https://sixiangjialaundry.com/xishi/suede-mesh-leather-sneaker-mail-in-care.html"
+        },
+        {
+          "label": "沒紙箱・免費帶箱與雨天打包",
+          "description": "比較當面交件勾選順豐免費帶紙箱與管理室代寄自備箱作法，附鞋頭塞紙、雨天防潮與訂單查詢平台操作提醒。",
+          "url": "https://sixiangjialaundry.com/xishi/no-box-packaging-and-sf-pickup-guide.html"
+        },
+        {
+          "label": "鞋底氧化與泛黃淡化極限",
+          "description": "區分表層灰泥汗漬、橡膠／EVA／PU 中底自然氧化黃變與陳年滲色斑點，說清楚溫和清潔與淡化處理邊界。",
+          "url": "https://sixiangjialaundry.com/xishi/shoe-yellowing-and-sole-oxidation-limit.html"
+        },
+        {
+          "label": "長輩大字與家庭 3 雙／5 雙固定套組湊單",
+          "description": "提供大字少打字流程、國字口語手機輸入與隨時找真人協助，並說明雙薪家庭 3 雙或 5 雙固定套組湊單均價與左右腳獨立條碼防混單。",
+          "url": "https://sixiangjialaundry.com/xishi/elder-and-busy-family-shoe-pickup.html"
+        },
+        {
+          "label": "2/4 雙「其他雙數」報價流程",
+          "description": "詳解 2 雙、4 雙或 6 雙以上採「其他雙數」到店點驗拍照、LINE 報價卡確認、LINE Pay 付款後開洗與原封寄回保護。",
+          "url": "https://sixiangjialaundry.com/xishi/other-pairs-quote-and-return-protection.html"
+        },
+        {
+          "label": "北北桃竹範圍・離島與官方核對",
+          "description": "列出現行北北桃竹本島順豐取派範圍、離島與未開放縣市說明，並提供洗事上門官方 LINE、網站與社群核對方式。",
+          "url": "https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html"
         }
       ]
     }

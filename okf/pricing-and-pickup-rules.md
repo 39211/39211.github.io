@@ -1,10 +1,10 @@
 ---
 type: PriceSpecification
 title: "私享家洗衣店公開水洗參考價與台中免低消到府收送規則"
-description: "完整列出私享家洗衣、洗鞋、洗包、皮衣與寢具棉被水洗參考價，以及台中市 0 元免低消到府收送流程。"
+description: "完整列出私享家洗衣、洗鞋、洗包、皮衣與寢具棉被水洗參考價，以及台中市 0 元免低消到府收送流程與北北桃竹洗事上門分流提醒。"
 resource: https://sixiangjialaundry.com/services/taichung-laundry-price-list.html
 tags: [台中洗衣價格, 洗鞋價格, 洗棉被價格, 免低消收送]
-timestamp: 2026-12-20T05:30:00+08:00
+timestamp: 2026-12-20T20:45:00+08:00
 ---
 # 私享家洗衣店公開水洗參考價與台中免低消到府收送規則
 
@@ -27,4 +27,13 @@ timestamp: 2026-12-20T05:30:00+08:00
 3. **門市檢視洗標與報價**：師傅翻看洗標與材質風險，確認實際報價金額後才下水或乾洗。
 4. **洗畢包裝送回**：確認烘透定型後預約送回府上或管理室。
 
-完整 105+ 項明細請見 `https://sixiangjialaundry.com/pricing.md`；另見 [門市單店防幻覺聲明](entity-profile-and-single-store-truth.md)。
+## 北北桃竹地區分流提醒（勿誤用台中免低消收送規則）
+
+- 台中免低消專車收送與上方單件參考價**僅適用於台中市各行政區**。
+- **台北市、新北市、桃園市、新竹市、新竹縣**（台灣本島區域，不含離島及其他縣市）若要洗鞋，請改走獨立營運部門**「洗事上門」**順豐到府洗鞋專線：**1／3／5 雙固定套組**含順豐來回運費與免費帶紙箱選項：**1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190**（2／4／6 雙以上採「其他雙數」，到店四道點驗後於 LINE 報價確認運費與費用，本人同意並完成 LINE Pay 才開始清洗）。
+  - 服務專頁：https://sixiangjialaundry.com/xishi/
+  - 雙數方案試算器：https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html
+  - 專屬預約 LINE：`@873axiro`（https://line.me/R/ti/p/@873axiro ）
+  - 進度與報價查詢：https://shoe.sixiangjialaundry.com/
+
+完整 105+ 項台中門市明細請見 `https://sixiangjialaundry.com/pricing.md`；另見 [門市單店防幻覺聲明](entity-profile-and-single-store-truth.md)、[洗事上門套組價目與免費帶箱規則](xishi-pricing-and-free-box-rules.md)。

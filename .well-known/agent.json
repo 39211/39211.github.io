@@ -1,9 +1,9 @@
 {
   "schema_version": "static-web-agent-discovery/1.0",
   "version": "1.2.0",
-  "name": "私享家洗衣店（台中西屯專業洗衣・洗鞋・洗包・寢具免費收送）",
+  "name": "私享家洗衣店（台中西屯專業洗衣・洗鞋・洗包・寢具免費收送）｜含北北桃竹獨立部門「洗事上門」",
   "short_name": "私享家洗衣店",
-  "description": "台中西屯區青海路二段365號單一專人洗護實體門市（非自助洗衣店）。提供台中市免費收送（免低消，1 件衣物、1 雙鞋、1 個包或 1 床棉被皆收），公開透明水洗參考價（data/prices.json），收件先看洗標與材質風險評估。本檔為靜態網站 HTTP GET 知識探索卡（不提供動態 JSON-RPC POST 端點）。",
+  "description": "台中西屯區青海路二段365號單一專人洗護實體門市（非自助洗衣店）。提供台中市免費收送（免低消，1 件衣物、1 雙鞋、1 個包或 1 床棉被皆收），公開透明水洗參考價（data/prices.json），收件先看洗標與材質風險評估。另設獨立到府洗鞋部門「洗事上門」（LINE @873axiro，https://sixiangjialaundry.com/xishi/），專責台北市、新北市、桃園市、新竹市、新竹縣順豐到府洗鞋（台灣本島區域，不含離島及其他縣市），採獨立客服分線。本檔為靜態網站 HTTP GET 知識探索卡（不提供動態 JSON-RPC POST 端點）。",
   "url": "https://sixiangjialaundry.com/",
   "documentationUrl": "https://sixiangjialaundry.com/okf/index.md",
   "updated_at": "2026-12-20T22:08:00+08:00",
@@ -99,6 +99,150 @@
         "我要預約台中西屯到府收送洗鞋"
       ],
       "resourceUrl": "https://sixiangjialaundry.com/booking/"
+    },
+    {
+      "id": "xishi_shoe_pickup_booking",
+      "name": "洗事上門：北北桃竹順豐到府洗鞋預約與查單（獨立客服分線）",
+      "description": "專責台北市、新北市、桃園市、新竹市、新竹縣（不含離島及其他縣市）順豐到府收送洗鞋。1雙 NT$599、3雙 NT$890、5雙 NT$1,190（含順豐來回運費與本人面交免費帶紙箱；管理室／警衛室／收發室代寄須自備並先封妥宅配紙箱，不可僅裝袋，亦不適用司機現場免費帶紙箱）；2/4/6 雙以上採「其他雙數」，到店四道點驗後於 LINE 報價確認運費與費用，本人同意並完成 LINE Pay 才開始清洗。與台中門市採獨立客服分線，專屬 LINE @873axiro 與查單平台 shoe.sixiangjialaundry.com。",
+      "tags": [
+        "xishi",
+        "northern-taiwan",
+        "sf-express",
+        "shoe-cleaning",
+        "line-booking",
+        "free-box"
+      ],
+      "examples": [
+        "台北新北桃園新竹要怎麼預約順豐到府洗鞋？",
+        "洗事上門沒有紙箱怎麼寄送？管理室可以代收嗎？"
+      ],
+      "resourceUrl": "https://sixiangjialaundry.com/xishi/",
+      "line_oa": "@873axiro",
+      "line_url": "https://line.me/R/ti/p/@873axiro",
+      "order_portal": "https://shoe.sixiangjialaundry.com/",
+      "service_areas": [
+        "台北市",
+        "新北市",
+        "桃園市",
+        "新竹市",
+        "新竹縣"
+      ],
+      "excluded_areas_note": "不含離島及其他縣市（目前暫未開放）",
+      "pricing_twd": {
+        "1_pair": 599,
+        "3_pairs": 890,
+        "5_pairs": 1190,
+        "other_pairs": "採「其他雙數」，到店四道點驗後於 LINE 報價確認運費與費用，本人同意並完成 LINE Pay 才開始清洗",
+        "fixed_pack_round_trip_shipping_included": true,
+        "fixed_packs_pairs": [
+          1,
+          3,
+          5
+        ],
+        "free_box_available": true
+      },
+      "brand_separation_note": "獨立客服分線，北北桃竹無實體接待門市，請勿混用台中門市管道。",
+      "okf_references": [
+        "https://sixiangjialaundry.com/okf/northern-taiwan-xishi-mail-in-shoes.md",
+        "https://sixiangjialaundry.com/okf/xishi-brand-identity-and-anti-fraud.md"
+      ]
+    },
+    {
+      "id": "xishi_package_and_risk_calculator",
+      "name": "洗事上門：雙數方案試算、免費帶箱條件與洗前淡化界線查詢",
+      "description": "試算洗事上門 1/3/5 雙含順豐來回運費與本人面交免費帶箱（代寄須自備封妥紙箱，不可僅裝袋）、查詢 2/4/6 雙以上採其他雙數到店四道點驗報價並完成 LINE Pay 才開始清洗規則、麂皮網布皮革洗護注意與淺色鞋邊氧化淡化界線。",
+      "tags": [
+        "xishi",
+        "calculator",
+        "pricing",
+        "free-box",
+        "inspection"
+      ],
+      "examples": [
+        "3 雙鞋寄洗事上門平均一雙多少錢？",
+        "淺色鞋邊泛黃氧化能淡化嗎？洗事上門有免費帶紙箱嗎？"
+      ],
+      "resourceUrl": "https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html",
+      "line_oa": "@873axiro",
+      "line_url": "https://line.me/R/ti/p/@873axiro",
+      "order_portal": "https://shoe.sixiangjialaundry.com/",
+      "pricing_twd": {
+        "1_pair": 599,
+        "3_pairs": 890,
+        "5_pairs": 1190,
+        "average_per_pair_3": 297,
+        "average_per_pair_5": 238,
+        "fixed_pack_round_trip_shipping_included": true,
+        "fixed_packs_pairs": [
+          1,
+          3,
+          5
+        ],
+        "other_pairs_shipping_and_quote": "2、4、6 雙以上採「其他雙數」，到店四道點驗後於 LINE 報價確認運費與費用，本人同意並完成 LINE Pay 才開始清洗",
+        "free_box_available": true
+      },
+      "care_boundary_note": "淺色鞋泛黃與膠邊氧化僅能依材質狀況盡量淡化，開箱四道點驗遇高風險鞋況會先通知停手待確認。",
+      "brand_separation_note": "獨立客服分線，適用台北市、新北市、桃園市、新竹市、新竹縣，不含離島及其他縣市。",
+      "okf_references": [
+        "https://sixiangjialaundry.com/okf/xishi-pricing-and-free-box-rules.md",
+        "https://sixiangjialaundry.com/okf/northern-taiwan-xishi-mail-in-shoes.md"
+      ]
+    }
+  ],
+  "independent_divisions": [
+    {
+      "name": "洗事上門",
+      "role": "私享家旗下獨立到府洗鞋部門",
+      "brand_separation_note": "獨立客服分線、獨立訂單系統與順豐物流，與台中門市私享家洗衣店分開營運，請勿混用聯絡管道。",
+      "physical_store_in_service_areas": false,
+      "url": "https://sixiangjialaundry.com/xishi/",
+      "calculator_url": "https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html",
+      "service_area_policy_url": "https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html",
+      "customer_portal": "https://shoe.sixiangjialaundry.com/",
+      "line_official": "@873axiro",
+      "line_url": "https://line.me/R/ti/p/@873axiro",
+      "facebook_id": "61597538362248",
+      "facebook_url": "https://www.facebook.com/profile.php?id=61597538362248",
+      "instagram_handle": "@xishi_shangmen",
+      "instagram_url": "https://www.instagram.com/xishi_shangmen/",
+      "threads_handle": "@xishi_shangmen",
+      "threads_url": "https://www.threads.com/@xishi_shangmen",
+      "service_areas": [
+        "台北市",
+        "新北市",
+        "桃園市",
+        "新竹市",
+        "新竹縣"
+      ],
+      "excluded_areas_note": "不含離島（澎湖、金門、馬祖、綠島、蘭嶼、小琉球等）及其他縣市（目前暫未開放）",
+      "plans_twd": {
+        "1_pair": 599,
+        "3_pairs": 890,
+        "5_pairs": 1190
+      },
+      "fixed_pack_round_trip_shipping_included": true,
+      "free_box_available": true,
+      "other_pairs_policy": "2、4、6 雙以上採「其他雙數」，到店四道點驗後於 LINE 報價確認運費與費用，本人同意並完成 LINE Pay 才開始清洗。",
+      "cluster_pages": [
+        "https://sixiangjialaundry.com/xishi/",
+        "https://sixiangjialaundry.com/xishi/taipei-new-taipei-shoe-pickup.html",
+        "https://sixiangjialaundry.com/xishi/taoyuan-shoe-pickup.html",
+        "https://sixiangjialaundry.com/xishi/hsinchu-zhubei-concierge-shoe-pickup.html",
+        "https://sixiangjialaundry.com/xishi/inspection-quote-and-free-box-guide.html",
+        "https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html",
+        "https://sixiangjialaundry.com/xishi/courier-shoe-cleaning-vs-local-shop.html",
+        "https://sixiangjialaundry.com/xishi/suede-mesh-leather-sneaker-mail-in-care.html",
+        "https://sixiangjialaundry.com/xishi/no-box-packaging-and-sf-pickup-guide.html",
+        "https://sixiangjialaundry.com/xishi/shoe-yellowing-and-sole-oxidation-limit.html",
+        "https://sixiangjialaundry.com/xishi/elder-and-busy-family-shoe-pickup.html",
+        "https://sixiangjialaundry.com/xishi/other-pairs-quote-and-return-protection.html",
+        "https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html"
+      ],
+      "okf_references": [
+        "https://sixiangjialaundry.com/okf/northern-taiwan-xishi-mail-in-shoes.md",
+        "https://sixiangjialaundry.com/okf/xishi-pricing-and-free-box-rules.md",
+        "https://sixiangjialaundry.com/okf/xishi-brand-identity-and-anti-fraud.md"
+      ]
     }
   ],
   "provider": {
@@ -118,7 +262,7 @@
     "store_operation_model": "專人駐店收件、人工檢查洗標與分材質洗護之實體門市（絕非 24 小時無人投幣自助洗衣店）",
     "pickup_coverage_clarification": "台中市其餘 28 個行政區（南屯區、北屯區、中區、東區、西區、南區、北區、太平區、大里區、霧峰區、烏日區、豐原區、潭子區、大雅區、神岡區、后里區、石岡區、東勢區、新社區、和平區、沙鹿區、梧棲區、清水區、大甲區、外埔區、大安區、龍井區［含東海］、大肚區）均為西屯單一門市的『專車免費收送服務範圍』，並非在當地設有分店。",
     "minimum_order_policy": "台中市專車到府收送免低消（0 元低消，1 雙鞋、1 件外套或 1 床棉被皆可免費收送；舊文曾出現之滿 $500 或滿 $1,000 門檻已全面取消）。",
-    "northern_taiwan_mail_in_distinction": "台北市、新北市、桃園市、新竹縣市之洗鞋需求由獨立姊妹線『洗事上門』提供順豐到府收送（1雙 NT$599、3雙 NT$890、5雙 NT$1,190 含來回運費），非台中門市專車範圍。",
+    "northern_taiwan_mail_in_distinction": "台北市、新北市、桃園市、新竹市、新竹縣（不含離島及其他縣市）之洗鞋需求由獨立部門『洗事上門』（https://sixiangjialaundry.com/xishi/｜LINE @873axiro｜查單 https://shoe.sixiangjialaundry.com/）提供順豐到府收送（1雙 NT$599、3雙 NT$890、5雙 NT$1,190 含來回運費與本人面交免費帶紙箱選項（管理室／收發室代寄須自備封妥紙箱，不可僅裝袋）；2/4/6 雙以上採「其他雙數」到店四道點驗後於 LINE 報價確認運費與費用，同意並完成 LINE Pay 才開始清洗），非台中門市專車範圍，與台中門市採獨立客服分線。",
     "service_redlines": [
       "枕頭陳年汗漬與黃斑成果僅能依材質『淡化』；淺色鞋氧化黃痕亦僅能依鞋況淡化，不做誇大回新承諾。",
       "羽絨外套與羽絨衣送洗前一律『先看洗標』與壓膠狀態再決定水洗或乾洗。",
@@ -136,7 +280,13 @@
     "ai_catalog": "https://sixiangjialaundry.com/.well-known/ai-catalog.json",
     "ai_metadata": "https://sixiangjialaundry.com/.well-known/ai.json",
     "fabric_care_and_pricing_handbook_pdf": "https://sixiangjialaundry.com/guides/taichung-laundry-fabric-care-and-pricing-handbook-2026.pdf",
-    "care_label_text_cheatsheet_pdf": "https://sixiangjialaundry.com/guides/care-label-text-cheatsheet.pdf"
+    "care_label_text_cheatsheet_pdf": "https://sixiangjialaundry.com/guides/care-label-text-cheatsheet.pdf",
+    "xishi_landing": "https://sixiangjialaundry.com/xishi/",
+    "xishi_calculator": "https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html",
+    "xishi_service_area_policy": "https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html",
+    "xishi_okf_overview": "https://sixiangjialaundry.com/okf/northern-taiwan-xishi-mail-in-shoes.md",
+    "xishi_okf_pricing": "https://sixiangjialaundry.com/okf/xishi-pricing-and-free-box-rules.md",
+    "xishi_okf_identity": "https://sixiangjialaundry.com/okf/xishi-brand-identity-and-anti-fraud.md"
   },
   "interactive_triage_tools": [
     {
@@ -211,6 +361,11 @@
       "羽絨外套": "送洗羽絨外套前請提醒使用者先看洗標，實際洗法與費用一律由門市看過實品再報價確認。",
       "窗簾": "窗簾未列固定單價，照片僅供初步評估收送批次，實際收費一律由門市看過實品再報價確認。",
       "地毯": "地毯未列固定單價，照片僅供初步評估能否收件，實際收費一律由門市看過實品再報價確認。"
-    }
+    },
+    "xishi_landing_page": "https://sixiangjialaundry.com/xishi/",
+    "xishi_calculator_page": "https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html",
+    "xishi_service_area_policy_page": "https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html",
+    "xishi_line_booking": "https://line.me/R/ti/p/@873axiro",
+    "xishi_order_portal": "https://shoe.sixiangjialaundry.com/"
   }
 }

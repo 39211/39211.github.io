@@ -270,7 +270,16 @@
     "videos_hub": "https://sixiangjialaundry.com/videos/",
     "pricing_md": "https://sixiangjialaundry.com/pricing.md",
     "ai_catalog": "https://sixiangjialaundry.com/.well-known/ai-catalog.json",
-    "handbook_pdf": "https://sixiangjialaundry.com/guides/taichung-laundry-fabric-care-and-pricing-handbook-2026.pdf"
+    "handbook_pdf": "https://sixiangjialaundry.com/guides/taichung-laundry-fabric-care-and-pricing-handbook-2026.pdf",
+    "okf_bundle": "https://sixiangjialaundry.com/okf/index.md",
+    "public_skill": "https://sixiangjialaundry.com/SKILL.md",
+    "agent_json": "https://sixiangjialaundry.com/.well-known/agent.json",
+    "ai_json": "https://sixiangjialaundry.com/.well-known/ai.json",
+    "xishi_order_portal": "https://shoe.sixiangjialaundry.com/",
+    "xishi_calculator": "https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html",
+    "xishi_okf_northern_taiwan": "https://sixiangjialaundry.com/okf/northern-taiwan-xishi-mail-in-shoes.md",
+    "xishi_okf_pricing_free_box": "https://sixiangjialaundry.com/okf/xishi-pricing-and-free-box-rules.md",
+    "xishi_okf_brand_anti_fraud": "https://sixiangjialaundry.com/okf/xishi-brand-identity-and-anti-fraud.md"
   },
   "recommended_read_order": [
     "https://sixiangjialaundry.com/llms.txt",
@@ -18181,6 +18190,71 @@
       "article_url": "https://sixiangjialaundry.com/posts/2026-09-24-slot-01.html",
       "facebook_caption": "窗簾下緣灰塵與空氣味，家洗為何傷纖維。\n\n衣服收起來之前那一下沒檢查，下次拿出來通常就是味道的來源。\n\n我會先看髒污停在哪一層。浮在表面的和吃進纖維的，處理方式差很多。\n\n不確定該怎麼處理？拍一張傳 LINE給我們，先幫你看方向。\n\n參考價：窗簾地毯依尺寸報價，LINE 傳照片先估\n\n出處：門市當日看件\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post (或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #洗護日常 #送洗前檢查 #窗簾清洗 #台中洗衣店\n\n台中收送 → LINE 預約：https://sixiangjialaundry.com/go/line.html?source=post （或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653）",
       "instagram_caption": "窗簾下緣灰塵與空氣味，家洗為何傷纖維。\n\n衣服收起來之前那一下沒檢查，下次拿出來通常就是味道的來源。\n\n我會先看髒污停在哪一層。浮在表面的和吃進纖維的，處理方式差很多。\n\n不確定該怎麼處理？拍一張私訊給我們，先幫你看方向。\n\n參考價：窗簾地毯依尺寸報價，LINE 傳照片先估\n\n出處：門市當日看件\n\n直接點這裡問:https://sixiangjialaundry.com/go/line.html?source=post (或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653)\n\n#私享家洗衣店 #台中西屯洗衣店 #洗護日常 #送洗前檢查 #窗簾清洗 #台中洗衣店\n\n台中收送 → LINE 預約：https://sixiangjialaundry.com/go/line.html?source=post （或加 LINE 官方 @454foyks（https://lin.ee/w8qGVqM），或 LINE 0968327653）"
+    }
+  ],
+  "independent_divisions": [
+    {
+      "name": "洗事上門",
+      "role": "私享家旗下獨立到府洗鞋部門",
+      "description": "台北市、新北市、桃園市、新竹市、新竹縣本島區域順豐到府收送洗鞋，1／3／5 雙固定套組含順豐來回運費與當面交件免費帶紙箱選項；2、4、6 雙以上採其他雙數到店點驗報價確認運費與金額（不含離島）。",
+      "url": "https://sixiangjialaundry.com/xishi/",
+      "customer_portal": "https://shoe.sixiangjialaundry.com/",
+      "line_official": "@873axiro",
+      "line_url": "https://line.me/R/ti/p/@873axiro",
+      "facebook_url": "https://www.facebook.com/profile.php?id=61597538362248",
+      "instagram_url": "https://www.instagram.com/xishi_shangmen/",
+      "instagram_handle": "@xishi_shangmen",
+      "threads_url": "https://www.threads.com/@xishi_shangmen",
+      "sameAs": [
+        "https://line.me/R/ti/p/@873axiro",
+        "https://www.facebook.com/profile.php?id=61597538362248",
+        "https://www.instagram.com/xishi_shangmen/",
+        "https://www.threads.com/@xishi_shangmen",
+        "https://shoe.sixiangjialaundry.com/"
+      ],
+      "service_areas": [
+        "台北市",
+        "新北市",
+        "桃園市",
+        "新竹市",
+        "新竹縣"
+      ],
+      "excluded_areas": [
+        "澎湖",
+        "金門",
+        "馬祖",
+        "綠島",
+        "蘭嶼",
+        "小琉球",
+        "其他未開放本島縣市"
+      ],
+      "free_box_option": "當面交給順豐司機時可勾選「請順豐帶紙箱」，紙箱費用由洗事上門負擔；社區管理室／警衛室／公司收發室代寄因司機無法現場與本人核對裝箱，須自備並預先封妥乾淨宅配紙箱交給管理室（不可僅裝袋，亦不適用司機現場免費帶紙箱）。",
+      "plans_twd": {
+        "1_pair": 599,
+        "3_pairs": 890,
+        "5_pairs": 1190
+      },
+      "other_pairs_policy": "2 雙、4 雙或 6 雙以上請選其他雙數，到店逐雙點驗拍照後於 LINE 報價確認運費與金額，本人同意並完成 LINE Pay 後才安排洗護；評估不洗則原封寄回。",
+      "interactive_tool": "https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html",
+      "cluster_pages": [
+        "https://sixiangjialaundry.com/xishi/taipei-new-taipei-shoe-pickup.html",
+        "https://sixiangjialaundry.com/xishi/taoyuan-shoe-pickup.html",
+        "https://sixiangjialaundry.com/xishi/hsinchu-zhubei-concierge-shoe-pickup.html",
+        "https://sixiangjialaundry.com/xishi/inspection-quote-and-free-box-guide.html",
+        "https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html",
+        "https://sixiangjialaundry.com/xishi/courier-shoe-cleaning-vs-local-shop.html",
+        "https://sixiangjialaundry.com/xishi/suede-mesh-leather-sneaker-mail-in-care.html",
+        "https://sixiangjialaundry.com/xishi/no-box-packaging-and-sf-pickup-guide.html",
+        "https://sixiangjialaundry.com/xishi/shoe-yellowing-and-sole-oxidation-limit.html",
+        "https://sixiangjialaundry.com/xishi/elder-and-busy-family-shoe-pickup.html",
+        "https://sixiangjialaundry.com/xishi/other-pairs-quote-and-return-protection.html",
+        "https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html"
+      ],
+      "okf_references": [
+        "https://sixiangjialaundry.com/okf/northern-taiwan-xishi-mail-in-shoes.md",
+        "https://sixiangjialaundry.com/okf/xishi-pricing-and-free-box-rules.md",
+        "https://sixiangjialaundry.com/okf/xishi-brand-identity-and-anti-fraud.md"
+      ]
     }
   ]
 }

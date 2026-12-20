@@ -16566,6 +16566,136 @@
       "url": "https://i.ytimg.com/vi/E8uMcMmxvC8/hqdefault.jpg",
       "caption": "羊絨圍巾越揉越乾淨？洗完又硬又縮的原因｜私享家洗衣店",
       "inLanguage": "zh-Hant"
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://sixiangjialaundry.com/xishi/#brand",
+      "name": "洗事上門",
+      "alternateName": [
+        "Xishi Shoe Care",
+        "私享家洗事上門"
+      ],
+      "url": "https://sixiangjialaundry.com/xishi/",
+      "description": "私享家旗下獨立營運之北北桃竹順豐到府收送洗鞋品牌部門，專屬預約 LINE @873axiro。",
+      "sameAs": [
+        "https://line.me/R/ti/p/@873axiro",
+        "https://www.facebook.com/profile.php?id=61597538362248",
+        "https://www.instagram.com/xishi_shangmen/",
+        "https://www.threads.com/@xishi_shangmen",
+        "https://shoe.sixiangjialaundry.com/"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://sixiangjialaundry.com/xishi/#service",
+      "name": "洗事上門｜北北桃竹順豐到府收送洗鞋",
+      "serviceType": "順豐到府收送洗鞋服務",
+      "url": "https://sixiangjialaundry.com/xishi/",
+      "brand": {
+        "@id": "https://sixiangjialaundry.com/xishi/#brand"
+      },
+      "provider": {
+        "@id": "https://sixiangjialaundry.com/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "台北市"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "新北市"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "桃園市"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "新竹市"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "新竹縣"
+        }
+      ],
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://line.me/R/ti/p/@873axiro",
+        "availableLanguage": [
+          "zh-Hant"
+        ]
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "1 雙含運方案",
+          "price": 599,
+          "priceCurrency": "TWD"
+        },
+        {
+          "@type": "Offer",
+          "name": "3 雙含運方案",
+          "price": 890,
+          "priceCurrency": "TWD"
+        },
+        {
+          "@type": "Offer",
+          "name": "5 雙含運方案",
+          "price": 1190,
+          "priceCurrency": "TWD"
+        }
+      ],
+      "hasPart": [
+        {
+          "@id": "https://sixiangjialaundry.com/xishi/taipei-new-taipei-shoe-pickup.html#webpage",
+          "url": "https://sixiangjialaundry.com/xishi/taipei-new-taipei-shoe-pickup.html"
+        },
+        {
+          "@id": "https://sixiangjialaundry.com/xishi/taoyuan-shoe-pickup.html#webpage",
+          "url": "https://sixiangjialaundry.com/xishi/taoyuan-shoe-pickup.html"
+        },
+        {
+          "@id": "https://sixiangjialaundry.com/xishi/hsinchu-zhubei-concierge-shoe-pickup.html#webpage",
+          "url": "https://sixiangjialaundry.com/xishi/hsinchu-zhubei-concierge-shoe-pickup.html"
+        },
+        {
+          "@id": "https://sixiangjialaundry.com/xishi/inspection-quote-and-free-box-guide.html#webpage",
+          "url": "https://sixiangjialaundry.com/xishi/inspection-quote-and-free-box-guide.html"
+        },
+        {
+          "@id": "https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html#webpage",
+          "url": "https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html"
+        },
+        {
+          "@id": "https://sixiangjialaundry.com/xishi/courier-shoe-cleaning-vs-local-shop.html#webpage",
+          "url": "https://sixiangjialaundry.com/xishi/courier-shoe-cleaning-vs-local-shop.html"
+        },
+        {
+          "@id": "https://sixiangjialaundry.com/xishi/suede-mesh-leather-sneaker-mail-in-care.html#webpage",
+          "url": "https://sixiangjialaundry.com/xishi/suede-mesh-leather-sneaker-mail-in-care.html"
+        },
+        {
+          "@id": "https://sixiangjialaundry.com/xishi/no-box-packaging-and-sf-pickup-guide.html#webpage",
+          "url": "https://sixiangjialaundry.com/xishi/no-box-packaging-and-sf-pickup-guide.html"
+        },
+        {
+          "@id": "https://sixiangjialaundry.com/xishi/shoe-yellowing-and-sole-oxidation-limit.html#webpage",
+          "url": "https://sixiangjialaundry.com/xishi/shoe-yellowing-and-sole-oxidation-limit.html"
+        },
+        {
+          "@id": "https://sixiangjialaundry.com/xishi/elder-and-busy-family-shoe-pickup.html#webpage",
+          "url": "https://sixiangjialaundry.com/xishi/elder-and-busy-family-shoe-pickup.html"
+        },
+        {
+          "@id": "https://sixiangjialaundry.com/xishi/other-pairs-quote-and-return-protection.html#webpage",
+          "url": "https://sixiangjialaundry.com/xishi/other-pairs-quote-and-return-protection.html"
+        },
+        {
+          "@id": "https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html#webpage",
+          "url": "https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html"
+        }
+      ]
     }
   ]
 }

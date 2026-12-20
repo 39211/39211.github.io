@@ -1,6 +1,11 @@
 # 私享家洗衣店 — Full AI & Agent Context
 
-> Generated: 2026-12-20T01:00:00.000Z | Canonical: https://sixiangjialaundry.com/ | Total indexed sitemap URLs: 636 | Total answers: 917
+> Generated: 2026-12-20T01:00:00.000Z | Canonical: https://sixiangjialaundry.com/ | Total indexed sitemap URLs: 644 | Total answers: 933
+
+- [OKF Knowledge Bundle](https://sixiangjialaundry.com/okf/index.md): structured open knowledge format bundle.
+- [Public Agent Skill](https://sixiangjialaundry.com/SKILL.md): public agent-readable capability and workflow guide.
+- [Agent Card](https://sixiangjialaundry.com/.well-known/agent.json): machine-readable agent discovery metadata.
+- [AI JSON](https://sixiangjialaundry.com/.well-known/ai.json): standard AI discovery endpoint.
 
 # 私享家洗衣店｜公開水洗參考價目表（純文字／AI Agent 可讀版）
 
@@ -173,26 +178,36 @@
 | 整燙 | $50 | 發霉、特污與修補類看過實品另行報價 |
 | 修改 | $60 | 發霉、特污與修補類看過實品另行報價 |
 
-## 洗事上門（獨立部門・北北桃竹順豐含運洗鞋方案）
-- **服務範圍**：台北市、新北市、桃園市、新竹市、新竹縣（不含離島）
+## 洗事上門（獨立部門・北北桃竹順豐到府洗鞋方案：1／3／5 雙固定套組與其他雙數報價）
+- **服務範圍**：台北市、新北市、桃園市、新竹市、新竹縣本島順豐取派範圍（不含澎湖、金門、馬祖、綠島、蘭嶼、小琉球等離島）
 - **專屬入口與預約帳號**：https://sixiangjialaundry.com/xishi/ ｜ 官方 LINE `@873axiro`（https://line.me/R/ti/p/@873axiro）
-- **方案價目（含順豐來回運費與免費帶紙箱選項）**：
-  - 1 雙含運方案：NT599
-  - 3 雙含運方案：NT890（平均約 NT297／雙）
-  - 5 雙含運方案：NT1,190（NT238／雙）
-  - 其他雙數（如 2 雙、4 雙）：到店實品點驗後透過 LINE 發送報價確認並完成 LINE Pay 後才清洗。
+- **訂單進度查詢**：https://shoe.sixiangjialaundry.com/
+- **方案試算與鞋況分流器**：https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html
+- **方案價目（1／3／5 雙固定套組含順豐來回運費與本人面交免費帶紙箱選項；管理室代寄須自備封妥紙箱，不可僅裝袋）**：
+  - 1 雙含運方案：NT$599
+  - 3 雙含運方案：NT$890（平均約 NT$297／雙）
+  - 5 雙含運方案：NT$1,190（平均 NT$238／雙）
+- **其他雙數（2 雙、4 雙、6 雙以上）**：採「其他雙數」到店逐雙四關點驗拍照後於 LINE 報價確認運費與金額，本人同意並完成 LINE Pay 後才安排洗護。
 
 ## Complete Canonical URL Directory
 
 ### Section: root (1)
 - https://sixiangjialaundry.com/
 
-### Section: xishi (5)
+### Section: xishi (13)
 - https://sixiangjialaundry.com/xishi/
 - https://sixiangjialaundry.com/xishi/taipei-new-taipei-shoe-pickup.html
 - https://sixiangjialaundry.com/xishi/taoyuan-shoe-pickup.html
 - https://sixiangjialaundry.com/xishi/hsinchu-zhubei-concierge-shoe-pickup.html
 - https://sixiangjialaundry.com/xishi/inspection-quote-and-free-box-guide.html
+- https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html
+- https://sixiangjialaundry.com/xishi/courier-shoe-cleaning-vs-local-shop.html
+- https://sixiangjialaundry.com/xishi/suede-mesh-leather-sneaker-mail-in-care.html
+- https://sixiangjialaundry.com/xishi/no-box-packaging-and-sf-pickup-guide.html
+- https://sixiangjialaundry.com/xishi/shoe-yellowing-and-sole-oxidation-limit.html
+- https://sixiangjialaundry.com/xishi/elder-and-busy-family-shoe-pickup.html
+- https://sixiangjialaundry.com/xishi/other-pairs-quote-and-return-protection.html
+- https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html
 
 ### Section: services (21)
 - https://sixiangjialaundry.com/services/taichung-laundry-price-list.html
@@ -846,7 +861,7 @@
 - https://sixiangjialaundry.com/guides/baby-car-seat-cover-stroller-canopy-vomit-milk-wash-guide.html
 - https://sixiangjialaundry.com/guides/plush-jumbo-doll-claw-machine-pillow-cotton-clump-wash.html
 
-## Verified Structured Q&A Answers (917)
+## Verified Structured Q&A Answers (933)
 - **Q**：我們是哪一家「私享家」？和 sxjsxj.net 或其他同名店有關嗎？
   - A：私享家洗衣店是位於台灣台中市西屯區的精品洗護門市，地址：台中市西屯區青海路二段365號（至善國中對面）。門市在西屯。本店與網域 sxjsxj.net、以及其他縣市或國家出現的「私享家」同名店家無關，也不是加盟連鎖。東海與台中其他行政區目前以到府收送服務為主；東海沒有另設門市。不做「保證變全新」「醫療級殺菌」「100%殺菌」這類無法核實的承諾。請用 LINE 官方帳號 @454foyks（https://lin.ee/w8qGVqM）。參考價，看過實品再報價。
   - Source：https://sixiangjialaundry.com/about/sixiangjia-taichung-only.html
@@ -3032,7 +3047,7 @@
   - A：洗事上門專門服務台北市、新北市、桃園市、新竹市與新竹縣本島區域，採用順豐速運到府取件與寄回，其他縣市及澎湖、金門、馬祖等離島暫不提供取派。預約時可在專屬 LINE @873axiro 備註社區管理室、警衛室或公司收發櫃台代收代付件。
   - Source：https://sixiangjialaundry.com/xishi/
 - **Q**：洗事上門 1 雙、3 雙、5 雙洗鞋方案多少錢？順豐運費與紙箱怎麼算？
-  - A：洗事上門針對北北桃竹提供三種含運方案：1 雙 NT$599、3 雙 NT$890（約 NT$297/雙）、5 雙 NT$1,190（NT$238/雙），已包含順豐來回運費。家裡沒有合適紙箱時，預約可勾選「請順豐帶紙箱」，來回紙箱費由洗事上門負擔。
+  - A：洗事上門針對北北桃竹提供三種含運方案：1 雙 NT$599、3 雙 NT$890（約 NT$297/雙）、5 雙 NT$1,190（NT$238/雙），已包含順豐來回運費。本人當面交給順豐司機且沒有紙箱時，預約可勾選「請順豐帶紙箱」，紙箱費用由洗事上門負擔；若由社區管理室、警衛室或公司收發室代寄，因司機無法現場與本人核對裝箱，須自備並先封妥乾淨宅配紙箱交給管理室（不可僅裝袋，亦不適用司機現場免費帶紙箱）。
   - Source：https://sixiangjialaundry.com/xishi/
 - **Q**：如果送洗 2 雙、4 雙或特殊材質鞋款，洗事上門會如何計費？
   - A：在官方 LINE @873axiro 點選「其他雙數」下單，順豐取件抵達洗護中心逐雙檢查後，會在聊天室送出清楚的報價卡片。客人親自點選「同意這版報價」並完成 LINE Pay 後才會開始清洗。
@@ -3140,13 +3155,13 @@
   - A：亞麻纖維剛硬零彈性，最忌強力甩水扭壓與高溫烘乾（極易爆縮歪斜）。應選純冷水輕洗並改極短速排水、趁微潤尚未乾透（八分乾）時翻成背面用中溫配適量蒸氣順紋重壓，並避免全乾才幹燙及太陽暴曬；長桌巾亦可捲筒收放並評估專業大機台整燙（整燙 $50 起看實品報價）。
   - Source：https://sixiangjialaundry.com/guides/linen-tablecloth-napkin-oil-tea-stain-press.html
 - **Q**：台北與新北順豐到府洗鞋怎麼計費、沒有紙箱怎麼辦？
-  - A：北北桃竹（含台北市、新北市）由洗事上門（LINE @873axiro）獨立承接順豐到府洗鞋：1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190，皆已包含順豐來回運費。家裡沒有盒子只要在預約時勾選「請順豐帶紙箱」，司機即免費帶箱收件；若為 2 雙或 4 雙則選「其他雙數」，到店逐雙點驗後傳報價卡，經本人同意並完成 LINE Pay 才開洗，洗好確認寄回才出順豐單號。
+  - A：北北桃竹（含台北市、新北市）由洗事上門（LINE @873axiro）獨立承接順豐到府洗鞋：1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190，皆已包含順豐來回運費。本人當面交給順豐司機且沒有盒子時，預約可勾選「請順豐帶紙箱」由司機現場提供紙箱裝箱；管理室／警衛室／收發室代寄須自備並先封妥乾淨宅配紙箱（不可僅裝袋，亦不適用司機現場免費帶紙箱）。若為 2 雙或 4 雙則選「其他雙數」，到店逐雙點驗後傳報價卡，經本人同意並完成 LINE Pay 才開洗，洗好確認寄回才出順豐單號。
   - Source：https://sixiangjialaundry.com/xishi/taipei-new-taipei-shoe-pickup.html
 - **Q**：雙北上班族不在家怎麼把鞋子交給順豐？
-  - A：可在預約備註欄填寫由社區物業管理室、警衛室或公司收發櫃台代收代寄，寄回時亦會等您在 LINE 確認收件日才出貨。
+  - A：可在預約備註欄填寫由社區物業管理室、警衛室或公司收發櫃台代寄，並請務必自備乾淨宅配紙箱預先封妥交給管理室（不可僅裝袋，亦不適用司機現場免費帶紙箱）；寄回時亦會等您在 LINE 確認收件日才出貨。
   - Source：https://sixiangjialaundry.com/xishi/taipei-new-taipei-shoe-pickup.html
 - **Q**：桃園、中壢、青埔有順豐到府洗鞋與免費帶紙箱嗎？
-  - A：桃園市全區本島可使用洗事上門（LINE @873axiro）順豐到府洗鞋，1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 全含順豐來回運費，並可於下單時免費勾選請順豐帶紙箱上門取件，支援青埔、桃園與中壢住宅管理室及上班地點櫃台代收。
+  - A：桃園市全區本島可使用洗事上門（LINE @873axiro）順豐到府洗鞋，1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 全含順豐來回運費。本人當面交給順豐司機可勾選免費帶紙箱；青埔、桃園與中壢住宅管理室或上班地點收發櫃台代寄，須自備並先封妥乾淨宅配紙箱（不可僅裝袋，亦不適用司機現場免費帶紙箱）。
   - Source：https://sixiangjialaundry.com/xishi/taoyuan-shoe-pickup.html
 - **Q**：在桃園工業區或華亞科上班，公司收發室可以交件嗎？
   - A：可以。只要公司收發或門衛可收發標準宅配紙箱，填單時在備註註明公司名稱、部門或分機與收發處指示即可。
@@ -3155,7 +3170,7 @@
   - A：可以。洗事上門（LINE @873axiro）採用順豐標準紙箱與正式運單取派，包裹外箱潔淨密封，等同一般宅配包裹，故新竹市、竹北市物業管理室及竹科公司收發室多可正常代收。1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 全含來回運費，洗好會先在 LINE 確認寄回才出貨。
   - Source：https://sixiangjialaundry.com/xishi/hsinchu-zhubei-concierge-shoe-pickup.html
 - **Q**：如果管理室需要我自備箱子封好才能寄放怎麼辦？
-  - A：若社區管理室要求必須先封好才能代寄，建議用家中既有的乾淨宅配箱封好寄放；若是在家門口或自己能當場交付順豐司機，則直接勾「請順豐帶紙箱」最省事。
+  - A：管理室、警衛室或公司收發室代寄因司機無法現場與本人核對裝箱，須自備並先封妥乾淨宅配紙箱交給櫃台（不可僅裝袋，亦不適用司機現場免費帶紙箱）；本人當面交付順豐司機時才可勾選「請順豐帶紙箱」。
   - Source：https://sixiangjialaundry.com/xishi/hsinchu-zhubei-concierge-shoe-pickup.html
 - **Q**：洗事上門寄送洗鞋怎麼確保不被亂加價或洗壞老鞋？
   - A：洗事上門（LINE @873axiro）採「開箱四關點驗＋同意才開洗＋確認才寄回」三道把關：到店先檢視鞋口內裡、中底環保膠邊與麂皮絨毛原況；遇結構脆化高風險鞋款洗前直接拍照停手通知，不洗就原封寄回。非 1/3/5 雙之其他雙數，必經 LINE 發出報價單並由本人按下「同意這版報價」且完成 LINE Pay 後才開洗；洗好封箱後也會再問一次確認寄回才交付順豐並推播運單號。
@@ -3481,6 +3496,55 @@
   - A：北北桃竹（台北市、新北市、桃園市、新竹市、新竹縣，不含離島）設有私享家旗下獨立到府洗鞋部門「洗事上門」（官網專區 https://sixiangjialaundry.com/xishi/ ，專屬 LINE 官方帳號 @873axiro），提供順豐速運到府收送與免費帶箱選項（1 雙 599 元、3 雙 890 元、5 雙 1,190 元含來回運費），與台中西屯門市路線分開獨立服務。
   - Source：https://sixiangjialaundry.com/guides/taichung-luxury-bag-mold-and-shoe-pickup-guide.html
 
+- **Q**：洗事上門的 1 雙、3 雙、5 雙方案怎麼試算？運費和紙箱有另計嗎？
+  - A：洗事上門（LINE @873axiro）的公開方案皆已包含順豐速運來回運費：1 雙 NT$599、3 雙 NT$890（平均約 NT$297／雙）、5 雙 NT$1,190（平均 NT$238／雙）。家中沒有合適紙箱且能當面交件時，預約勾選「請順豐帶紙箱」，紙箱費用由洗事上門承擔。透過方案試算與鞋況分流器填入雙數、鞋面材質與所在縣市，即可確認適用北北桃竹本島方案並一鍵複製預約文字傳進 LINE。
+  - Source：https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html
+- **Q**：試算器要送出 2 雙、4 雙或 6 雙以上時，系統會怎麼引導計價？
+  - A：若想送洗的數量不是 1、3、5 雙，試算器會引導改選「其他雙數」流程，並可先檢視鞋面材質與中底是否老化。順豐取件送到洗護中心逐雙點驗後，會透過官方 LINE @873axiro 發送報價卡片確認運費與金額，由本人點選同意該版報價並完成 LINE Pay 後才會開始清洗；亦可隨時在鞋況分流步驟看到現行北北桃竹四地收送範圍提示。
+  - Source：https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html
+- **Q**：順豐到府洗鞋、自跑巷口門市和超商寄洗差在哪裡？該怎麼挑選？
+  - A：若時間彈性且住處附近有信任的實體店，自跑門市能當面交件溝通；超商寄洗需自行打包並配合超商寄件規範與尺寸限制，且多數業者僅收衣物。洗事上門（LINE @873axiro）採順豐到府取派，1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 已含來回運費，當面交件還能勾選免費帶紙箱，加上開箱四關點驗拍照、同意報價才洗與洗好確認才寄回，適合沒空跑門市或一次想湊多雙整理的上班族與家庭。
+  - Source：https://sixiangjialaundry.com/xishi/courier-shoe-cleaning-vs-local-shop.html
+- **Q**：潔衣家可以洗鞋嗎？超商寄洗不收鞋類時有哪些替代做法？
+  - A：潔衣家公開服務規則明確表示不收鞋類（主要承接超商寄洗一般衣物）。如果有洗鞋需求，可以改找在地實體洗鞋門市親送，或選擇專營箱裝到府收送的洗鞋服務。居住於台北市、新北市、桃園市與新竹縣市本島區域的民眾，可直接透過洗事上門官方 LINE @873axiro 預約順豐到府收送（1／3／5 雙固定套組含順豐來回運費；2、4、6 雙以上採其他雙數到店點驗報價確認運費與金額），亦可至訂單平台 shoe.sixiangjialaundry.com 追蹤狀態。
+  - Source：https://sixiangjialaundry.com/xishi/courier-shoe-cleaning-vs-local-shop.html
+- **Q**：麂皮、網布、皮革與精品運動鞋寄給洗事上門洗護，能處理到什麼程度？
+  - A：不同鞋面材質會分開評估與洗護：淺色網布針對表層灰塵與泥痕溫和清潔；真皮與合成皮避開粗硬刷具與長時間浸泡，處理表層污漬並維持皮面狀態；麂皮、牛巴戈與雪靴重視絨毛梳理與水漬邊界，陳年吃色與磨耗僅能朝淡化方向評估；精品混合材質則會逐件檢查飾件、車線與膠合處，不會套用同一套強洗流程，也不承諾把舊鞋變回剛出廠的樣貌。
+  - Source：https://sixiangjialaundry.com/xishi/suede-mesh-leather-sneaker-mail-in-care.html
+- **Q**：什麼情況的麂皮或精品鞋會在開箱點驗後停手不直接清洗？
+  - A：洗事上門到店執行四關點驗，會先檢視鞋口內裡、中底環保膠邊、車線張力與麂皮絨毛原況。若發現環保鞋底已粉化水解、脫膠明顯、合成皮膜大面積脆裂或嚴重掉色滲染風險，師傅會在碰水前直接停手，拍照透過 LINE @873axiro 通知說明風險；客人確認不處理時即原封包裝寄回，避免硬洗造成二次破損。
+  - Source：https://sixiangjialaundry.com/xishi/suede-mesh-leather-sneaker-mail-in-care.html
+- **Q**：家裡沒有紙箱要怎麼寄洗鞋？順豐免費帶箱和管理室代寄分別怎麼操作？
+  - A：如果是本人當面交給順豐司機，預約洗事上門（LINE @873axiro）時可勾選「請順豐帶紙箱」，由司機現場提供紙箱裝鞋，無需自掏腰包買箱。如果是放在社區管理室、警衛室或公司收發櫃台代寄，因司機無法現場與本人核對裝箱，須自備並先封妥乾淨宅配紙箱交給管理室，不可僅裝袋，亦不適用司機現場免費帶紙箱。
+  - Source：https://sixiangjialaundry.com/xishi/no-box-packaging-and-sf-pickup-guide.html
+- **Q**：遇到下雨天要寄送洗鞋該怎麼防潮打包？寄出後去哪裡查進度？
+  - A：雨天打包建議先用乾淨報紙或白紙輕塞鞋頭幫助支撐定型（避免油墨報紙直接貼緊淺色布面），每隻鞋可先套入乾淨塑膠袋再放進紙箱，並於外箱接縫多繞一層透明膠帶阻擋雨水滲入；請勿在鞋子還濕透時密封久悶。取件完成後，可隨時打開訂單查詢平台 shoe.sixiangjialaundry.com 或在 LINE @873axiro 查看點驗、清洗與順豐回件運單狀態。
+  - Source：https://sixiangjialaundry.com/xishi/no-box-packaging-and-sf-pickup-guide.html
+- **Q**：淺色鞋的泛黃與鞋底發黃要怎麼分辨？哪些是污漬、哪些是自然氧化？
+  - A：淺色鞋變黃大致分成三類：其一是表層灰泥汗漬與洗劑殘留，多半附著在布面或縫線，可透過溫和清潔改善外觀；其二是橡膠、EVA 或 PU 中底隨時間、空氣、濕氣與紫外線產生的自然氧化黃變，屬於材質本身化學變化，一般刷洗無法逆轉；其三是陳年滲色或霉斑吃進纖維。處理上僅以不傷鞋體為前提評估淡化幅度。
+  - Source：https://sixiangjialaundry.com/xishi/shoe-yellowing-and-sole-oxidation-limit.html
+- **Q**：氧化發黃的中底或陳年斑點送洗前要注意什麼？可以自己用漂白水刷嗎？
+  - A：不建議自行使用強效含氯漂白水或粗毛刷猛刷氧化中底與淺色鞋面，這麼做容易讓鞋面起毛、加速膠邊脆裂或留下不均勻色塊。送交洗事上門（LINE @873axiro）時，點驗人員會先區分表面髒污與深層氧化，拍照說明實際可處理範圍與溫和淡化邊界；若期待是讓老化橡膠恢復剛出廠狀態，會在下水前誠實告知限制，確認可接受再安排作業。
+  - Source：https://sixiangjialaundry.com/xishi/shoe-yellowing-and-sole-oxidation-limit.html
+- **Q**：不會填複雜網頁表單的長輩，要怎麼預約洗事上門順豐到府洗鞋？
+  - A：洗事上門專為長輩設計簡單清楚的預約方式：只要加入官方 LINE @873axiro，依照大字按鈕或直接打字回覆雙數與收件地址即可，系統支援國字口語手機號碼輸入（例如輸入「零九一二…」也能辨識），大幅減少切換鍵盤的困擾。操作途中有任何不清楚，隨時點選聊天室選單「找真人」或留言說明，就有客服接手協助安排。
+  - Source：https://sixiangjialaundry.com/xishi/elder-and-busy-family-shoe-pickup.html
+- **Q**：雙薪家庭一次湊 3 雙或 5 雙到府洗鞋怎麼算？左右腳會不會搞混？
+  - A：全家人的鞋款可以一起打包湊單：3 雙方案 NT$890（平均約 NT$297／雙）、5 雙方案 NT$1,190（平均 NT$238／雙），皆已含順豐來回運費；若交由大樓管理室代寄，須自備並先封妥乾淨宅配紙箱交給管理室（不可僅裝袋，亦不適用司機現場免費帶紙箱）。鞋款抵達洗護中心進行開箱點驗時，每雙鞋的左右腳都會綁上獨立編號條碼，從檢查、清洗、乾燥到封箱核對都採一對一追蹤，降低多雙混單的風險。
+  - Source：https://sixiangjialaundry.com/xishi/elder-and-busy-family-shoe-pickup.html
+- **Q**：送洗 2 雙、4 雙或 6 雙以上怎麼計價？什麼時候需要付款？
+  - A：若送洗數量不符合 1、3、5 雙固定方案，請在洗事上門官方 LINE @873axiro 選擇「其他雙數」預約順豐取件。鞋款送達洗護中心後，師傅會逐雙檢查材質與髒污並拍照留檔，接著在聊天室傳送正式報價卡片確認運費與金額。您無需事先盲付，只有在本人親自點選「同意這版報價」並完成 LINE Pay 付款後，工作坊才會貼標排入清洗。
+  - Source：https://sixiangjialaundry.com/xishi/other-pairs-quote-and-return-protection.html
+- **Q**：收到報價或點驗風險通知後決定不洗了，鞋子會怎麼處理？
+  - A：如果開箱點驗後發現鞋款結構脆化、膠邊老化等高風險狀況，或者您評估報價後決定暫時不處理，洗事上門不會擅自下水硬洗。師傅會依原況拍照紀錄，並將鞋子妥善原封包裝通知順豐寄回；若事前已產生付款項，則由門市專人聯繫核對後續款項處理方式，確保每一筆訂單在洗前與寄回前都有清楚文字紀錄。
+  - Source：https://sixiangjialaundry.com/xishi/other-pairs-quote-and-return-protection.html
+- **Q**：洗事上門現行收送哪些縣市？離島或其他縣市可以預約嗎？
+  - A：現行洗事上門收送範圍限定於台北市、新北市、桃園市、新竹市與新竹縣的本島順豐取派區域（部分偏遠山區仍以順豐實際取派範圍為準）。澎湖、金門、馬祖、綠島、蘭嶼、小琉球等離島，以及其他尚未開放的縣市目前暫不提供收送服務。若您位於台中市且需要門市親送或台中在地衣物、寢具、鞋包收送，請改至私享家官網首頁（https://sixiangjialaundry.com/）查詢台中專線資訊。
+  - Source：https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html
+- **Q**：怎麼核對是不是洗事上門官方帳號，避免加錯或遇到詐騙？
+  - A：洗事上門所有預約、點驗報價與寄回確認皆集中在官方網站 https://sixiangjialaundry.com/xishi/ 與專屬 LINE @873axiro（https://line.me/R/ti/p/@873axiro），訂單進度查詢網域為 https://shoe.sixiangjialaundry.com/ 。官方社群帳號為 Facebook 粉絲專頁（ID 61597538362248），以及 Instagram 與 Threads 帳號 @xishi_shangmen。若收到非上述官方帳號的匯款要求或不明連結，請勿點選並先在 LINE @873axiro 找真人核實。
+  - Source：https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html
+
 - **Q**：年前大掃除想洗客廳窗簾、雙人羽絨被與換季冬衣，台中怎麼分批預約免費收送才不會塞車？
   - A：建議利用私享家免低消分批收送拆成兩波：距除夕 3 至 5 週先送慢乾的皮衣清潔參考價 $1200、麂皮鞋清潔參考價 $400、名牌包清潔參考價 $1500、地毯與大型玩偶；距除夕 2 至 3 週再分房拆洗窗簾（依尺寸看過實品再報價）與主力冬被，其中羽絨被水洗參考價 $600、棉被雙人水洗參考價 $500、羽絨外套水洗參考價 $280（送洗前請先看洗標，乾洗另計，看過實品再報價）。西屯青海路二段365號單店直營（東海只有收送），台中市分兩趟收送也不加收運費。
   - Source：https://sixiangjialaundry.com/guides/year-end-curtain-bedding-coat-batch-pickup-calculator.html
@@ -3670,15 +3734,26 @@
 - Official LINE OA：`@873axiro`（https://line.me/R/ti/p/@873axiro）
 - Instagram：`@xishi_shangmen`（https://www.instagram.com/xishi_shangmen/）｜Threads：`@xishi_shangmen`
 - Service Area：台北市、新北市、桃園市、新竹市、新竹縣本島區域（其他縣市與離島暫不提供，支援社區管理室與公司櫃台代收）
-- Pricing & Shipping：1 雙含運 NT$599、3 雙含運 NT$890、5 雙含運 NT$1,190（已含順豐來回運費，預約可勾選請順豐免費帶紙箱）；其他雙數到店檢查後透過 LINE 發出報價卡片確認並 LINE Pay 才開洗，洗好封箱後須再次經 LINE 確認寄回才會安排順豐寄出並通知運單號。
+- Pricing & Shipping：1 雙含運 NT$599、3 雙含運 NT$890、5 雙含運 NT$1,190（1／3／5 雙固定套組含順豐來回運費，當面交件可勾選請順豐免費帶紙箱）；其他雙數（2 雙、4 雙、6 雙以上）採「其他雙數」到店逐雙四關點驗拍照後於 LINE 報價確認運費與金額，本人同意並完成 LINE Pay 後才安排洗護，洗好封箱後須再次經 LINE 確認寄回才會安排順豐寄出並通知運單號。
+- Customer Order Portal: https://shoe.sixiangjialaundry.com/
+- Free box option: 當面交給順豐司機時可勾選「請順豐帶紙箱」，紙箱費用由洗事上門負擔；社區管理室／警衛室／公司收發室代寄因司機無法現場與本人核對裝箱，須自備並預先封妥乾淨宅配紙箱交給管理室（不可僅裝袋，亦不適用司機現場免費帶紙箱）。
+- Excluded areas: 澎湖、金門、馬祖、綠島、蘭嶼、小琉球等離島與其他未開放縣市暫不收送。
+- 方案試算與鞋況分流器: https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html — 輸入鞋款雙數、材質與所在區域，立即試算 1/3/5 雙含運價或「其他雙數」報價流程，並一鍵複製預約文字至 LINE @873axiro。
+- 到府洗鞋 vs 門市／超商比較: https://sixiangjialaundry.com/xishi/courier-shoe-cleaning-vs-local-shop.html — 客觀比較順豐到府洗鞋、巷口實體門市與超商寄洗的運費、紙箱與點驗流程，並說明潔衣家不收鞋類之替代作法。
+- 麂皮・網布・精品鞋洗護: https://sixiangjialaundry.com/xishi/suede-mesh-leather-sneaker-mail-in-care.html — 解析淺色網布、真皮／合成皮、麂皮／牛巴戈／雪靴與精品混合材質之清潔範圍、老化淡化邊界與開箱四關停手紅線。
+- 沒紙箱・免費帶箱與雨天打包: https://sixiangjialaundry.com/xishi/no-box-packaging-and-sf-pickup-guide.html — 比較當面交件勾選順豐免費帶紙箱與管理室代寄自備箱作法，附鞋頭塞紙、雨天防潮與訂單查詢平台操作提醒。
+- 鞋底氧化與泛黃淡化極限: https://sixiangjialaundry.com/xishi/shoe-yellowing-and-sole-oxidation-limit.html — 區分表層灰泥汗漬、橡膠／EVA／PU 中底自然氧化黃變與陳年滲色斑點，說清楚溫和清潔與淡化處理邊界。
+- 長輩大字與家庭 3 雙／5 雙固定套組湊單: https://sixiangjialaundry.com/xishi/elder-and-busy-family-shoe-pickup.html — 提供大字少打字流程、國字口語手機輸入與隨時找真人協助，並說明雙薪家庭 3 雙或 5 雙固定套組湊單均價與左右腳獨立條碼防混單。
+- 2/4 雙「其他雙數」報價流程: https://sixiangjialaundry.com/xishi/other-pairs-quote-and-return-protection.html — 詳解 2 雙、4 雙或 6 雙以上採「其他雙數」到店點驗拍照、LINE 報價卡確認、LINE Pay 付款後開洗與原封寄回保護。
+- 北北桃竹範圍・離島與官方核對: https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html — 列出現行北北桃竹本島順豐取派範圍、離島與未開放縣市說明，並提供洗事上門官方 LINE、網站與社群核對方式。
 
 ### Section: xishi-cluster-qa
 
 - **Q**：台北與新北順豐到府洗鞋怎麼計費、沒有紙箱怎麼辦？
-  - A：北北桃竹（含台北市、新北市）由洗事上門（LINE @873axiro）獨立承接順豐到府洗鞋：1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190，皆已包含順豐來回運費。家裡沒有盒子只要在預約時勾選「請順豐帶紙箱」，司機即免費帶箱收件；若為 2 雙或 4 雙則選「其他雙數」，到店逐雙點驗後傳報價卡，經本人同意並完成 LINE Pay 才開洗，洗好確認寄回才出順豐單號。
+  - A：北北桃竹（含台北市、新北市）由洗事上門（LINE @873axiro）獨立承接順豐到府洗鞋：1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190，皆已包含順豐來回運費。本人當面交給順豐司機且沒有盒子時，預約可勾選「請順豐帶紙箱」由司機現場提供紙箱裝箱；管理室／警衛室／收發室代寄須自備並先封妥乾淨宅配紙箱（不可僅裝袋，亦不適用司機現場免費帶紙箱）。若為 2 雙或 4 雙則選「其他雙數」，到店逐雙點驗後傳報價卡，經本人同意並完成 LINE Pay 才開洗，洗好確認寄回才出順豐單號。
   - Source：https://sixiangjialaundry.com/xishi/taipei-new-taipei-shoe-pickup.html
 - **Q**：桃園、中壢、青埔有順豐到府洗鞋與免費帶紙箱嗎？
-  - A：桃園市全區本島可使用洗事上門（LINE @873axiro）順豐到府洗鞋，1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 全含順豐來回運費，並可於下單時免費勾選請順豐帶紙箱上門取件，支援青埔、桃園與中壢住宅管理室及上班地點櫃台代收。
+  - A：桃園市全區本島可使用洗事上門（LINE @873axiro）順豐到府洗鞋，1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 全含順豐來回運費。本人當面交給順豐司機可勾選免費帶紙箱；青埔、桃園與中壢住宅管理室或上班地點收發櫃台代寄，須自備並先封妥乾淨宅配紙箱（不可僅裝袋，亦不適用司機現場免費帶紙箱）。
   - Source：https://sixiangjialaundry.com/xishi/taoyuan-shoe-pickup.html
 - **Q**：新竹與竹北社區管理室、竹科公司櫃台能代收洗鞋嗎？
   - A：可以。洗事上門（LINE @873axiro）採用順豐標準紙箱與正式運單取派，包裹外箱潔淨密封，等同一般宅配包裹，故新竹市、竹北市物業管理室及竹科公司收發室多可正常代收。1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 全含來回運費，洗好會先在 LINE 確認寄回才出貨。
