@@ -1,0 +1,1231 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <script>(function(){var p="/laundry-social-auto-poster/",o="https://sixiangjialaundry.com",h="github.io",d=location.pathname;if(d.indexOf(p)===0){d="/"+d.slice(p.length);}else if(!(h&&location.hostname.indexOf(h)!==-1)){return;}location.replace(o+d+location.search+location.hash);})();</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="洗事上門" />
+    <meta name="theme-color" content="#f5f0e8" />
+    <title>洗事上門順豐取件日與 16:00 截單排程試算器｜台灣本島 19 縣市與週日順延試算</title>
+    <meta name="description" content="洗事上門免費線上順豐取件日試算器：選取台灣本島 19 縣市或 6 離島、預約日期、16:00 前後截單狀態、收件時段與寄件方式，即時計算最早取件日、遇週日或公休日自動順延至下一個開放收件日、未來 14 天可選日程與寄前打包提醒，一鍵複製排程備忘至 LINE @873axiro。" />
+    <link rel="canonical" href="https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html" />
+    <link rel="alternate" hreflang="zh-Hant-TW" href="https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html" />
+    <link rel="alternate" hreflang="x-default" href="https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html" />
+    <link rel="ai-catalog" href="/.well-known/ai-catalog.json" />
+    <link rel="alternate" type="text/markdown" href="/pricing.md" />
+    <link rel="alternate" type="text/markdown" href="/okf/northern-taiwan-xishi-mail-in-shoes.md" />
+    <link rel="alternate" type="application/json" href="/answers.json" />
+    <link rel="alternate" type="text/plain" href="/llms.txt" />
+    <meta property="og:title" content="洗事上門順豐取件日與 16:00 截單排程試算器｜週日自動順延與打包提醒" />
+    <meta property="og:description" content="快速核對台灣本島 19 縣市是否收送（僅 6 離島暫不收送）、16:00 截單前後 +1/+2 天取件規則、遇週日或公休日順延至下一個開放收件日、三大時段偏好與管理室代寄自備封箱提醒。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html" />
+    <meta property="og:site_name" content="洗事上門｜台灣本島 19 縣市順豐到府洗鞋" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:image" content="https://sixiangjialaundry.com/assets/xishi/welcome-guide.jpg" />
+    <meta property="og:image:width" content="1040" />
+    <meta property="og:image:height" content="700" />
+    <meta property="og:image:alt" content="洗事上門順豐取件日與 16:00 截單排程試算器導覽" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="洗事上門順豐取件日與 16:00 截單排程試算器" />
+    <meta name="twitter:description" content="選取縣市、預約日期與 16:00 截單前後，即時試算順豐到府取件日與遇週日順延規則，產生可複製排程備忘。" />
+    <meta name="twitter:image" content="https://sixiangjialaundry.com/assets/xishi/welcome-guide.jpg" />
+    <link rel="stylesheet" href="/assets/xishi/xishi-page.css" />
+    <style>
+      .date-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; padding: 0; list-style: none; }
+      .date-chip { background: var(--surface); border: 1px solid var(--sage-bd); color: var(--sage); border-radius: 10px; padding: 5px 10px; font-size: 13px; font-weight: 700; }
+      .date-chip.first { background: var(--sage-bg); border-width: 1.5px; }
+      .planner-tag { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 800; white-space: nowrap; border: 1px solid transparent; }
+      .planner-tag.ok { background: var(--sage-bg); color: var(--sage); border-color: var(--sage-bd); }
+      .planner-tag.warn { background: var(--amber-bg); color: var(--amber); border-color: var(--amber-bd); }
+      .planner-tag.stop { background: var(--stop-bg); color: var(--stop); border-color: var(--stop-bd); }
+      .verdict-box { background: var(--surface-warm); border: 1.5px solid var(--border); border-radius: 14px; padding: 15px 16px; }
+      .verdict-box.ok { background: var(--sage-bg); border-color: var(--sage-bd); }
+      .verdict-box.warn { background: var(--amber-bg); border-color: var(--amber-bd); }
+      .verdict-box.stop { background: var(--stop-bg); border-color: var(--stop-bd); }
+      .verdict-title { margin: 0 0 6px; font-size: 20px; font-weight: 900; color: var(--brand-deep); line-height: 1.3; }
+      .verdict-box.ok .verdict-title { color: var(--sage); }
+      .verdict-box.warn .verdict-title { color: var(--amber); }
+      .verdict-box.stop .verdict-title { color: var(--stop); }
+      .verdict-desc { margin: 0; font-size: 14.5px; color: var(--ink); line-height: 1.65; }
+    </style>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html#app",
+            "name": "洗事上門順豐取件日與 16:00 截單排程試算器",
+            "url": "https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Web",
+            "browserRequirements": "Requires JavaScript for live schedule calculation; static cutoff rules remain readable without JavaScript.",
+            "inLanguage": "zh-Hant-TW",
+            "description": "免費線上順豐取件排程試算器，依台灣本島 19 縣市或 6 離島、預約日期、16:00 截單前後、三大收件時段與寄件方式，即時計算最早取件日、遇週日或公休日自動順延至下一個開放收件日、未來 14 天可選取件清單與寄前打包提醒。",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "TWD",
+              "description": "順豐取件日與截單排程試算器免費使用"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "@id": "https://sixiangjialaundry.com/xishi/#org",
+              "name": "洗事上門",
+              "url": "https://sixiangjialaundry.com/xishi/"
+            }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html#service",
+            "name": "洗事上門順豐到府洗鞋取件與洗護服務",
+            "alternateName": [
+              "洗事上門",
+              "Xishi Shoe Care"
+            ],
+            "serviceType": "順豐到府收送專業洗鞋服務",
+            "description": "洗事上門開放台灣本島 19 縣市順豐到府取件與寄回（僅 6 離島暫不收送），單筆受理 1～20 雙（超過 20 雙請於 LINE @873axiro 點「找真人」）。每日 16:00（台灣時間）截單，16:00 前預約最快隔日取件、16:00 起（含整點）最快後天取件，週日與門市公休日不收件，遇週日或公休日順延至下一個開放收件日。固定含運方案 1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190；2、4、6～20 雙依〈送洗服務條款〉台灣本島來回運費由門市負擔，台中工作室四道點驗後於 LINE @873axiro 報價，同意並完成 LINE Pay 才開洗。",
+            "url": "https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html",
+            "mainEntityOfPage": "https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html",
+            "provider": {
+              "@type": "DryCleaningOrLaundry",
+              "@id": "https://sixiangjialaundry.com/#business",
+              "name": "私享家洗衣店"
+            },
+            "areaServed": [
+              { "@type": "AdministrativeArea", "name": "台北市" },
+              { "@type": "AdministrativeArea", "name": "新北市" },
+              { "@type": "AdministrativeArea", "name": "基隆市" },
+              { "@type": "AdministrativeArea", "name": "桃園市" },
+              { "@type": "AdministrativeArea", "name": "新竹市" },
+              { "@type": "AdministrativeArea", "name": "新竹縣" },
+              { "@type": "AdministrativeArea", "name": "苗栗縣" },
+              { "@type": "AdministrativeArea", "name": "台中市" },
+              { "@type": "AdministrativeArea", "name": "彰化縣" },
+              { "@type": "AdministrativeArea", "name": "南投縣" },
+              { "@type": "AdministrativeArea", "name": "雲林縣" },
+              { "@type": "AdministrativeArea", "name": "嘉義市" },
+              { "@type": "AdministrativeArea", "name": "嘉義縣" },
+              { "@type": "AdministrativeArea", "name": "台南市" },
+              { "@type": "AdministrativeArea", "name": "高雄市" },
+              { "@type": "AdministrativeArea", "name": "屏東縣" },
+              { "@type": "AdministrativeArea", "name": "宜蘭縣" },
+              { "@type": "AdministrativeArea", "name": "花蓮縣" },
+              { "@type": "AdministrativeArea", "name": "台東縣" }
+            ],
+            "availableChannel": {
+              "@type": "ServiceChannel",
+              "serviceUrl": "https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B",
+              "availableLanguage": [
+                "zh-Hant"
+              ]
+            },
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "1 雙含運方案",
+                "price": "599",
+                "priceCurrency": "TWD",
+                "url": "https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html#rules-table"
+              },
+              {
+                "@type": "Offer",
+                "name": "3 雙含運方案",
+                "price": "890",
+                "priceCurrency": "TWD",
+                "url": "https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html#rules-table"
+              },
+              {
+                "@type": "Offer",
+                "name": "5 雙含運方案",
+                "price": "1190",
+                "priceCurrency": "TWD",
+                "url": "https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html#rules-table"
+              }
+            ],
+            "sameAs": [
+              "https://www.facebook.com/profile.php?id=61597538362248",
+              "https://www.instagram.com/xishi_shangmen/",
+              "https://www.threads.com/@xishi_shangmen"
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html#webpage",
+            "url": "https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html",
+            "name": "洗事上門順豐取件日與 16:00 截單排程試算器｜台灣本島 19 縣市與週日順延試算",
+            "description": "依縣市區域、預約日期、16:00 截單前後、三大收件時段與寄件方式試算順豐到府洗鞋可選取件日與寄前打包清單。",
+            "inLanguage": "zh-Hant-TW",
+            "datePublished": "2026-12-23",
+            "dateModified": "2026-12-23",
+            "isPartOf": {
+              "@type": "WebSite",
+              "@id": "https://sixiangjialaundry.com/#website",
+              "name": "私享家洗衣店／洗事上門",
+              "url": "https://sixiangjialaundry.com/"
+            },
+            "author": {
+              "@type": "Organization",
+              "name": "洗事上門",
+              "url": "https://sixiangjialaundry.com/xishi/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "洗事上門",
+              "url": "https://sixiangjialaundry.com/xishi/",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://sixiangjialaundry.com/assets/xishi/xishi-logo.png"
+              }
+            },
+            "speakable": {
+              "@type": "SpeakableSpecification",
+              "cssSelector": [
+                ".xishi-lead",
+                ".faq-item p"
+              ]
+            }
+          },
+          {
+            "@type": "HowTo",
+            "@id": "https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html#howto",
+            "name": "使用順豐取件日與 16:00 截單排程試算器 3 步驟",
+            "description": "依序選擇收送縣市、預約日期與 16:00 截單條件，確認可選取件日與打包提醒後前往 LINE @873axiro 預約。",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "position": 1,
+                "name": "選擇收送縣市與預計預約日期",
+                "text": "從台灣本島 19 縣市或 6 離島選項中挑選實際取件地點，並設定您打算送出預約的日期。若地址位於本島但路名含「金門街」「馬祖新村」或「琉球路」，仍屬台灣本島開放範圍。"
+              },
+              {
+                "@type": "HowToStep",
+                "position": 2,
+                "name": "設定 16:00 截單前後、時段偏好與寄件方式",
+                "text": "勾選台灣時間 16:00 前或 16:00 起（含整點）完成預約，選擇不指定（最快）、上午 09–13 或下午 13–17 時段，並註明本人面交免費帶紙箱、本人自備袋／箱封妥，或管理室代寄（須自備封妥乾淨紙箱）。"
+              },
+              {
+                "@type": "HowToStep",
+                "position": 3,
+                "name": "確認順延後取件日並前往 LINE @873axiro 預約",
+                "text": "檢視右側顯示的最早取件日（遇週日或公休日自動順延至下一個開放收件日）與未來 14 天可選取件日程，複製排程備忘後進入官方 LINE @873axiro 傳送「我要洗鞋」，透過 2 小時有效簽章一頁表單送出正式預約。"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "每日 16:00 截單怎麼計算最早順豐取件日？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "洗事上門以台灣時間每日 16:00 為預約截單基準：16:00 前完成預約並確認，最快從隔日（+1 天）起算取件；16:00 起（含整點）完成預約，則最快從後天（+2 天）起算取件。實際收件時段仍以順豐司機路線與官方 LINE @873axiro 系統排定為準，並可預約未來 14 天內之非週日、非公休日日期。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "試算結果剛好落在週日怎麼辦？門市公休日也收件嗎？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "週日與門市公休日不收件，遇週日或公休日順延至下一個開放收件日。只要 +1 天或 +2 天推算結果剛好遇到週日，試算器會自動順延至下一個週一，並提醒您提早完成裝箱準備。若遇國定連假或門市公告公休日，請以 LINE @873axiro 一頁表單當下開放的可選日期為準。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "本島路名寫著「金門街」「馬祖新村」或「琉球路」會被擋單嗎？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "不會誤擋。洗事上門僅排除澎湖、金門、連江馬祖、屏東縣琉球鄉（小琉球）、台東縣綠島鄉與台東縣蘭嶼鄉這 6 離島地區。只要實際行政區位於台灣本島 19 縣市，包含台北市金門街、桃園馬祖新村、屏東或台中等地的琉球路皆可正常預約順豐到府取件；請在試算器直接選取所屬本島縣市。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "管理室或公司收發室代寄，跟本人面交在打包上有何不同？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "本人當面交給順豐司機時，可免費勾選「請順豐帶紙箱」（紙箱費由洗事上門負擔），或自備袋子／紙箱以膠帶封妥。若改由社區管理室、警衛室或公司收發室代寄，司機無法現場核對裝箱，必須預先自備並封妥乾淨宅配紙箱再交給櫃台（不適用司機現場免費帶紙箱，不可僅裝袋）。一頁填單提供不指定（最快）／上午 09–13／下午 13–17 三時段；如需補充代寄指示可改走聊天室流程或點「找真人」備註（順豐姓名＋手機＋地址總長上限 100 字）。洗畢寄回可填寫管理室代收。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "完成排程試算後，怎麼送出正式預約並查詢處理進度？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "排程試算器僅協助規劃取件日程與寄前清單，不會直接派車或扣款。正式預約請點擊按鈕前往官方 LINE @873axiro 傳送「我要洗鞋」，免費秒回歡迎卡後點「開始送洗（3 步驟）」或選單「選套餐送洗」，再點「選這個（一頁填單）」取得 2 小時有效簽章連結完成下單（請勿直連無簽章網址）。交寄後可至 shoe.sixiangjialaundry.com 查詢點驗與處理進度，固定含運為 1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190，2、4、6～20 雙於台中工作室四道點驗後在 LINE 報價，同意並完成 LINE Pay 才開洗。"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "私享家官網",
+                "item": "https://sixiangjialaundry.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "洗事上門",
+                "item": "https://sixiangjialaundry.com/xishi/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "順豐取件日與 16:00 截單排程試算器",
+                "item": "https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZKHW4MTBZJ"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config',"G-ZKHW4MTBZJ");</script>
+    <script src="/assets/xishi/xishi-analytics.js" defer></script>
+  </head>
+  <body data-xishi-page-id="xishi_tool3_pickup_planner">
+    <header class="x-header">
+      <nav class="x-nav" aria-label="洗事上門導覽">
+        <a class="x-logo" href="/xishi/">
+          <picture><source srcset="/assets/xishi/xishi-logo.webp" type="image/webp"><img src="/assets/xishi/xishi-logo.png" alt="洗事上門標誌" width="40" height="40" decoding="async"></picture>
+          <span><b>洗事上門</b><small>全台本島 19 縣市順豐到府洗鞋・LINE @873axiro</small></span>
+        </a>
+        <div class="x-links">
+          <a href="/xishi/">洗事上門總覽</a>
+          <a href="#planner-tool">排程試算</a>
+          <a href="#rules-table">截單規則</a>
+          <a href="#faq">常見問題</a>
+          <a class="btn-line" href="https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B" rel="noopener" data-xishi-cta="planner_header_line">加 LINE @873axiro</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="麵包屑">
+          <a href="/">私享家官網</a> ／ <a href="/xishi/">洗事上門</a> ／ <span aria-current="page">順豐取件日與 16:00 截單排程試算器</span>
+        </nav>
+
+        <section class="hero-box">
+          <span class="kicker">免費互動排程工具・19 縣市開放 × 6 離島檢查 × 週日自動順延｜2026-12-23 上線</span>
+          <h1>洗事上門順豐取件日與 16:00 截單排程試算器</h1>
+          <p class="xishi-lead">先算好哪一天能讓順豐司機上門收鞋：選擇所在縣市（台灣本島 19 縣市或 6 離島）、預計預約日期、是否早於台灣時間 16:00、收件時段偏好與交件方式，立即列出最早取件日、遇週日或公休日自動順延至下一個開放收件日的日程清單，並產生可貼到官方 LINE @873axiro 的排程備忘。</p>
+        </section>
+
+        <section class="block" id="planner-tool" aria-labelledby="planner-heading">
+          <h2 class="section-title" id="planner-heading">五步驟試算順豐到府取件日與寄前準備</h2>
+          <p class="section-sub">調整任一欄位即會更新右側燈號、未來 14 天可選取件日程與管理室打包提醒。如需同時試算雙數方案價格，歡迎搭配<a href="/xishi/shoe-pickup-price-and-package-calculator.html" style="text-decoration:underline;font-weight:700;">方案試算與鞋況分流器</a>；確認材質風險可使用<a href="/xishi/shoe-material-and-damage-risk-triage-tool.html" style="text-decoration:underline;font-weight:700;">材質與受損風險前置快篩工具</a>。</p>
+
+          <div class="tool-shell">
+            <div class="tool-form">
+              <fieldset id="xp-fieldset" disabled aria-disabled="true" style="border:0;padding:0;margin:0;min-width:0;display:flex;flex-direction:column;gap:14px;">
+                <div class="field-card">
+                  <div class="step-row">
+                    <span class="step-badge" aria-hidden="true">1</span>
+                    <label class="field-label" for="xp-county">收送縣市／地區（19 本島縣市＋6 離島）</label>
+                  </div>
+                  <select id="xp-county" class="xc-select">
+                    <optgroup label="台灣本島 19 縣市（全面開放順豐收送）">
+                      <option value="台北市" selected>台北市</option>
+                      <option value="新北市">新北市</option>
+                      <option value="基隆市">基隆市</option>
+                      <option value="桃園市">桃園市</option>
+                      <option value="新竹市">新竹市</option>
+                      <option value="新竹縣">新竹縣</option>
+                      <option value="苗栗縣">苗栗縣</option>
+                      <option value="台中市">台中市</option>
+                      <option value="彰化縣">彰化縣</option>
+                      <option value="南投縣">南投縣</option>
+                      <option value="雲林縣">雲林縣</option>
+                      <option value="嘉義市">嘉義市</option>
+                      <option value="嘉義縣">嘉義縣</option>
+                      <option value="台南市">台南市</option>
+                      <option value="高雄市">高雄市</option>
+                      <option value="屏東縣">屏東縣（不含琉球鄉小琉球）</option>
+                      <option value="宜蘭縣">宜蘭縣</option>
+                      <option value="花蓮縣">花蓮縣</option>
+                      <option value="台東縣">台東縣（不含綠島鄉、蘭嶼鄉）</option>
+                    </optgroup>
+                    <optgroup label="6 離島地區（暫不收送）">
+                      <option value="澎湖縣">澎湖縣（澎湖）— 暫不收送</option>
+                      <option value="金門縣">金門縣（金門）— 暫不收送</option>
+                      <option value="連江縣">連江縣（馬祖）— 暫不收送</option>
+                      <option value="屏東縣琉球鄉">屏東縣琉球鄉（小琉球）— 暫不收送</option>
+                      <option value="台東縣綠島鄉">台東縣綠島鄉（綠島）— 暫不收送</option>
+                      <option value="台東縣蘭嶼鄉">台東縣蘭嶼鄉（蘭嶼）— 暫不收送</option>
+                    </optgroup>
+                  </select>
+                  <p class="field-hint" id="xp-county-hint">若地址在本島但路名含「金門街」「馬祖新村」「琉球路」，仍請選擇所屬本島縣市，系統正常受理。</p>
+                </div>
+
+                <div class="field-card">
+                  <div class="step-row">
+                    <span class="step-badge" aria-hidden="true">2</span>
+                    <label class="field-label" for="xp-date">預計完成預約的日期</label>
+                  </div>
+                  <input type="date" id="xp-date" class="xc-input" />
+                  <p class="field-hint" id="xp-date-hint">系統自動帶入台灣當日日期，可自行改成預計下單日（僅接受今天或未來日期）。</p>
+                </div>
+
+                <div class="field-card">
+                  <div class="step-row">
+                    <span class="step-badge" aria-hidden="true">3</span>
+                    <label class="field-label" for="xp-cutoff">完成預約時間是否早於 16:00</label>
+                  </div>
+                  <select id="xp-cutoff" class="xc-select">
+                    <option value="before" selected>16:00 前完成預約（台灣時間，+1 天起算）</option>
+                    <option value="after">16:00 起（含整點）完成預約（台灣時間，+2 天起算）</option>
+                  </select>
+                  <p class="field-hint" id="xp-cutoff-hint">每日 16:00 截單：16:00 前最快隔日取件，16:00 起（含整點）最快後天取件；遇週日與公休日不收件，遇週日或公休日順延至下一個開放收件日。</p>
+                </div>
+
+                <div class="field-card">
+                  <div class="step-row">
+                    <span class="step-badge" aria-hidden="true">4</span>
+                    <label class="field-label" for="xp-window">收件時段偏好（一頁填單三時段）</label>
+                  </div>
+                  <select id="xp-window" class="xc-select">
+                    <option value="any" selected>不指定（最快）</option>
+                    <option value="am">上午 09–13</option>
+                    <option value="pm">下午 13–17</option>
+                  </select>
+                  <p class="field-hint" id="xp-window-hint">實際上門時間仍以順豐司機當日路線為準，不指定時段通常較易排入較早班次。</p>
+                </div>
+
+                <div class="field-card">
+                  <div class="step-row">
+                    <span class="step-badge" aria-hidden="true">5</span>
+                    <label class="field-label" for="xp-pickup">寄件交接方式</label>
+                  </div>
+                  <select id="xp-pickup" class="xc-select">
+                    <option value="hand_box" selected>本人面交，請順豐免費帶紙箱</option>
+                    <option value="hand_self">本人面交，自備袋或紙箱封妥</option>
+                    <option value="concierge">管理室／警衛室／收發室代寄（須自備封妥紙箱）</option>
+                  </select>
+                  <p class="field-hint" id="xp-pickup-hint">本人當面交件可免費勾選帶紙箱；管理室代寄須先自備乾淨宅配紙箱封妥交給櫃台。</p>
+                </div>
+              </fieldset>
+            </div>
+
+            <aside class="result-panel" aria-live="polite" aria-atomic="true">
+              <div id="xp-status-pill" class="status-pill warn">請啟用瀏覽器 JavaScript 以使用即時排程試算（下方提供靜態截單規則，或直接進 LINE @873axiro 詢問）</div>
+
+              <div class="verdict-box warn" id="xp-verdict-box">
+                <h3 class="verdict-title" id="xp-result-title">啟用 JavaScript 後顯示最早取件日</h3>
+                <p class="verdict-desc" id="xp-result-desc">台灣本島 19 縣市開放順豐到府洗鞋（僅 6 離島暫不收送）。每日 16:00 前預約從隔日（+1 天）起算、16:00 起（含整點）從後天（+2 天）起算，遇週日或公休日自動順延至下一個開放收件日。</p>
+              </div>
+
+              <div class="price-box" id="xp-date-box">
+                <div class="price-main" id="xp-earliest-date">待啟用即時試算</div>
+                <div class="price-sub" id="xp-earliest-sub">一頁填單支援預約未來 14 天內之非週日、非公休日日期；實際收件以順豐與 LINE @873axiro 系統排定為準。</div>
+              </div>
+
+              <div class="res-box" id="xp-dates-box">
+                <b>未來 14 天內可選取件日清單（已排除週日）</b>
+                <span id="xp-dates-note">啟用 JavaScript 後將列出可選的順豐取件日期。</span>
+                <ul class="date-chips" id="xp-dates-list">
+                  <li class="date-chip">請依 16:00 截單與避開週日規劃</li>
+                </ul>
+              </div>
+
+              <div class="res-box" id="xp-prep-box">
+                <b>寄前提醒與打包規則</b>
+                <ul class="checklist" id="xp-prep-list">
+                  <li>本人面交順豐司機可免費勾選「請順豐帶紙箱」，或自備袋子／紙箱以膠帶封妥。</li>
+                  <li>管理室／警衛室／收發室代寄必須自備並封妥乾淨宅配紙箱（不適用司機現場免費帶紙箱）；洗畢寄回可填寫管理室代收。</li>
+                  <li>寄出前先取出活動鞋墊與個人鞋扣；鞋身若微濕請先放在通風處吹乾再裝箱，勿密封在塑膠袋內。</li>
+                </ul>
+              </div>
+
+              <div class="draft-wrap">
+                <label class="field-label" for="xp-draft">可複製給 @873axiro 的預約排程備忘</label>
+                <textarea id="xp-draft" class="xc-draft" readonly>啟用 JavaScript 後會自動產生順豐取件排程備忘；您也可以直接點擊下方按鈕前往官方 LINE @873axiro 傳送「我要洗鞋」取得 2 小時簽章一頁表單。</textarea>
+                <div class="cta-row">
+                  <a class="btn-line" href="https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B" rel="noopener" data-xishi-cta="planner_line_booking">前往 LINE @873axiro 傳送「我要洗鞋」</a>
+                  <a class="btn-ghost" href="https://shoe.sixiangjialaundry.com/" rel="noopener" data-xishi-cta="planner_portal_status">查詢洗鞋進度</a>
+                  <button type="button" id="xp-copy-btn" class="btn-ghost" disabled aria-disabled="true">複製排程備忘</button>
+                  <button type="button" id="xp-select-btn" class="btn-ghost" disabled aria-disabled="true">手動全選備忘</button>
+                </div>
+                <p id="xp-copy-msg" class="copy-msg" role="status"></p>
+              </div>
+            </aside>
+          </div>
+
+          <noscript>
+            <div class="callout warn">
+              <strong>未啟用 JavaScript 時的靜態排程規則：</strong>
+              台灣本島 19 縣市開放順豐到府洗鞋（僅澎湖、金門、連江馬祖、屏東琉球鄉小琉球、台東綠島鄉、台東蘭嶼鄉 6 離島暫不收送）。每日台灣時間 16:00 前完成預約從 +1 天起算，16:00 起（含整點）從 +2 天起算；若推算日遇到週日或門市公休日，請自動順延至下一個收件日（如週一）。管理室代寄務必自備並封妥乾淨宅配紙箱，本人面交才可免費請順豐帶紙箱。
+            </div>
+          </noscript>
+        </section>
+
+        <section class="block" id="rules-table">
+          <h2 class="section-title">順豐 16:00 截單・時段偏好與交件打包對照表</h2>
+          <p class="section-sub">無論由手機或電腦預約，皆適用一致的台灣本島順豐取件排程與打包分流規則。</p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">條件項目</th>
+                  <th scope="col">規則說明</th>
+                  <th scope="col">適用燈號</th>
+                  <th scope="col">實務提醒</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>每日 16:00 前預約</td>
+                  <td>從預約隔日（+1 天）起算；若隔日為週日或公休日，自動順延至下一個開放收件日。</td>
+                  <td><span class="planner-tag ok">可排程</span></td>
+                  <td>週五 16:00 前預約最快週六取件；週六 16:00 前預約遇週日或公休日順延至下一個開放收件日。</td>
+                </tr>
+                <tr>
+                  <td>每日 16:00 起預約（含整點）</td>
+                  <td>從預約後天（+2 天）起算；若後天為週日或公休日，自動順延至下一個開放收件日。</td>
+                  <td><span class="planner-tag ok">可排程</span></td>
+                  <td>週五 16:00 起（含整點）推算為週日，自動順延至下一個開放收件日（如週一，遇公休日再順延）；週六 16:00 起（含整點）遇非公休日則為週一。</td>
+                </tr>
+                <tr>
+                  <td>週日與門市公休日</td>
+                  <td>不收件；可預約未來 14 天內其他開放日。</td>
+                  <td><span class="planner-tag warn">自動順延</span></td>
+                  <td>連假或臨時休假請以 LINE @873axiro 一頁表單顯示的可選日為準。</td>
+                </tr>
+                <tr>
+                  <td>本人面交（免費帶紙箱／自備）</td>
+                  <td>限預約本人當面交件可勾選請順豐免費帶紙箱，或自備袋／紙箱以膠帶封妥交件。</td>
+                  <td><span class="planner-tag ok">支援帶箱</span></td>
+                  <td>先抽出活動鞋墊並確認鞋內乾爽，避免密閉運送悶味加重。</td>
+                </tr>
+                <tr>
+                  <td>管理室／警衛室／收發室代寄</td>
+                  <td>不適用司機現場免費帶紙箱，須先自備乾淨宅配紙箱封妥。</td>
+                  <td><span class="planner-tag warn">自備封箱</span></td>
+                  <td>需補充交接指示可走聊天室流程或點「找真人」備註（100 字上限內）；洗畢寄回可管理室代收。</td>
+                </tr>
+                <tr>
+                  <td>6 離島地區（澎湖・金門・馬祖・小琉球・綠島・蘭嶼）</td>
+                  <td>目前暫不收送；本島路名含「金門街／馬祖新村／琉球路」正常放行。</td>
+                  <td><span class="planner-tag stop">暫不收送</span></td>
+                  <td>請核對縣市與鄉鎮是否屬於本島 19 縣市，避免誤填離島地址。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="field-hint" style="margin-top:12px;">
+            方案備註：固定含運方案為 1 雙 NT$599、3 雙 NT$890（均約 NT$297）、5 雙 NT$1,190（均 NT$238）；2、4、6～20 雙依〈送洗服務條款〉台灣本島來回運費由門市負擔，送達台中工作室四道點驗後於官方 LINE @873axiro 報價，同意並完成 LINE Pay 才開洗（超過 20 雙請點「找真人」）。
+          </p>
+        </section>
+
+        <section class="block">
+          <h2 class="section-title">取件前與寄出後 3 個關鍵檢查點</h2>
+          <div class="grid-3">
+            <article class="card">
+              <h3>步驟 1｜確認乾爽與配對</h3>
+              <p>淋雨或剛穿完的鞋子請先置於通風處吹乾再裝箱；確認左右腳配對無誤並先取出活動鞋墊與個人鞋扣小物。</p>
+            </article>
+            <article class="card">
+              <h3>步驟 2｜核對面單與打包</h3>
+              <p>順豐面單「收件人姓名＋手機＋地址」總長上限為 100 字；管理室代寄務必預先以乾淨宅配紙箱膠帶封妥交給櫃台。</p>
+            </article>
+            <article class="card">
+              <h3>步驟 3｜留存紀錄與查進度</h3>
+              <p>裝箱前建議在自然光下拍 3 角度近照留存；寄出後皆可在官方查單平台 shoe.sixiangjialaundry.com 追蹤點驗與洗護狀態。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="block" id="faq">
+          <h2 class="section-title">常見問題</h2>
+          <div class="faq-list">
+            <article class="faq-item" data-aeo-faq="1">
+              <h3>每日 16:00 截單怎麼計算最早順豐取件日？</h3>
+              <p>洗事上門以台灣時間每日 16:00 為預約截單基準：16:00 前完成預約並確認，最快從隔日（+1 天）起算取件；16:00 起（含整點）完成預約，則最快從後天（+2 天）起算取件。實際收件時段仍以順豐司機路線與官方 LINE @873axiro 系統排定為準，並可預約未來 14 天內之非週日、非公休日日期。</p>
+            </article>
+            <article class="faq-item" data-aeo-faq="2">
+              <h3>試算結果剛好落在週日怎麼辦？門市公休日也收件嗎？</h3>
+              <p>週日與門市公休日不收件，遇週日或公休日順延至下一個開放收件日。只要 +1 天或 +2 天推算結果剛好遇到週日，試算器會自動順延至下一個週一，並提醒您提早完成裝箱準備。若遇國定連假或門市公告公休日，請以 LINE @873axiro 一頁表單當下開放的可選日期為準。</p>
+            </article>
+            <article class="faq-item" data-aeo-faq="3">
+              <h3>本島路名寫著「金門街」「馬祖新村」或「琉球路」會被擋單嗎？</h3>
+              <p>不會誤擋。洗事上門僅排除澎湖、金門、連江馬祖、屏東縣琉球鄉（小琉球）、台東縣綠島鄉與台東縣蘭嶼鄉這 6 離島地區。只要實際行政區位於台灣本島 19 縣市，包含台北市金門街、桃園馬祖新村、屏東或台中等地的琉球路皆可正常預約順豐到府取件；請在試算器直接選取所屬本島縣市。</p>
+            </article>
+            <article class="faq-item" data-aeo-faq="4">
+              <h3>管理室或公司收發室代寄，跟本人面交在打包上有何不同？</h3>
+              <p>本人當面交給順豐司機時，可免費勾選「請順豐帶紙箱」（紙箱費由洗事上門負擔），或自備袋子／紙箱以膠帶封妥。若改由社區管理室、警衛室或公司收發室代寄，司機無法現場核對裝箱，必須預先自備並封妥乾淨宅配紙箱再交給櫃台（不適用司機現場免費帶紙箱，不可僅裝袋）。一頁填單提供不指定（最快）／上午 09–13／下午 13–17 三時段；如需補充代寄指示可改走聊天室流程或點「找真人」備註（順豐姓名＋手機＋地址總長上限 100 字）。洗畢寄回可填寫管理室代收。</p>
+            </article>
+            <article class="faq-item" data-aeo-faq="5">
+              <h3>完成排程試算後，怎麼送出正式預約並查詢處理進度？</h3>
+              <p>排程試算器僅協助規劃取件日程與寄前清單，不會直接派車或扣款。正式預約請點擊按鈕前往官方 LINE @873axiro 傳送「我要洗鞋」，免費秒回歡迎卡後點「開始送洗（3 步驟）」或選單「選套餐送洗」，再點「選這個（一頁填單）」取得 2 小時有效簽章連結完成下單（請勿直連無簽章網址）。交寄後可至 shoe.sixiangjialaundry.com 查詢點驗與處理進度，固定含運為 1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190，2、4、6～20 雙於台中工作室四道點驗後在 LINE 報價，同意並完成 LINE Pay 才開洗。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="block">
+          <div class="verify-card">
+            <h2>洗事上門官方管道核對</h2>
+            <div class="verify-grid">
+              <div><strong>官方總覽：</strong><a href="https://sixiangjialaundry.com/xishi/">sixiangjialaundry.com/xishi/</a></div>
+              <div><strong>官方預約：</strong><a href="https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B" rel="noopener" data-xishi-cta="planner_verify_line">LINE @873axiro</a></div>
+              <div><strong>進度查詢：</strong><a href="https://shoe.sixiangjialaundry.com/" rel="noopener" data-xishi-cta="planner_verify_portal">shoe.sixiangjialaundry.com</a></div>
+              <div><strong>官方社群：</strong>FB／IG／Threads <a href="https://www.instagram.com/xishi_shangmen/" rel="noopener">@xishi_shangmen</a>（FB ID：61597538362248）</div>
+            </div>
+            <p style="margin:12px 0 0;font-size:13.5px;color:var(--ink-soft);">洗事上門為私享家旗下獨立順豐到府洗鞋部門，採獨立客服分線與訂單系統不混線；台中地區衣物與實體門市需求請改由<a href="/">私享家洗衣店官網</a>聯繫。</p>
+          </div>
+        </section>
+
+        <section class="block">
+          <div class="related-links">
+            <strong>延伸閱讀與工具導覽</strong>
+            <ul>
+              <li><a href="/xishi/">洗事上門首頁：台灣本島 19 縣市順豐洗鞋總覽</a></li>
+              <li><a href="/xishi/shoe-pickup-price-and-package-calculator.html">Tool #1：到府洗鞋方案試算與鞋況分流器</a></li>
+              <li><a href="/xishi/shoe-material-and-damage-risk-triage-tool.html">Tool #2：鞋款材質與受損風險前置快篩工具</a></li>
+              <li><a href="/xishi/no-box-packaging-and-sf-pickup-guide.html">沒紙箱怎麼寄？順豐帶箱與防潮打包攻略</a></li>
+              <li><a href="/xishi/service-area-and-island-policy.html">台灣本島 19 縣市收送範圍與 6 離島政策</a></li>
+              <li><a href="/xishi/inspection-quote-and-free-box-guide.html">四道點驗・同意報價與寄回流程說明</a></li>
+              <li><a href="/xishi/other-pairs-quote-and-return-protection.html">2 雙／4 雙「其他雙數」報價與原樣寄回</a></li>
+              <li><a href="/xishi/elder-and-busy-family-shoe-pickup.html">長輩口語下單與忙碌家庭代寄指南</a></li>
+            </ul>
+            <span class="related-social">社群追蹤：<a href="https://www.facebook.com/profile.php?id=61597538362248" rel="noopener">Facebook</a> ｜ <a href="https://www.instagram.com/xishi_shangmen/" rel="noopener">Instagram @xishi_shangmen</a> ｜ <a href="https://www.threads.com/@xishi_shangmen" rel="noopener">Threads @xishi_shangmen</a></span>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="x-footer">
+      <div class="wrap">
+        <strong>洗事上門｜私享家旗下順豐到府洗鞋部門</strong> ・ 官方預約 LINE @873axiro ・ <a href="https://shoe.sixiangjialaundry.com/" rel="noopener" data-xishi-cta="planner_footer_portal">訂單進度查詢</a> ・ <a href="/">私享家洗衣店官網</a>
+      </div>
+    </footer>
+
+    <div class="sticky-bar" aria-label="行動版快速預約列">
+      <div><strong>洗事上門 取件排程試算</strong><span>16:00 截單・遇週日或公休日順延</span></div>
+      <a class="btn-line" href="https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B" rel="noopener" data-xishi-cta="planner_sticky_line">加 LINE @873axiro</a>
+    </div>
+
+    <script id="xp-planner-data" type="application/json">
+      {
+        "rules": {
+          "cutoffHour": 16,
+          "beforeOffsetDays": 1,
+          "afterOffsetDays": 2,
+          "windowDays": 14,
+          "skipWeekday": 0,
+          "maxDisplayDates": 10,
+          "waybillMaxChars": 100
+        },
+        "mainlandRoadExamples": ["金門街", "馬祖新村", "琉球路"],
+        "mainlandCounties": [
+          { "code": "台北市", "label": "台北市", "region": "北北桃竹主力推廣區", "note": "社區大樓與商辦收發室密集；管理室代寄請先自備封妥紙箱，洗畢可填管理室代收。" },
+          { "code": "新北市", "label": "新北市", "region": "北北桃竹主力推廣區", "note": "全面開放順豐到府收送；本島路名含「金門街」等皆正常放行。" },
+          { "code": "基隆市", "label": "基隆市", "region": "北部地區", "note": "多雨地區寄前建議先於通風處吹乾鞋內，外層可加乾淨塑膠袋隔潮再封箱。" },
+          { "code": "桃園市", "label": "桃園市", "region": "北北桃竹主力推廣區", "note": "青埔、龜山與中壢社區大樓皆開放順豐收送；本島「馬祖新村」路名正常放行。" },
+          { "code": "新竹市", "label": "新竹市", "region": "北北桃竹主力推廣區", "note": "科技園區與社區大樓皆可預約；本人面交才適用免費帶紙箱。" },
+          { "code": "新竹縣", "label": "新竹縣", "region": "北北桃竹主力推廣區", "note": "竹北及周邊鄉鎮市開放順豐收送，洗畢經確認可由管理室代收。" },
+          { "code": "苗栗縣", "label": "苗栗縣", "region": "中部地區", "note": "苗栗全縣開放順豐到府取派，無外縣市實體接待門市。" },
+          { "code": "台中市", "label": "台中市", "region": "中部地區", "note": "洗事上門專營順豐箱裝洗鞋（1～20 雙）；衣物、棉被與門市親送請改查私享家官網獨立線。" },
+          { "code": "彰化縣", "label": "彰化縣", "region": "中部地區", "note": "彰化全縣開放順豐到府收送，1／3／5 雙固定含運與本島一致。" },
+          { "code": "南投縣", "label": "南投縣", "region": "中部地區", "note": "南投全縣開放順豐收送，偏遠路段實際收件時間依順豐排程確認。" },
+          { "code": "雲林縣", "label": "雲林縣", "region": "中部地區", "note": "雲林全縣開放順豐到府取派，可預約未來 14 天內開放日。" },
+          { "code": "嘉義市", "label": "嘉義市", "region": "南部地區", "note": "嘉義市全面開放順豐收送，每日 16:00 截單，週日不收件。" },
+          { "code": "嘉義縣", "label": "嘉義縣", "region": "南部地區", "note": "嘉義縣全面開放順豐收送，建議提前完成鞋內通風乾燥與拍照。" },
+          { "code": "台南市", "label": "台南市", "region": "南部地區", "note": "台南市全區開放順豐到府收送，2、4、6～20 雙四道點驗後於 LINE 報價。" },
+          { "code": "高雄市", "label": "高雄市", "region": "南部地區", "note": "高雄市全區開放順豐收送，無外縣市實體接待門市。" },
+          { "code": "屏東縣", "label": "屏東縣", "region": "南部地區", "note": "屏東本島鄉鎮市全面開放，僅琉球鄉（小琉球）暫不收送；本島「琉球路」正常放行。" },
+          { "code": "宜蘭縣", "label": "宜蘭縣", "region": "東部地區", "note": "宜蘭縣全面開放順豐收送，潮濕季節寄前請先於通風處吹乾並做好隔潮包裝。" },
+          { "code": "花蓮縣", "label": "花蓮縣", "region": "東部地區", "note": "花蓮縣全面開放順豐到府收送，實際班次依順豐當日路線為準。" },
+          { "code": "台東縣", "label": "台東縣", "region": "東部地區", "note": "台東本島鄉鎮市全面開放，僅綠島鄉與蘭嶼鄉暫不收送。" }
+        ],
+        "excludedIslands": [
+          { "code": "澎湖縣", "label": "澎湖縣（澎湖）" },
+          { "code": "金門縣", "label": "金門縣（金門）" },
+          { "code": "連江縣", "label": "連江縣（馬祖）" },
+          { "code": "屏東縣琉球鄉", "label": "屏東縣琉球鄉（小琉球）" },
+          { "code": "台東縣綠島鄉", "label": "台東縣綠島鄉（綠島）" },
+          { "code": "台東縣蘭嶼鄉", "label": "台東縣蘭嶼鄉（蘭嶼）" }
+        ],
+        "windows": {
+          "any": { "label": "不指定（最快）", "hint": "不指定時段通常較容易由順豐排入最早可行路線。" },
+          "am": { "label": "上午 09–13", "hint": "已偏好上午 09–13 時段，實際抵達時間依順豐當日派車路線確認。" },
+          "pm": { "label": "下午 13–17", "hint": "已偏好下午 13–17 時段，實際抵達時間依順豐當日派車路線確認。" }
+        },
+        "pickupModes": {
+          "hand_box": {
+            "label": "本人面交，請順豐免費帶紙箱",
+            "warn": false,
+            "hint": "本人當面交給順豐司機適用現場免費帶紙箱（紙箱費由洗事上門負擔）。",
+            "tips": [
+              "本人當面交件可免費勾選「請順豐帶紙箱」，交件前免先自行找箱。",
+              "請先取出活動鞋墊與個人鞋扣；鞋身若微濕請先放在通風處吹乾，勿密封在塑膠袋內。",
+              "裝箱前可先在自然光下拍 3 角度近照留存，並於 LINE @873axiro 核對面單總長 100 字上限內。"
+            ]
+          },
+          "hand_self": {
+            "label": "本人面交，自備袋或紙箱封妥",
+            "warn": false,
+            "hint": "本人交件可使用乾淨袋子或宅配紙箱，以膠帶封妥後直接交給順豐司機。",
+            "tips": [
+              "本人面交自備乾淨袋子或宅配紙箱並以膠帶封妥即可，可減少現場裝箱等待時間。",
+              "潮濕鞋款切勿直接密封塑膠袋寄送，建議先置於通風處吹乾並加隔層保護。",
+              "先取出鬆動鞋墊與個人配件，建議裝箱前拍下 3 角度自然光原況照片。"
+            ]
+          },
+          "concierge": {
+            "label": "管理室／警衛室／收發室代寄（須自備封妥紙箱）",
+            "warn": true,
+            "hint": "代寄不適用司機現場免費帶紙箱，務必自行準備乾淨宅配紙箱封妥再交給櫃台。",
+            "tips": [
+              "重要提醒：管理室／警衛室／收發室代寄必須自備並封妥乾淨宅配紙箱（不可僅裝袋），不適用司機現場免費帶紙箱。",
+              "洗畢經顧客確認後寄回，則可填寫由社區管理室、警衛室或公司收發室代收。",
+              "一頁填單提供三時段選擇；若需補充管理室交接說明，可改走聊天室流程或點「找真人」備註（順豐姓名＋手機＋地址總長上限 100 字）。"
+            ]
+          }
+        }
+      }
+    </script>
+    <script>
+      (function () {
+        var raw = document.getElementById("xp-planner-data");
+        if (!raw) return;
+        var data = JSON.parse(raw.textContent || "{}");
+
+        var fieldsetEl = document.getElementById("xp-fieldset");
+        var countySel = document.getElementById("xp-county");
+        var dateInput = document.getElementById("xp-date");
+        var cutoffSel = document.getElementById("xp-cutoff");
+        var windowSel = document.getElementById("xp-window");
+        var pickupSel = document.getElementById("xp-pickup");
+
+        var countyHintEl = document.getElementById("xp-county-hint");
+        var dateHintEl = document.getElementById("xp-date-hint");
+        var cutoffHintEl = document.getElementById("xp-cutoff-hint");
+        var windowHintEl = document.getElementById("xp-window-hint");
+        var pickupHintEl = document.getElementById("xp-pickup-hint");
+
+        var pillEl = document.getElementById("xp-status-pill");
+        var verdictBoxEl = document.getElementById("xp-verdict-box");
+        var resultTitleEl = document.getElementById("xp-result-title");
+        var resultDescEl = document.getElementById("xp-result-desc");
+        var earliestDateEl = document.getElementById("xp-earliest-date");
+        var earliestSubEl = document.getElementById("xp-earliest-sub");
+        var datesBoxEl = document.getElementById("xp-dates-box");
+        var datesNoteEl = document.getElementById("xp-dates-note");
+        var datesListEl = document.getElementById("xp-dates-list");
+        var prepBoxEl = document.getElementById("xp-prep-box");
+        var prepListEl = document.getElementById("xp-prep-list");
+        var draftEl = document.getElementById("xp-draft");
+        var copyBtn = document.getElementById("xp-copy-btn");
+        var selectBtn = document.getElementById("xp-select-btn");
+        var copyMsgEl = document.getElementById("xp-copy-msg");
+
+        var WEEKDAYS = ["週日", "週一", "週二", "週三", "週四", "週五", "週六"];
+        var DAY_MS = 86400000;
+        var mainlandMap = {};
+        var islandMap = {};
+        (data.mainlandCounties || []).forEach(function (item) {
+          mainlandMap[item.code] = item;
+        });
+        (data.excludedIslands || []).forEach(function (item) {
+          islandMap[item.code] = item;
+        });
+
+        var rules = data.rules || {};
+        var userInteracted = false;
+        var renderGen = 0;
+        var copySeq = 0;
+        var lastTrackedDate = "";
+        var latestDraft = "";
+        var latestState = {
+          area: "台北市",
+          excluded: false,
+          cutoff: "before",
+          window: "any",
+          pickup: "hand_box",
+          sundayShifted: false
+        };
+
+        function getTaipeiNowInfo() {
+          var now = new Date();
+          var todayIso = "";
+          var hour = 0;
+          if (typeof Intl !== "undefined" && typeof Intl.DateTimeFormat === "function") {
+            try {
+              var dateFmt = new Intl.DateTimeFormat("en-CA", {
+                timeZone: "Asia/Taipei",
+                year: "numeric",
+                month: "2-digit",
+                day: "2-digit"
+              });
+              todayIso = dateFmt.format(now);
+              if (!/^\d{4}-\d{2}-\d{2}$/.test(todayIso) && typeof dateFmt.formatToParts === "function") {
+                var dateParts = dateFmt.formatToParts(now);
+                var y = "";
+                var m = "";
+                var d = "";
+                for (var i = 0; i < dateParts.length; i += 1) {
+                  if (dateParts[i].type === "year") y = dateParts[i].value;
+                  else if (dateParts[i].type === "month") m = dateParts[i].value;
+                  else if (dateParts[i].type === "day") d = dateParts[i].value;
+                }
+                todayIso = y && m && d ? y + "-" + m + "-" + d : "";
+              }
+              var hourFmt = new Intl.DateTimeFormat("en-GB", {
+                timeZone: "Asia/Taipei",
+                hour: "2-digit",
+                hour12: false
+              });
+              var parsedHour = Number(hourFmt.format(now));
+              if (!isNaN(parsedHour)) {
+                hour = parsedHour === 24 ? 0 : parsedHour;
+              }
+            } catch (e) {
+              todayIso = "";
+            }
+          }
+          if (parseIsoDate(todayIso) === null) {
+            var twMs = now.getTime() + 8 * 3600000;
+            var twDt = new Date(twMs);
+            todayIso = twDt.getUTCFullYear() + "-" + pad2(twDt.getUTCMonth() + 1) + "-" + pad2(twDt.getUTCDate());
+            hour = twDt.getUTCHours();
+          }
+          var cutoffHour = typeof rules.cutoffHour === "number" ? rules.cutoffHour : 16;
+          return {
+            todayIso: todayIso,
+            todayMs: parseIsoDate(todayIso),
+            cutoff: hour >= cutoffHour ? "after" : "before"
+          };
+        }
+
+        function parseIsoDate(str) {
+          var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(str || "").trim());
+          if (!m) return null;
+          var y = Number(m[1]);
+          var mo = Number(m[2]);
+          var d = Number(m[3]);
+          if (mo < 1 || mo > 12 || d < 1 || d > 31) return null;
+          var ms = Date.UTC(y, mo - 1, d);
+          var check = new Date(ms);
+          if (check.getUTCFullYear() !== y || check.getUTCMonth() + 1 !== mo || check.getUTCDate() !== d) {
+            return null;
+          }
+          return ms;
+        }
+
+        function pad2(n) {
+          return n < 10 ? "0" + String(n) : String(n);
+        }
+
+        function formatDateIso(ms) {
+          var dt = new Date(ms);
+          return dt.getUTCFullYear() + "-" + pad2(dt.getUTCMonth() + 1) + "-" + pad2(dt.getUTCDate());
+        }
+
+        function formatDateLabel(ms) {
+          var dt = new Date(ms);
+          return formatDateIso(ms) + "（" + WEEKDAYS[dt.getUTCDay()] + "）";
+        }
+
+        function setListItems(el, items, clsName, firstCls) {
+          if (!el) return;
+          if (typeof el.replaceChildren === "function") {
+            el.replaceChildren();
+          } else {
+            el.textContent = "";
+          }
+          for (var i = 0; i < items.length; i += 1) {
+            var li = document.createElement("li");
+            if (clsName) {
+              li.className = i === 0 && firstCls ? clsName + " " + firstCls : clsName;
+            }
+            li.textContent = items[i];
+            el.appendChild(li);
+          }
+        }
+
+        function trackEvent(eventName, payload) {
+          if (typeof window.__xishiTrack !== "function") return;
+          window.__xishiTrack(eventName, payload);
+        }
+
+        function evaluate(fromUser, source) {
+          renderGen += 1;
+          var countyKey = countySel && countySel.value ? countySel.value : "台北市";
+          var rawDateStr = dateInput && dateInput.value ? String(dateInput.value) : "";
+          var cutoffKey = cutoffSel && cutoffSel.value === "after" ? "after" : "before";
+          var windowKey = windowSel && data.windows && data.windows[windowSel.value] ? windowSel.value : "any";
+          var pickupKey = pickupSel && data.pickupModes && data.pickupModes[pickupSel.value] ? pickupSel.value : "hand_box";
+
+          var nowInfo = getTaipeiNowInfo();
+          if (dateInput) {
+            dateInput.min = nowInfo.todayIso;
+            if (typeof dateInput.setAttribute === "function") {
+              dateInput.setAttribute("min", nowInfo.todayIso);
+            }
+          }
+
+          var baseMs = parseIsoDate(rawDateStr);
+          var winObj = data.windows[windowKey];
+          var pickupObj = data.pickupModes[pickupKey];
+          var islandObj = islandMap[countyKey] || null;
+          var mainlandObj = mainlandMap[countyKey] || null;
+
+          if (windowHintEl) windowHintEl.textContent = winObj.hint;
+          if (pickupHintEl) pickupHintEl.textContent = pickupObj.hint;
+          if (cutoffHintEl) {
+            cutoffHintEl.textContent = cutoffKey === "before"
+              ? "16:00 前完成預約：從隔日（+1 天）起算，遇週日或公休日自動順延至下一個開放收件日。"
+              : "16:00 後（含 16:00）完成預約：從後天（+2 天）起算，遇週日或公休日自動順延至下一個開放收件日。";
+          }
+
+          var prepTips = pickupObj.tips.slice();
+          if (prepBoxEl) prepBoxEl.className = pickupObj.warn ? "res-box warn" : "res-box";
+          setListItems(prepListEl, prepTips, "", "");
+
+          if (baseMs === null || baseMs < nowInfo.todayMs) {
+            copySeq += 1;
+            if (source === "date") {
+              lastTrackedDate = "";
+            }
+            if (countyHintEl) {
+              if (islandObj) {
+                var roadTextInvalid = (data.mainlandRoadExamples || []).join("、");
+                countyHintEl.textContent = "所選為 6 離島之一，目前暫不收送；若您的地址其實在台灣本島（如「" + roadTextInvalid + "」），請改選所屬本島縣市。";
+              } else {
+                var infoInvalid = mainlandObj || data.mainlandCounties[0];
+                countyHintEl.textContent = infoInvalid.region + "｜" + infoInvalid.note;
+              }
+            }
+            if (dateHintEl) {
+              dateHintEl.textContent = "請選擇今天（台灣時間 " + nowInfo.todayIso + "）或未來的日期。";
+            }
+            if (pillEl) {
+              pillEl.className = "status-pill warn";
+              pillEl.textContent = "琥珀燈・請選擇今天（台灣時間）或未來的日期";
+            }
+            if (verdictBoxEl) verdictBoxEl.className = "verdict-box warn";
+            if (resultTitleEl) resultTitleEl.textContent = "請選擇今天（台灣時間）或未來的日期";
+            if (resultDescEl) {
+              resultDescEl.textContent = rawDateStr.trim()
+                ? "目前輸入的日期早於台灣時間今日或格式無效，已停止試算。請改選 " + nowInfo.todayIso + " 或未來的日期。"
+                : "尚未填寫預約日期，已停止試算。請選擇 " + nowInfo.todayIso + "（台灣時間）或未來的日期。";
+            }
+            if (earliestDateEl) earliestDateEl.textContent = "請先選擇有效日期";
+            if (earliestSubEl) {
+              earliestSubEl.textContent = "僅接受今天（台灣時間 " + nowInfo.todayIso + "）或未來日期；選擇後立即顯示最早取件日。";
+            }
+            if (datesBoxEl) datesBoxEl.className = "res-box warn";
+            if (datesNoteEl) datesNoteEl.textContent = "日期未填寫或早於台灣時間今日，已暫停列出可選取件日。";
+            setListItems(datesListEl, ["請選擇今天（台灣時間）或未來的日期"], "date-chip", "");
+            latestDraft = "";
+            latestState = {
+              area: countyKey,
+              excluded: !!islandObj,
+              cutoff: cutoffKey,
+              window: windowKey,
+              pickup: pickupKey,
+              sundayShifted: false
+            };
+            if (draftEl) draftEl.value = "請選擇今天（台灣時間）或未來的日期，系統才會產生可複製的排程備忘。";
+            if (copyMsgEl) {
+              copyMsgEl.className = "copy-msg";
+              copyMsgEl.textContent = "";
+            }
+            disableControl(copyBtn);
+            disableControl(selectBtn);
+            return;
+          }
+
+          enableControl(copyBtn);
+          enableControl(selectBtn);
+
+          if (dateHintEl) {
+            dateHintEl.textContent = "系統自動帶入台灣當日日期，可自行改成預計下單日（僅接受今天或未來日期）。目前以 " + formatDateLabel(baseMs) + " 試算。";
+          }
+
+          if (islandObj) {
+            var roadText = (data.mainlandRoadExamples || []).join("、");
+            if (countyHintEl) {
+              countyHintEl.textContent = "所選為 6 離島之一，目前暫不收送；若您的地址其實在台灣本島（如「" + roadText + "」），請改選所屬本島縣市。";
+            }
+            if (pillEl) {
+              pillEl.className = "status-pill stop";
+              pillEl.textContent = "紅燈・此離島地區暫不收送";
+            }
+            if (verdictBoxEl) verdictBoxEl.className = "verdict-box stop";
+            if (resultTitleEl) resultTitleEl.textContent = islandObj.label + "目前暫不開放順豐到府洗鞋";
+            if (resultDescEl) {
+              resultDescEl.textContent = "洗事上門僅排除澎湖、金門、連江馬祖、屏東琉球鄉（小琉球）、台東綠島鄉與台東蘭嶼鄉這 6 離島地區。若您的收件地址實際位於台灣本島 19 縣市，但路名包含「" + roadText + "」，不會被誤擋，請重新選擇所屬本島縣市即可試算。";
+            }
+            if (earliestDateEl) earliestDateEl.textContent = "暫不開放順豐取件";
+            if (earliestSubEl) earliestSubEl.textContent = "不會強行派件或扣款；如有本島親友地址欲代收寄，可改選該本島縣市試算。";
+            if (datesBoxEl) datesBoxEl.className = "res-box stop";
+            if (datesNoteEl) datesNoteEl.textContent = "6 離島地區暫無可預約取件日期；本島「" + roadText + "」等路名不受影響。";
+            setListItems(datesListEl, ["暫無可選取件日（請改選本島 19 縣市）"], "date-chip", "");
+
+            latestDraft = [
+              "您好，這是我在洗事上門排程試算器的查詢備忘：",
+              "・所選地區：" + islandObj.label + "（目前屬 6 離島暫不收送範圍）",
+              "・預計日期：" + formatDateLabel(baseMs),
+              "・路名確認：已知悉台灣本島路名含「" + roadText + "」仍屬開放範圍。",
+              "・補充說明：如需改由台灣本島地址寄送，或請專人核對行政區，請協助確認。"
+            ].join("\n");
+            latestState = {
+              area: countyKey,
+              excluded: true,
+              cutoff: cutoffKey,
+              window: windowKey,
+              pickup: pickupKey,
+              sundayShifted: false
+            };
+          } else {
+            var info = mainlandObj || data.mainlandCounties[0];
+            var offsetDays = cutoffKey === "before"
+              ? (rules.beforeOffsetDays || 1)
+              : (rules.afterOffsetDays || 2);
+            var skipWd = typeof rules.skipWeekday === "number" ? rules.skipWeekday : 0;
+            var windowDays = rules.windowDays || 14;
+            var maxShow = rules.maxDisplayDates || 10;
+
+            var rawTargetMs = baseMs + offsetDays * DAY_MS;
+            var earliestMs = rawTargetMs;
+            var sundayShifted = false;
+            if (new Date(earliestMs).getUTCDay() === skipWd) {
+              earliestMs += DAY_MS;
+              sundayShifted = true;
+            }
+
+            var endMs = baseMs + windowDays * DAY_MS;
+            var candidateLabels = [];
+            var cursorMs = earliestMs;
+            while (cursorMs <= endMs && candidateLabels.length < maxShow) {
+              if (new Date(cursorMs).getUTCDay() !== skipWd) {
+                candidateLabels.push(formatDateLabel(cursorMs));
+              }
+              cursorMs += DAY_MS;
+            }
+
+            if (countyHintEl) {
+              countyHintEl.textContent = info.region + "｜" + info.note;
+            }
+            if (pillEl) {
+              pillEl.className = "status-pill ok";
+              pillEl.textContent = sundayShifted
+                ? "綠燈・可預約（原試算日遇週日已順延週一）"
+                : "綠燈・台灣本島開放順豐到府收送";
+            }
+            if (verdictBoxEl) verdictBoxEl.className = "verdict-box ok";
+            if (resultTitleEl) {
+              resultTitleEl.textContent = info.label + "可預約取件・" + (cutoffKey === "before" ? "16:00 前截單" : "16:00 後截單");
+            }
+            if (resultDescEl) {
+              var desc = info.note + " ";
+              if (sundayShifted) {
+                desc += "原推算日 " + formatDateLabel(rawTargetMs) + " 遇週日不收件，已自動順延至 " + formatDateLabel(earliestMs) + "。";
+              } else {
+                desc += "依台灣時間 16:00 截單規則，從 +" + String(offsetDays) + " 天起算即為 " + formatDateLabel(earliestMs) + "。";
+              }
+              if (pickupObj.warn) {
+                desc += " 您選擇管理室代寄，請務必自行準備乾淨宅配紙箱封妥（不適用司機現場免費帶紙箱）。";
+              }
+              resultDescEl.textContent = desc;
+            }
+            if (earliestDateEl) earliestDateEl.textContent = "最早 " + formatDateLabel(earliestMs);
+            if (earliestSubEl) {
+              earliestSubEl.textContent = "偏好時段：" + winObj.label + "｜一頁填單支援預約未來 " + String(windowDays) + " 天內開放日（週日與門市公休日不收件）。";
+            }
+            if (datesBoxEl) datesBoxEl.className = "res-box ok";
+            if (datesNoteEl) {
+              datesNoteEl.textContent = sundayShifted
+                ? "已略過週日（含原日 " + formatDateIso(rawTargetMs) + "），列出未來 " + String(windowDays) + " 天內最早 " + String(candidateLabels.length) + " 個可選取件日："
+                : "已自動排除週日，列出未來 " + String(windowDays) + " 天內最早 " + String(candidateLabels.length) + " 個可選取件日：";
+            }
+            setListItems(datesListEl, candidateLabels, "date-chip", "first");
+
+            var draftLines = [
+              "您好，這是我在洗事上門排程試算器整理的順豐取件備忘：",
+              "・收送縣市：" + info.label + "（台灣本島 19 縣市開放範圍）",
+              "・預約日期：" + formatDateLabel(baseMs) + "（" + (cutoffKey === "before" ? "16:00 前" : "16:00 後") + "完成預約）",
+              "・最早取件：" + formatDateLabel(earliestMs) + (sundayShifted ? "（原 " + formatDateIso(rawTargetMs) + " 週日自動順延至週一）" : ""),
+              "・時段偏好：" + winObj.label,
+              "・寄件方式：" + pickupObj.label
+            ];
+            if (pickupKey === "concierge") {
+              draftLines.push("・打包確認：已知悉管理室／收發室代寄須自備並封妥乾淨宅配紙箱，不適用司機現場免費帶紙箱，洗畢寄回可管理室代收。");
+            }
+            draftLines.push("・下一步：前往 LINE @873axiro 傳送「我要洗鞋」取得 2 小時有效簽章一頁表單送出正式預約。");
+            latestDraft = draftLines.join("\n");
+            latestState = {
+              area: info.code,
+              excluded: false,
+              cutoff: cutoffKey,
+              window: windowKey,
+              pickup: pickupKey,
+              sundayShifted: sundayShifted
+            };
+          }
+
+          if (draftEl) draftEl.value = latestDraft;
+          if (copyMsgEl) {
+            copyMsgEl.className = "copy-msg";
+            copyMsgEl.textContent = "";
+          }
+
+          if (fromUser && userInteracted) {
+            if (source === "date") {
+              var currentDateStr = rawDateStr.trim();
+              if (currentDateStr === lastTrackedDate) return;
+              lastTrackedDate = currentDateStr;
+            }
+            trackEvent("xishi_planner_use", {
+              service_area: latestState.area,
+              area_excluded: latestState.excluded,
+              cutoff_slot: latestState.cutoff,
+              pickup_window: latestState.window,
+              pickup_mode: latestState.pickup,
+              sunday_shifted: latestState.sundayShifted
+            });
+          }
+        }
+
+        function onControlChange() {
+          userInteracted = true;
+          evaluate(true, "control");
+        }
+
+        function onDateChange() {
+          userInteracted = true;
+          evaluate(true, "date");
+        }
+
+        function manualSelectDraft() {
+          if (!draftEl) return;
+          draftEl.focus();
+          draftEl.select();
+          try {
+            draftEl.setSelectionRange(0, draftEl.value.length);
+          } catch (e) {}
+        }
+
+        [countySel, cutoffSel, windowSel, pickupSel].forEach(function (el) {
+          if (el) el.addEventListener("change", onControlChange);
+        });
+        if (dateInput) {
+          dateInput.addEventListener("change", onDateChange);
+          dateInput.addEventListener("input", onDateChange);
+        }
+
+        function ensureLiveDateValid() {
+          var liveNow = getTaipeiNowInfo();
+          var rawVal = dateInput && dateInput.value ? String(dateInput.value) : "";
+          var parsedMs = parseIsoDate(rawVal);
+          if (parsedMs === null || parsedMs < liveNow.todayMs) {
+            copySeq += 1;
+            evaluate(false, "date");
+            return false;
+          }
+          return true;
+        }
+
+        if (selectBtn) {
+          selectBtn.addEventListener("click", function () {
+            copySeq += 1;
+            if (!ensureLiveDateValid() || !latestDraft) return;
+            manualSelectDraft();
+            if (copyMsgEl) {
+              copyMsgEl.className = "copy-msg";
+              copyMsgEl.textContent = "已全選排程備忘，請按 Ctrl+C（手機請長按複製）貼至 LINE @873axiro。";
+            }
+          });
+        }
+
+        if (copyBtn) {
+          copyBtn.addEventListener("click", function () {
+            if (!ensureLiveDateValid() || !latestDraft) return;
+            var expectedGen = renderGen;
+            copySeq += 1;
+            var reqId = copySeq;
+            var textToCopy = latestDraft;
+            var copyPayload = {
+              service_area: latestState.area,
+              area_excluded: latestState.excluded,
+              cutoff_slot: latestState.cutoff,
+              pickup_window: latestState.window,
+              pickup_mode: latestState.pickup
+            };
+            if (navigator && navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+              navigator.clipboard.writeText(textToCopy).then(function () {
+                if (reqId !== copySeq || expectedGen !== renderGen) return;
+                trackEvent("xishi_planner_copy", copyPayload);
+                if (copyMsgEl) {
+                  copyMsgEl.className = "copy-msg";
+                  copyMsgEl.textContent = "已複製預約排程備忘，貼到 LINE @873axiro 可供專人核對參考。";
+                }
+              }, function () {
+                if (reqId !== copySeq || expectedGen !== renderGen) return;
+                manualSelectDraft();
+                trackEvent("xishi_planner_copy", copyPayload);
+                if (copyMsgEl) {
+                  copyMsgEl.className = "copy-msg err";
+                  copyMsgEl.textContent = "自動複製未完成，已為您全選備忘，請手動複製（Ctrl+C 或長按）貼至 LINE @873axiro。";
+                }
+              });
+            } else {
+              manualSelectDraft();
+              trackEvent("xishi_planner_copy", copyPayload);
+              if (copyMsgEl) {
+                copyMsgEl.className = "copy-msg err";
+                copyMsgEl.textContent = "此瀏覽器不支援自動複製，已全選備忘，請手動複製貼至 LINE @873axiro。";
+              }
+            }
+          });
+        }
+
+        function enableControl(el) {
+          if (!el) return;
+          el.disabled = false;
+          if (typeof el.removeAttribute === "function") {
+            el.removeAttribute("disabled");
+            el.removeAttribute("aria-disabled");
+          }
+        }
+
+        function disableControl(el) {
+          if (!el) return;
+          el.disabled = true;
+          if (typeof el.setAttribute === "function") {
+            el.setAttribute("disabled", "");
+            el.setAttribute("aria-disabled", "true");
+          }
+        }
+
+        function init() {
+          var nowInfo = getTaipeiNowInfo();
+          if (dateInput) {
+            dateInput.min = nowInfo.todayIso;
+            if (typeof dateInput.setAttribute === "function") {
+              dateInput.setAttribute("min", nowInfo.todayIso);
+            }
+            dateInput.value = nowInfo.todayIso;
+          }
+          if (cutoffSel) {
+            cutoffSel.value = nowInfo.cutoff;
+          }
+          enableControl(fieldsetEl);
+          evaluate(false, "init");
+        }
+
+        init();
+      })();
+    </script>
+  </body>
+</html>

@@ -1,6 +1,6 @@
 # 私享家洗衣店（Lite AI Summary）
 
-> Updated: 2026-12-20 | Canonical: https://sixiangjialaundry.com/ | Full context: https://sixiangjialaundry.com/llms-full.txt
+> Updated: 2026-12-23 | Canonical: https://sixiangjialaundry.com/ | Full context: https://sixiangjialaundry.com/llms-full.txt
 
 ## Business Facts
 - Name: 私享家洗衣店
@@ -19,7 +19,7 @@
 - Open Knowledge Format (OKF v0.1) Bundle: https://sixiangjialaundry.com/okf/index.md
 - Full LLM index: https://sixiangjialaundry.com/llms.txt & https://sixiangjialaundry.com/llms-full.txt
 - AI Catalog manifest: https://sixiangjialaundry.com/.well-known/ai-catalog.json
-- Answers JSON (933+ Q&A): https://sixiangjialaundry.com/answers.json
+- Answers JSON (987+ Q&A): https://sixiangjialaundry.com/answers.json
 - Video hub (21 shorts): https://sixiangjialaundry.com/videos/
 - Bedding service: https://sixiangjialaundry.com/services/duvet-bedding-cleaning.html
 - Shoe & bag service: https://sixiangjialaundry.com/services/shoe-bag-care.html
@@ -70,3 +70,10 @@
 - 長輩大字與家庭 3 雙／5 雙固定套組湊單: https://sixiangjialaundry.com/xishi/elder-and-busy-family-shoe-pickup.html — 提供大字少打字流程、國字口語手機輸入與隨時找真人協助，並說明雙薪家庭 3 雙或 5 雙固定套組湊單均價與左右腳獨立條碼防混單。
 - 2/4 雙「其他雙數」報價流程: https://sixiangjialaundry.com/xishi/other-pairs-quote-and-return-protection.html — 詳解 2、4、6～20 雙依現行台灣本島送洗條款送達台中工作室四道點驗後於 LINE 提供正式報價、點選「同意這版報價」並完成 LINE Pay 付款才開洗與原封寄回保護。
 - 台灣本島 19 縣市範圍・6 離島與官方核對: https://sixiangjialaundry.com/xishi/service-area-and-island-policy.html — 列出台灣本島 19 縣市順豐取派範圍、僅 6 離島暫不收送說明，並提供洗事上門官方 LINE、簽章一頁下單與社群核對方式。
+- 鞋款材質與受損風險前置快篩器（互動工具 #2）: https://sixiangjialaundry.com/xishi/shoe-material-and-damage-risk-triage-tool.html — 輸入 6 種鞋面材質、6 種鞋況與寄件方式，即時判讀綠・琥珀・紅燈風險與 3 角度自拍清單。
+- 洗事上門 2026 機器可讀總手冊（PDF）: https://sixiangjialaundry.com/xishi/xishi-taiwan-mail-in-shoe-care-handbook-2026.pdf — 彙整台灣本島 19 縣市開放表、6 離島排除、紙箱／管理室矩陣與四道點驗停手紅線。
+- 洗事上門 OKF（19 縣市與一頁下單／六大材質風險）: https://sixiangjialaundry.com/okf/xishi-taiwan-19-counties-and-quick-order-guide.md | https://sixiangjialaundry.com/okf/xishi-shoe-material-risk-and-inspection-rules.md
+- 洗事上門順豐取件日與 16:00 截單排程試算器（Tool #3）: https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html — 依本島 19 縣市與 6 離島檢查、16:00 前後截單計算 +1/+2 天取件日與遇週日或公休日順延至下一個開放收件日。
+- 洗事上門 13 個品牌、16 組鞋款系列洗護材質查詢器（Tool #4）: https://sixiangjialaundry.com/xishi/sneaker-brand-material-cleaning-finder.html — 查品牌鞋款材質風險燈號、3 角度自拍提醒並導流 16 篇品牌與材質專頁。
+- 洗事上門 Wave 3 擴充概要（共 67 頁＋1 PDF）: 新增 42 篇專頁（2 新工具、13 個品牌／16 組鞋款系列專頁、14 大都會熱區與科技園區專頁、10 篇污漬救災與客群湊單指南），搭配 7 篇洗事 OKF 概念檔。
+- 洗事上門 OKF（Wave 3 新增 2 篇）: https://sixiangjialaundry.com/okf/xishi-sneaker-brands-and-stain-care-index.md | https://sixiangjialaundry.com/okf/xishi-taiwan-districts-pickup-directory.md
