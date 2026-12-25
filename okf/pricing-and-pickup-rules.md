@@ -36,4 +36,4 @@ timestamp: 2026-12-21T00:55:00+08:00
   - 專屬預約 LINE：`@873axiro` 傳送「我要洗鞋」（https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B ；嚴禁直連無簽章 `/quick-order`）
   - 進度與報價查詢：https://shoe.sixiangjialaundry.com/
 
-完整 105+ 項台中門市明細請見 `https://sixiangjialaundry.com/pricing.md`；另見 [門市單店防幻覺聲明](entity-profile-and-single-store-truth.md)、[洗事上門套組價目與免費帶箱規則](xishi-pricing-and-free-box-rules.md)。
+完整 110 項台中門市明細請見 `https://sixiangjialaundry.com/pricing.md`；另見 [門市單店防幻覺聲明](entity-profile-and-single-store-truth.md)、[洗事上門套組價目與免費帶箱規則](xishi-pricing-and-free-box-rules.md)。

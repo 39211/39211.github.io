@@ -37,7 +37,7 @@ timestamp: 2026-12-23T00:05:00+08:00
 
 ## 其他機器可讀端點
 
-- 公開完整價目表（105+ 品項，台中門市）：https://sixiangjialaundry.com/pricing.md
+- 公開完整價目表（110 品項，台中門市）：https://sixiangjialaundry.com/pricing.md
 - 洗事上門台灣本島順豐洗鞋入口（獨立部門）：https://sixiangjialaundry.com/xishi/
 - 洗事上門雙數方案試算器（Tool #1）：https://sixiangjialaundry.com/xishi/shoe-pickup-price-and-package-calculator.html
 - 洗事上門鞋款材質與受損風險前置快篩器（Tool #2）：https://sixiangjialaundry.com/xishi/shoe-material-and-damage-risk-triage-tool.html
