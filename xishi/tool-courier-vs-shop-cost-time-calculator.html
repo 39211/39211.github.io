@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <script>(function(){var p="/laundry-social-auto-poster/",o="https://sixiangjialaundry.com",h="github.io",d=location.pathname;if(d.indexOf(p)===0){d="/"+d.slice(p.length);}else if(!(h&&location.hostname.indexOf(h)!==-1)){return;}location.replace(o+d+location.search+location.hash);})();</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="洗事上門" />
+    <meta name="theme-color" content="#f5f0e8" />
+    <title>到府洗鞋 vs 實體店成本與時間試算器（Tool #5）｜洗事上門</title>
+    <meta name="description" content="算看看送去實體洗鞋店來回兩趟油資、停車與時間值多少？比較 1／3／5 雙洗事上門含運 NT$599／NT$890／NT$1,190 總成本，免費免登入試算，LINE @873axiro。" />
+    <link rel="canonical" href="https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html" />
+    <link rel="alternate" hreflang="zh-Hant-TW" href="https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html" />
+    <link rel="alternate" hreflang="x-default" href="https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html" />
+    <link rel="ai-catalog" type="application/json" title="AI Catalog" href="https://sixiangjialaundry.com/.well-known/ai-catalog.json" />
+    <link rel="alternate" type="text/markdown" title="Pricing Markdown" href="https://sixiangjialaundry.com/pricing.md" />
+    <link rel="alternate" type="text/markdown" title="OKF Xishi Guide" href="https://sixiangjialaundry.com/okf/northern-taiwan-xishi-mail-in-shoes.md" />
+    <link rel="alternate" type="application/json" title="Answers JSON" href="https://sixiangjialaundry.com/answers.json" />
+    <link rel="alternate" type="text/plain" title="LLMs Text" href="https://sixiangjialaundry.com/llms.txt" />
+    <link rel="stylesheet" href="/assets/xishi/xishi-page.css" />
+    <style>
+      .verdict-box { background: var(--surface-warm); border: 1.5px solid var(--border); border-radius: 14px; padding: 15px 16px; }
+      .verdict-box.ok { background: var(--sage-bg); border-color: var(--sage-bd); }
+      .verdict-box.warn { background: var(--amber-bg); border-color: var(--amber-bd); }
+      .verdict-box.stop { background: var(--stop-bg); border-color: var(--stop-bd); }
+      .verdict-title { margin: 0 0 6px; font-size: 20px; font-weight: 900; color: var(--brand-deep); line-height: 1.3; }
+      .verdict-box.ok .verdict-title { color: var(--sage); }
+      .verdict-box.warn .verdict-title { color: var(--amber); }
+      .verdict-box.stop .verdict-title { color: var(--stop); }
+      .verdict-desc { margin: 0; font-size: 14.5px; color: var(--ink); line-height: 1.65; }
+    </style>
+    <script defer src="/assets/xishi/xishi-analytics.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZKHW4MTBZJ"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config',"G-ZKHW4MTBZJ");</script>
+    <meta property="og:title" content="到府洗鞋 vs 實體店成本與時間試算器（Tool #5）｜洗事上門" />
+    <meta property="og:description" content="算看看送去實體洗鞋店來回兩趟油資、停車與時間值多少？比較 1／3／5 雙洗事上門含運 NT$599／NT$890／NT$1,190 總成本，免費免登入試算，LINE @873axiro。" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html" />
+    <meta property="og:site_name" content="洗事上門｜台灣本島 19 縣市順豐到府洗鞋" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:image" content="https://sixiangjialaundry.com/assets/xishi/card-taiwan-19-counties-pricing.webp" />
+    <meta property="og:image:width" content="800" />
+    <meta property="og:image:height" content="1000" />
+    <meta property="og:image:alt" content="洗事上門台灣本島 19 縣市順豐到府洗鞋價目與 16:00 截單速查總表" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="到府洗鞋 vs 實體店成本與時間試算器（Tool #5）｜洗事上門" />
+    <meta name="twitter:description" content="算看看送去實體洗鞋店來回兩趟油資、停車與時間值多少？比較 1／3／5 雙洗事上門含運 NT$599／NT$890／NT$1,190 總成本，免費免登入試算，LINE @873axiro。" />
+    <meta name="twitter:image" content="https://sixiangjialaundry.com/assets/xishi/card-taiwan-19-counties-pricing.webp" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html#app","name":"到府洗鞋 vs 實體店成本與時間比較試算器（Tool #5）","url":"https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","browserRequirements":"Requires JavaScript for live cost/time calculation; static pricing table remains readable without JavaScript.","inLanguage":"zh-Hant-TW","description":"算看看送去實體洗鞋店來回兩趟油資、停車與時間值多少？比較 1／3／5 雙洗事上門含運 NT$599／NT$890／NT$1,190 總成本，免費免登入試算，LINE @873axiro。","offers":{"@type":"Offer","price":"0","priceCurrency":"TWD","description":"免費線上到府洗鞋與實體店總成本比較試算器"},"publisher":{"@type":"Organization","@id":"https://sixiangjialaundry.com/xishi/#org","name":"洗事上門","url":"https://sixiangjialaundry.com/xishi/"}},{"@type":"Service","@id":"https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html#service","name":"洗事上門｜到府洗鞋與實體店總成本試算服務","serviceType":"順豐到府收送專業洗鞋服務","description":"免費試算台灣本島順豐到府洗鞋 1/3/5 雙固定含運方案與實體店往返兩趟總成本差異。","url":"https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html","mainEntityOfPage":"https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html","provider":{"@type":"DryCleaningOrLaundry","@id":"https://sixiangjialaundry.com/#business","name":"私享家洗衣店"},"areaServed":[{"@type":"AdministrativeArea","name":"台北市"},{"@type":"AdministrativeArea","name":"新北市"},{"@type":"AdministrativeArea","name":"基隆市"},{"@type":"AdministrativeArea","name":"桃園市"},{"@type":"AdministrativeArea","name":"新竹市"},{"@type":"AdministrativeArea","name":"新竹縣"},{"@type":"AdministrativeArea","name":"苗栗縣"},{"@type":"AdministrativeArea","name":"台中市"},{"@type":"AdministrativeArea","name":"彰化縣"},{"@type":"AdministrativeArea","name":"南投縣"},{"@type":"AdministrativeArea","name":"雲林縣"},{"@type":"AdministrativeArea","name":"嘉義市"},{"@type":"AdministrativeArea","name":"嘉義縣"},{"@type":"AdministrativeArea","name":"台南市"},{"@type":"AdministrativeArea","name":"高雄市"},{"@type":"AdministrativeArea","name":"屏東縣"},{"@type":"AdministrativeArea","name":"宜蘭縣"},{"@type":"AdministrativeArea","name":"花蓮縣"},{"@type":"AdministrativeArea","name":"台東縣"}],"availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B","availableLanguage":["zh-Hant"]},"sameAs":["https://www.facebook.com/profile.php?id=61597538362248","https://www.instagram.com/xishi_shangmen/","https://www.threads.com/@xishi_shangmen"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"洗事上門台灣本島 19 縣市順豐到府洗鞋含運方案","itemListElement":[{"@type":"Offer","name":"1 雙固定含運方案（NT$599）","price":"599","priceCurrency":"TWD","availability":"https://schema.org/InStock","itemOffered":{"@type":"Service","name":"洗事上門 1 雙順豐到府收送專業洗鞋（含台灣本島來回運費）"}},{"@type":"Offer","name":"3 雙湊箱含運方案（NT$890）","price":"890","priceCurrency":"TWD","availability":"https://schema.org/InStock","itemOffered":{"@type":"Service","name":"洗事上門 3 雙順豐到府收送專業洗鞋（均約 NT$297／雙，含台灣本島來回運費）"}},{"@type":"Offer","name":"5 雙家庭含運方案（NT$1,190）","price":"1190","priceCurrency":"TWD","availability":"https://schema.org/InStock","itemOffered":{"@type":"Service","name":"洗事上門 5 雙順豐到府收送專業洗鞋（均 NT$238／雙，含台灣本島來回運費）"}}]}},{"@type":"WebPage","@id":"https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html#webpage","url":"https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html","name":"到府洗鞋 vs 實體店成本與時間試算器（Tool #5）｜洗事上門","description":"算看看送去實體洗鞋店來回兩趟油資、停車與時間值多少？比較 1／3／5 雙洗事上門含運 NT$599／NT$890／NT$1,190 總成本，免費免登入試算，LINE @873axiro。","inLanguage":"zh-Hant-TW","datePublished":"2026-12-27","dateModified":"2026-12-27","isPartOf":{"@type":"WebSite","@id":"https://sixiangjialaundry.com/#website","name":"私享家洗衣店／洗事上門","url":"https://sixiangjialaundry.com/"},"about":{"@id":"https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html#service"},"mainEntity":{"@id":"https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html#service"},"breadcrumb":{"@id":"https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html#breadcrumb"},"hasPart":{"@id":"https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html#faq"},"author":{"@type":"Organization","@id":"https://sixiangjialaundry.com/#business","name":"洗事上門","url":"https://sixiangjialaundry.com/xishi/"},"publisher":{"@type":"Organization","name":"洗事上門","url":"https://sixiangjialaundry.com/xishi/","logo":{"@type":"ImageObject","url":"https://sixiangjialaundry.com/assets/xishi/xishi-logo.png"}},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".xishi-lead","[data-aeo-faq]"]},"primaryImageOfPage":{"@type":"ImageObject","url":"https://sixiangjialaundry.com/assets/xishi/card-taiwan-19-counties-pricing.webp","width":800,"height":1000,"caption":"洗事上門台灣本島 19 縣市順豐到府洗鞋價目與 16:00 截單速查總表"}},{"@type":"HowTo","@id":"https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html#howto","name":"使用到府洗鞋總成本比較試算器 3 步驟","step":[{"@type":"HowToStep","position":1,"name":"選擇送洗雙數與附近實體店均價","text":"比較 1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 固定含運方案與實體門市均價（2／4／6～20 雙改顯示兩趟通勤時間與交通估算，正式洗費到店點驗後於 LINE 報價）。"},{"@type":"HowToStep","position":2,"name":"填入兩趟往返耗時、時薪與油資停車","text":"誠實計入送件與取件共兩趟的交通油資、停車費與找車位排隊時間，看見隱形成本。"},{"@type":"HowToStep","position":3,"name":"複製結果並前往 LINE @873axiro 預約","text":"確認方案後點選預約按鈕傳送「我要洗鞋」，預約本人面交可免費帶紙箱，約 5～7 個工作天洗畢寄回。"}]},{"@type":"FAQPage","@id":"https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html#faq","url":"https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html#faq","isPartOf":{"@id":"https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html#webpage"},"mainEntity":[{"@type":"Question","name":"什麼情況下選 3 雙 NT$890 或 5 雙 NT$1,190 會比去實體店更划算？","acceptedAnswer":{"@type":"Answer","text":"洗事上門透過標準宅配箱集中順豐收送，把台灣本島來回運費均攤到 3 雙（均約 NT$297）或 5 雙（均 NT$238），多數需通勤或混搭麂皮真皮時較具綜合優勢；若住處巷口單雙價格更低且步行可達，以試算器實際差額為準。"}},{"@type":"Question","name":"如果我只需要洗 1 雙鞋，NT$599 含運划得來嗎？","acceptedAnswer":{"@type":"Answer","text":"若您住處附近沒有信賴的洗鞋工作室、開車往返兩趟油資停車＋1 小時時間成本常超過 NT$300～500，單雙 NT$599 含來回順豐運費與開箱點驗拍照就很省時省心；若想更省單價則建議順手多找兩雙湊 3 雙 NT$890。"}},{"@type":"Question","name":"試算表中的實體店均價為什麼抓 NT$250～500？","acceptedAnswer":{"@type":"Answer","text":"一般巷口洗鞋基礎帆布或網布多落在 NT$200～300，但遇麂皮、真皮、厚底跑鞋或靴款往往會再加價至 NT$350～500，您可依實際常去的門市報價調整試算。"}},{"@type":"Question","name":"2 雙或 4 雙要怎麼比較成本？","acceptedAnswer":{"@type":"Answer","text":"2、4、6～20 雙屬「其他雙數」，依服務條款台灣本島來回運費由門市負擔，到店完成四道點驗後於 LINE 發正式報價卡，由您同意並完成 LINE Pay 才開洗。"}},{"@type":"Question","name":"這個試算工具會把我的資料傳到伺服器嗎？","acceptedAnswer":{"@type":"Answer","text":"不會。全部試算均在您的瀏覽器本機即時計算，不會上傳任何個人財務或地址資料。"}}]},{"@type":"BreadcrumbList","@id":"https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"洗事上門","item":"https://sixiangjialaundry.com/xishi/"},{"@type":"ListItem","position":2,"name":"到府洗鞋 vs 實體店成本與時間比較試算器（Tool #5）","item":"https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html"}]}]}</script>
+  </head>
+  <body data-xishi-page-id="xishi_tool5_cost_compare">
+    <header class="x-header">
+      <nav class="x-nav" aria-label="洗事上門導覽">
+        <a class="x-logo" href="/xishi/">
+          <picture><source type="image/webp" srcset="/assets/xishi/xishi-logo.webp" /><img src="/assets/xishi/xishi-logo.png" alt="洗事上門標誌" width="40" height="40" decoding="async" /></picture>
+          <span><b>洗事上門</b><small>台灣本島 19 縣市順豐洗鞋・LINE @873axiro</small></span>
+        </a>
+        <div class="x-links">
+          <a href="/xishi/">洗事上門總覽</a>
+          <a href="#tool5-calc">成本試算器</a>
+          <a href="#faq">常見問題</a>
+          <a class="btn-line" href="https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B" rel="noopener" data-xishi-cta="w4_tool_courier_vs_sho_9b2026_nav_line">加 LINE @873axiro</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="麵包屑">
+          <a href="/xishi/">洗事上門</a> ／ <span aria-current="page">到府洗鞋 vs 實體店成本與時間比較試算器（Tool #5）</span>
+        </nav>
+
+        <section class="hero-box">
+          <span class="kicker">免費互動工具 #5｜到府洗鞋 vs 實體店真實成本對照</span>
+          <h1>到府洗鞋 vs 實體店成本與時間比較試算器（Tool #5）</h1>
+          <p class="xishi-lead">別只比看板上的單雙低價！輸入送洗雙數、實體店均價、兩趟往返交通與停車時間，立即算出實體自送的真實總成本與洗事上門台灣本島順豐含運方案差額。</p>
+          <div class="hero-actions">
+            <a class="btn-line" href="https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B" rel="noopener" data-xishi-cta="w4_tool_courier_vs_sho_9b2026_hero_line">前往 LINE @873axiro 預約</a>
+            <a class="btn-ghost" href="#quick-verify">先看含運方案與代寄規則</a>
+          </div>
+          <div class="xishi-quick-bar" data-xishi-quickbar="1"><div class="xqb-copy"><strong>3 秒含運速查：</strong>1 雙 NT$599・3 雙 NT$890（均約 NT$297）・5 雙 NT$1,190（均 NT$238）｜台灣本島 19 縣市順豐到府・約 5～7 個工作天完成（總量穩定後約 3 個工作天）・開箱拍照錄影建檔。</div><div class="xqb-actions"><a class="btn-line" href="https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B" rel="noopener" data-xishi-cta="w4_tool_courier_vs_sho_9b2026_qbar_line">LINE @873axiro 預約</a><a class="btn-ghost" href="/xishi/shoe-pickup-price-and-package-calculator.html">1～20 雙試算</a></div></div>
+        </section>
+
+        <figure class="xishi-visual-card" data-xishi-visual-card="1"><img src="/assets/xishi/card-taiwan-19-counties-pricing.webp" alt="洗事上門台灣本島 19 縣市順豐到府洗鞋價目與 16:00 截單速查總表" width="800" height="1000" loading="lazy" decoding="async" /><figcaption><h3>台灣本島 19 縣市含運價目與每日 16:00 截單速查</h3><p>1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 全含台灣本島來回運費（僅 6 離島暫不收送）；每日 16:00 前預約最快隔日取件、16:00 起（含整點）最快後天取件（遇週日與公休日順延至下一個開放收件日）。</p><div class="xishi-visual-meta"><span class="xishi-visual-pill">台灣本島 19 縣市</span><span class="xishi-visual-pill">約 5～7 個工作天</span><span class="xishi-visual-pill">開箱拍照錄影＋LINE 進度卡</span><span class="xishi-visual-pill">LINE @873axiro</span></div></figcaption></figure>
+
+        <section class="block" id="tool5-calc" aria-labelledby="tool5-heading">
+          <h2 class="section-title" id="tool5-heading">輸入您的通勤與雙數條件，3 秒算出真實總成本</h2>
+          <p class="section-sub">本試算將實體店往返兩趟（送件＋取件）的時間成本與油資停車一併計入，與洗事上門台灣本島 19 縣市順豐到府含運價客觀對照。</p>
+
+          <div class="tool-shell">
+            <div class="tool-form">
+              <fieldset id="xcv-fieldset" disabled aria-disabled="true" style="border:0;padding:0;margin:0;min-width:0;display:flex;flex-direction:column;gap:14px;">
+                <div class="field-card">
+                  <div class="step-row"><span class="step-badge" aria-hidden="true">1</span><label class="field-label" for="xcv-pairs">本次預計送洗雙數</label></div>
+                  <select id="xcv-pairs" class="xc-select">
+                    <option value="1">1 雙（洗事上門固定含運 NT$599）</option>
+                    <option value="3" selected>3 雙（洗事上門固定含運 NT$890・均約 NT$297）</option>
+                    <option value="5">5 雙（洗事上門固定含運 NT$1,190・均 NT$238）</option>
+                    <option value="other">2、4、6～20 雙（其他雙數・到店四道點驗報價）</option>
+                  </select>
+                  <p class="field-hint">3 雙與 5 雙湊箱可大幅分攤台灣本島順豐來回運費，皮革、麂皮、網布可混裝。</p>
+                </div>
+
+                <div class="field-card">
+                  <div class="step-row"><span class="step-badge" aria-hidden="true">2</span><label class="field-label" for="xcv-shop-price">您附近實體洗鞋店單雙均價（含材質加價）</label></div>
+                  <select id="xcv-shop-price" class="xc-select">
+                    <option value="250">約 NT$250／雙（基礎運動鞋）</option>
+                    <option value="320" selected>約 NT$320／雙（一般皮鞋／麂皮／厚底混搭）</option>
+                    <option value="400">約 NT$400／雙（多雙麂皮／靴款／聯名鞋）</option>
+                    <option value="500">約 NT$500／雙（百貨櫃位／高單價鞋款）</option>
+                  </select>
+                </div>
+
+                <div class="field-card">
+                  <div class="step-row"><span class="step-badge" aria-hidden="true">3</span><label class="field-label" for="xcv-trip-mins">實體店「送件＋取件」兩趟總耗時（含塞車、找車位、等件）</label></div>
+                  <select id="xcv-trip-mins" class="xc-select">
+                    <option value="30">共 30 分鐘（住家巷口步行可達）</option>
+                    <option value="60" selected>共 60 分鐘（騎車／開車往返兩趟）</option>
+                    <option value="90">共 90 分鐘（跨區送洗＋假日排隊找車位）</option>
+                    <option value="120">共 120 分鐘（偏遠往返市區兩趟）</option>
+                  </select>
+                </div>
+
+                <div class="field-card">
+                  <div class="step-row"><span class="step-badge" aria-hidden="true">4</span><label class="field-label" for="xcv-hourly">您個人每小時時間價值（參考時薪）</label></div>
+                  <select id="xcv-hourly" class="xc-select">
+                    <option value="200">NT$200／小時（學生／自由排程）</option>
+                    <option value="350" selected>NT$350／小時（一般上班族）</option>
+                    <option value="600">NT$600／小時（工程師／主管／雙薪家長）</option>
+                    <option value="1000">NT$1,000／小時（高工時商務人士）</option>
+                  </select>
+                </div>
+
+                <div class="field-card">
+                  <div class="step-row"><span class="step-badge" aria-hidden="true">5</span><label class="field-label" for="xcv-parking">兩趟油資＋停車費／捷運公車費合計</label></div>
+                  <select id="xcv-parking" class="xc-select">
+                    <option value="0">NT$0（步行）</option>
+                    <option value="60" selected>NT$60（機車油資／短停）</option>
+                    <option value="140">NT$140（開車油資＋兩趟停車費）</option>
+                    <option value="240">NT$240（跨區開車／計程車短程）</option>
+                  </select>
+                </div>
+              </fieldset>
+            </div>
+
+            <aside class="result-panel" aria-live="polite" aria-atomic="true">
+              <div id="xcv-status-pill" class="status-pill warn">請啟用瀏覽器 JavaScript 以使用即時成本與時間試算（下方附靜態比較表）</div>
+              <div class="verdict-box warn" id="xcv-verdict-box">
+                <h3 class="verdict-title" id="xcv-result-title">啟用 JavaScript 後顯示總成本差額與建議</h3>
+                <p class="verdict-desc" id="xcv-result-desc">目前為無腳本靜態檢視模式。您可參考下方固定含運方案（1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190）或直接前往 LINE @873axiro 詢問。</p>
+              </div>
+              <div class="price-box" id="xcv-compare-box">
+                <div class="price-main" id="xcv-xishi-total">洗事上門：NT$890 含運</div>
+                <div class="price-sub" id="xcv-shop-total">啟用 JavaScript 後即時列出實體店現金＋油資＋時間總成本與淨省金額。</div>
+              </div>
+              <div class="draft-wrap">
+                <label class="field-label" for="xcv-draft">可複製的比價與預約備忘</label>
+                <textarea id="xcv-draft" class="xc-draft" readonly>啟用 JavaScript 後自動產生比價與洗事上門預約備忘，可直接貼入官方 LINE @873axiro。</textarea>
+                <div class="cta-row">
+                  <a class="btn-line" href="https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B" rel="noopener" data-xishi-cta="w4_tool5_line_booking">前往 LINE @873axiro 預約</a>
+                  <button type="button" id="xcv-copy-btn" class="btn-ghost" disabled aria-disabled="true">複製試算結果</button>
+                  <button type="button" id="xcv-select-btn" class="btn-ghost" disabled aria-disabled="true">手動全選</button>
+                </div>
+                <p id="xcv-copy-msg" class="copy-msg" role="status"></p>
+              </div>
+            </aside>
+          </div>
+          <noscript>
+            <div class="callout warn"><strong>靜態參考試算：</strong>以 3 雙鞋為例，實體店若單雙 NT$320 共 NT$960，加上兩趟 60 分鐘通勤與 NT$60 油資停車即達 NT$1,370；洗事上門 3 雙固定含運僅 NT$890 且省下全部出門時間。</div>
+          </noscript>
+        </section>
+
+        <section class="block" id="quick-verify">
+          <div class="verify-card">
+            <h2>透明含運與管理室代寄／代收速查</h2>
+            <div class="plan-strip">
+              <div class="plan-chip"><b>1 雙含運方案</b><span>NT$599</span></div>
+              <div class="plan-chip"><b>3 雙含運方案</b><span>NT$890</span></div>
+              <div class="plan-chip"><b>5 雙含運方案</b><span>NT$1,190</span></div>
+            </div>
+            <div class="verify-grid">
+              <div><strong>其他雙數（2、4、6～20 雙）：</strong>台灣本島來回運費由門市負擔；送達完成四道點驗後於 LINE 報價，由您點選同意這版報價並完成 LINE Pay 才開洗。單筆上限 20 雙，超 20 雙請找真人洽詢。</div>
+              <div><strong>每日截單時間：</strong>每日 16:00（台灣時間）前預約最快隔日取件、16:00 起（含整點）最快後天取件（週日與門市公休日不收件，遇週日或公休日順延至下一個開放收件日）。</div>
+              <div><strong>本人交件與管理室代寄：</strong>預約本人當面交給順豐司機可免費勾選帶紙箱；管理室／警衛室／公司收發室<strong>代寄</strong>須自備並先封妥乾淨宅配紙箱（不適用司機現場免費帶紙箱）。</div>
+              <div><strong>洗畢寄回與工期：</strong>約 5～7 個工作天完成（門市總量穩定後約 3 個工作天），洗畢確認後交順豐寄回並推播運單號，可由管理室<strong>代收</strong>；即時進度可至訂單查詢系統核對。</div>
+            </div>
+            <div class="verify-actions">
+              <a class="btn-line" href="https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B" rel="noopener" data-xishi-cta="w4_tool_courier_vs_sho_9b2026_mid_line">透過 LINE @873axiro 一頁預約</a>
+              <a class="btn-ghost" href="https://shoe.sixiangjialaundry.com/" rel="noopener" data-xishi-cta="w4_tool_courier_vs_sho_9b2026_portal">查詢洗鞋進度／我的訂單</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="block" id="howto">
+          <h2 class="section-title">使用到府洗鞋總成本比較試算器 3 步驟</h2>
+          <div class="grid-3">
+            <article class="card">
+              <h3>步驟 1：選擇送洗雙數與附近實體店均價</h3>
+              <p>比較 1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190 固定含運方案與實體門市均價（2／4／6～20 雙改顯示兩趟通勤時間與交通估算，正式洗費到店點驗後於 LINE 報價）。</p>
+            </article>
+            <article class="card">
+              <h3>步驟 2：填入兩趟往返耗時、時薪與油資停車</h3>
+              <p>誠實計入送件與取件共兩趟的交通油資、停車費與找車位排隊時間，看見隱形成本。</p>
+            </article>
+            <article class="card">
+              <h3>步驟 3：複製結果並前往 LINE @873axiro 預約</h3>
+              <p>確認方案後點選預約按鈕傳送「我要洗鞋」，預約本人面交可免費帶紙箱，約 5～7 個工作天洗畢寄回。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="block" id="faq">
+          <h2 class="section-title">常見問題（AEO 問答）</h2>
+          <div class="faq-list">
+            <article class="faq-item" data-aeo-faq="1">
+              <h3>什麼情況下選 3 雙 NT$890 或 5 雙 NT$1,190 會比去實體店更划算？</h3>
+              <p>洗事上門透過標準宅配箱集中順豐收送，把台灣本島來回運費均攤到 3 雙（均約 NT$297）或 5 雙（均 NT$238），多數需通勤或混搭麂皮真皮時較具綜合優勢；若住處巷口單雙價格更低且步行可達，以試算器實際差額為準。</p>
+            </article>
+            <article class="faq-item" data-aeo-faq="2">
+              <h3>如果我只需要洗 1 雙鞋，NT$599 含運划得來嗎？</h3>
+              <p>若您住處附近沒有信賴的洗鞋工作室、開車往返兩趟油資停車＋1 小時時間成本常超過 NT$300～500，單雙 NT$599 含來回順豐運費與開箱點驗拍照就很省時省心；若想更省單價則建議順手多找兩雙湊 3 雙 NT$890。</p>
+            </article>
+            <article class="faq-item" data-aeo-faq="3">
+              <h3>試算表中的實體店均價為什麼抓 NT$250～500？</h3>
+              <p>一般巷口洗鞋基礎帆布或網布多落在 NT$200～300，但遇麂皮、真皮、厚底跑鞋或靴款往往會再加價至 NT$350～500，您可依實際常去的門市報價調整試算。</p>
+            </article>
+            <article class="faq-item" data-aeo-faq="4">
+              <h3>2 雙或 4 雙要怎麼比較成本？</h3>
+              <p>2、4、6～20 雙屬「其他雙數」，依服務條款台灣本島來回運費由門市負擔，到店完成四道點驗後於 LINE 發正式報價卡，由您同意並完成 LINE Pay 才開洗。</p>
+            </article>
+            <article class="faq-item" data-aeo-faq="5">
+              <h3>這個試算工具會把我的資料傳到伺服器嗎？</h3>
+              <p>不會。全部試算均在您的瀏覽器本機即時計算，不會上傳任何個人財務或地址資料。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="block">
+          <div class="related-links">
+            <strong>洗事上門延伸閱讀</strong>
+            <ul>
+              <li><a href="/xishi/">洗事上門台灣本島 19 縣市順豐洗鞋總覽</a></li>
+              <li><a href="/xishi/shoe-pickup-price-and-package-calculator.html">洗鞋方案與雙數費用試算器（Tool #1）</a></li>
+              <li><a href="/xishi/shoe-material-and-damage-risk-triage-tool.html">鞋況材質與老化風險快篩工具（Tool #2）</a></li>
+              <li><a href="/xishi/shoe-pickup-date-and-turnaround-planner.html">收件截單日與作業時程規劃工具（Tool #3）</a></li>
+              <li><a href="/xishi/sneaker-brand-material-cleaning-finder.html">熱門球鞋品牌材質洗護速查工具（Tool #4）</a></li>
+              <li><a href="/xishi/xishi-taiwan-mail-in-shoe-care-handbook-2026.pdf">2026 台灣本島順豐寄洗全指南手冊（PDF）</a></li>
+            
+              <li><a href="/xishi/tool-group-order-split-bill-calculator.html">宿舍・家庭・辦公室 3～20 雙湊單拆帳試算器（Tool #7）</a></li>
+              <li><a href="/xishi/tool-shoe-stain-first-aid-checker.html">鞋面污漬 30 秒止損急救與寄洗前檢查器（Tool #6）</a></li>
+            </ul>
+            <span class="related-social">官方社群：<a href="https://www.facebook.com/profile.php?id=61597538362248" rel="noopener">Facebook</a> ｜ <a href="https://www.instagram.com/xishi_shangmen/" rel="noopener">Instagram @xishi_shangmen</a> ｜ <a href="https://www.threads.com/@xishi_shangmen" rel="noopener">Threads @xishi_shangmen</a></span>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="x-footer">
+      <div class="wrap">
+        <strong>洗事上門｜私享家旗下台灣本島 19 縣市順豐到府洗鞋部門</strong> ・ <a href="https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B" rel="noopener" data-xishi-cta="w4_tool_courier_vs_sho_9b2026_footer_line">LINE @873axiro 預約</a> ・ <a href="https://shoe.sixiangjialaundry.com/" rel="noopener">訂單進度查詢</a>
+      </div>
+    </footer>
+
+    <div class="sticky-bar" aria-label="行動版快速預約列">
+      <div><strong>洗事上門 順豐免運</strong><span>1雙 NT$599・3雙 NT$890・5雙 NT$1,190</span></div>
+      <a class="btn-line" href="https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B" rel="noopener" data-xishi-cta="w4_tool_courier_vs_sho_9b2026_sticky_line">加 LINE @873axiro</a>
+    </div>
+    <script>
+(function () {
+  "use strict";
+  var fs = document.getElementById("xcv-fieldset");
+  var pairsEl = document.getElementById("xcv-pairs");
+  var shopEl = document.getElementById("xcv-shop-price");
+  var minsEl = document.getElementById("xcv-trip-mins");
+  var hrEl = document.getElementById("xcv-hourly");
+  var parkEl = document.getElementById("xcv-parking");
+  var pill = document.getElementById("xcv-status-pill");
+  var vbox = document.getElementById("xcv-verdict-box");
+  var rtitle = document.getElementById("xcv-result-title");
+  var rdesc = document.getElementById("xcv-result-desc");
+  var xtot = document.getElementById("xcv-xishi-total");
+  var stot = document.getElementById("xcv-shop-total");
+  var draft = document.getElementById("xcv-draft");
+  var copyBtn = document.getElementById("xcv-copy-btn");
+  var selBtn = document.getElementById("xcv-select-btn");
+  var copyMsg = document.getElementById("xcv-copy-msg");
+  if (!fs || !pairsEl || !shopEl || !minsEl || !hrEl || !parkEl) return;
+
+  var FIXED = { "1": 599, "3": 890, "5": 1190 };
+  var stateGen = 0;
+
+  function setEnabled(el, on) {
+    if (!el) return;
+    el.disabled = !on;
+    if (on) { el.removeAttribute("disabled"); el.removeAttribute("aria-disabled"); }
+    else { el.setAttribute("disabled", ""); el.setAttribute("aria-disabled", "true"); }
+  }
+  function fmt(n) { return "NT$" + Math.round(n).toLocaleString("en-US"); }
+
+  function render(track) {
+    stateGen += 1;
+    if (copyMsg) copyMsg.textContent = "";
+    function parseNonNeg(el, fallback) {
+      var raw = String(el.value === undefined || el.value === null ? "" : el.value).trim();
+      if (!raw) return fallback;
+      var num = Number(raw);
+      return Number.isFinite(num) && num >= 0 ? num : fallback;
+    }
+    var pKey = pairsEl.value;
+    var shopUnit = parseNonNeg(shopEl, 320);
+    var mins = parseNonNeg(minsEl, 60);
+    var hourly = parseNonNeg(hrEl, 350);
+    var park = parseNonNeg(parkEl, 60);
+    var timeCost = Math.round((mins / 60) * hourly);
+
+    if (pKey === "other") {
+      pill.className = "status-pill warn";
+      pill.textContent = "其他雙數（2／4／6～20 雙）・到店四道點驗後 LINE 報價";
+      vbox.className = "verdict-box warn";
+      rtitle.textContent = "免跑兩趟門市，台灣本島來回運費由門市負擔";
+      rdesc.textContent = "省下 " + mins + " 分鐘往返與 " + fmt(park + timeCost) + " 隱形交通時間成本；到店完成四道點驗後由您同意報價並完成 LINE Pay 才開洗。";
+      xtot.textContent = "洗事上門：到店點驗報價（本島來回運費門市負擔）";
+      stot.textContent = "實體店兩趟交通＋時間隱形成本估算：" + fmt(park + timeCost) + "（另計每雙約 " + fmt(shopUnit) + "）。";
+      draft.value = "【洗事上門比價備忘】預計送洗其他雙數（2／4／6～20 雙），希望安排台灣本島順豐收送，省下約 " + mins + " 分鐘兩趟通勤，到店四道點驗後請於 LINE @873axiro 提供正式報價。";
+      if (track && typeof window.__xishiTrack === "function") {
+        window.__xishiTrack("xishi_cost_compare_use", { pairs: "other", estimated_commute_cost_twd: park + timeCost });
+      }
+      return;
+    }
+
+    var n = Number(pKey) || 3;
+    var xishiPrice = FIXED[pKey] || 890;
+    var shopCash = shopUnit * n;
+    var localCashTotal = shopCash + park;
+    var shopAll = localCashTotal + timeCost;
+    var diff = shopAll - xishiPrice;
+    var cashDiff = localCashTotal - xishiPrice;
+
+    if (diff >= 0) {
+      pill.className = "status-pill ok";
+      pill.textContent = "洗事上門較划算・含時間與交通綜合省約 " + fmt(diff);
+      vbox.className = "verdict-box ok";
+      rtitle.textContent = n + " 雙改用洗事上門含運，綜合省約 " + fmt(diff) + " 並省 " + mins + " 分鐘";
+      rdesc.textContent = "洗事上門固定含運 " + fmt(xishiPrice) + "（含台灣本島順豐來回運費，約 5～7 個工作天），" + (cashDiff >= 0 ? "連純現金（含油資停車）都比實體店省 " + fmt(cashDiff) + "！" : "純現金差約 " + fmt(Math.abs(cashDiff)) + "，但加上省下兩趟出門時間成本後仍明顯更划算。");
+    } else {
+      pill.className = "status-pill warn";
+      pill.textContent = "巷口自送綜合成本略低・綜合差額約 " + fmt(Math.abs(diff)) + "（純現金差 " + fmt(Math.abs(cashDiff)) + "）";
+      vbox.className = "verdict-box warn";
+      rtitle.textContent = n + " 雙巷口自送綜合成本略低約 " + fmt(Math.abs(diff)) + "（純現金差 " + fmt(Math.abs(cashDiff)) + "）";
+      if (n === 1) {
+        rdesc.textContent = "以目前輸入條件，單雙就近自送綜合成本較低；若家裡還有其他髒鞋，可改試算 3 雙 NT$890（均約 NT$297）或 5 雙 NT$1,190（均 NT$238）含運方案再比較。";
+      } else if (n === 3) {
+        rdesc.textContent = "以目前輸入條件，3 雙就近自送綜合成本較低；若家裡有 5 雙可改試算 5 雙 NT$1,190（均 NT$238／雙），或依免搬運往返、開箱四道點驗與本人面交免費帶紙箱需求評估。";
+      } else {
+        rdesc.textContent = "以目前輸入條件，5 雙就近自送綜合成本較低；若以省去來回搬運 5 雙鞋、開箱拍照錄影四道點驗與本人面交免費帶紙箱為主，仍可依便利性評估。";
+      }
+    }
+    xtot.textContent = "洗事上門 " + n + " 雙含運：" + fmt(xishiPrice) + "（均約 " + fmt(Math.round(xishiPrice / n)) + "／雙）";
+    stot.textContent = "實體店真實總成本：" + fmt(shopAll) + "（洗費 " + fmt(shopCash) + "＋油資停車 " + fmt(park) + "＋" + mins + " 分鐘時間值 " + fmt(timeCost) + "）。";
+    draft.value = "【洗事上門比價備忘】" + n + " 雙含運方案 " + fmt(xishiPrice) + " vs 實體店兩趟總成本 " + fmt(shopAll) + "（省下 " + mins + " 分鐘往返），準備於 LINE @873axiro 傳送「我要洗鞋」預約順豐收件。";
+
+    if (track && typeof window.__xishiTrack === "function") {
+      window.__xishiTrack("xishi_cost_compare_use", { pairs: n, xishi_twd: xishiPrice, shop_total_twd: shopAll, net_save: diff });
+    }
+  }
+
+  setEnabled(fs, true);
+  setEnabled(copyBtn, true);
+  setEnabled(selBtn, true);
+  render(false);
+
+  [pairsEl, shopEl, minsEl, hrEl, parkEl].forEach(function (el) {
+    el.addEventListener("change", function () { render(true); });
+  });
+
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      var gen = stateGen;
+      if (!navigator.clipboard || typeof navigator.clipboard.writeText !== "function") {
+        copyMsg.textContent = "此瀏覽器不支援自動複製，請點「手動全選」後複製。";
+        return;
+      }
+      navigator.clipboard.writeText(draft.value).then(function () {
+        if (gen !== stateGen) return;
+        copyMsg.textContent = "已複製比價備忘，可直接貼進 LINE @873axiro。";
+        if (typeof window.__xishiTrack === "function") window.__xishiTrack("xishi_cost_compare_copy", { pairs: pairsEl.value });
+      }, function () {
+        if (gen !== stateGen) return;
+        copyMsg.textContent = "複製失敗，請改點「手動全選」後手動複製。";
+      });
+    });
+  }
+  if (selBtn) {
+    selBtn.addEventListener("click", function () {
+      draft.focus();
+      draft.select();
+      if (typeof draft.setSelectionRange === "function") draft.setSelectionRange(0, draft.value.length);
+      copyMsg.textContent = "已全選備忘文字，按複製即可貼到 LINE。";
+    });
+  }
+})();
+</script>
+  </body>
+</html>

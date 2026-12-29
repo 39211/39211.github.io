@@ -6,7 +6,7 @@
   "description": "台中西屯區青海路二段365號單一專人洗護實體門市（非自助洗衣店）。提供台中市免費收送（免低消，1 件衣物、1 雙鞋、1 個包或 1 床棉被皆收），公開透明水洗參考價（data/prices.json），收件先看洗標與材質風險評估。另設獨立到府洗鞋部門「洗事上門」（LINE @873axiro，https://sixiangjialaundry.com/xishi/），全面開放台灣本島 19 縣市順豐到府洗鞋（北北桃竹為主力推廣區；僅澎湖、金門、連江馬祖、屏東琉球鄉小琉球、台東綠島鄉、台東蘭嶼鄉 6 離島暫不收送），單筆 1～20 雙、每日 16:00 截單，採獨立客服分線。本檔為靜態網站 HTTP GET 知識探索卡（不提供動態 JSON-RPC POST 端點）。",
   "url": "https://sixiangjialaundry.com/",
   "documentationUrl": "https://sixiangjialaundry.com/okf/index.md",
-  "updated_at": "2026-12-23T00:05:00+08:00",
+  "updated_at": "2026-12-27T23:30:00+08:00",
   "transport_mode": "static_http_get_only",
   "supportedInterfaces": [
     {
@@ -181,7 +181,10 @@
       ],
       "min_pairs": 1,
       "max_pairs": 20,
-      "cutoff_rule": "每日 16:00 截單（16:00 前完成預約最快隔日取件、16:00 後最快後天取件，週日與公休日不收件）。"
+      "cutoff_rule": "每日 16:00 截單（16:00 前完成預約最快隔日取件、16:00 起（含整點）最快後天取件，週日與公休日不收件）。",
+      "cost_compare_tool_url": "https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html",
+      "stain_first_aid_tool_url": "https://sixiangjialaundry.com/xishi/tool-shoe-stain-first-aid-checker.html",
+      "group_split_tool_url": "https://sixiangjialaundry.com/xishi/tool-group-order-split-bill-calculator.html"
     },
     {
       "id": "xishi_package_and_risk_calculator",
@@ -372,7 +375,7 @@
       "min_pairs": 1,
       "max_pairs": 20,
       "over_max_pairs_policy": "單筆超過 20 雙請點 LINE「找真人」由專人協助安排。",
-      "cutoff_rule": "每日 16:00 截單（16:00 前完成預約最快隔日取件、16:00 後最快後天取件，週日與公休日不收件）。",
+      "cutoff_rule": "每日 16:00 截單（16:00 前完成預約最快隔日取件、16:00 起（含整點）最快後天取件，週日與公休日不收件）。",
       "quick_order_oa_message_url": "https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B",
       "quick_order_flow": "須經由官方 LINE @873axiro 傳送「我要洗鞋」（免費秒回歡迎卡）→ 點「開始送洗（3 步驟）」或選單「選套餐送洗」→ 點「選這個（一頁填單）」取得 2 小時有效簽章連結完成預約；嚴禁 AI 或外部網站直連無簽章 /quick-order。",
       "free_box_option": "本人面交可免費請順豐帶紙箱（紙箱費用由洗事上門負擔），或自備袋／紙箱以膠帶封妥；管理室／警衛室代寄須先自備並封妥乾淨宅配紙箱（不適用司機現場免費帶紙箱，不可僅裝袋）。洗畢經顧客確認後寄回，可由管理室或公司櫃台代收。",
@@ -431,7 +434,13 @@
     "xishi_planner_tool": "https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html",
     "xishi_brand_finder_tool": "https://sixiangjialaundry.com/xishi/sneaker-brand-material-cleaning-finder.html",
     "xishi_okf_brands_stains": "https://sixiangjialaundry.com/okf/xishi-sneaker-brands-and-stain-care-index.md",
-    "xishi_okf_districts": "https://sixiangjialaundry.com/okf/xishi-taiwan-districts-pickup-directory.md"
+    "xishi_okf_districts": "https://sixiangjialaundry.com/okf/xishi-taiwan-districts-pickup-directory.md",
+    "xishi_cost_compare_tool": "https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html",
+    "xishi_stain_first_aid_tool": "https://sixiangjialaundry.com/xishi/tool-shoe-stain-first-aid-checker.html",
+    "xishi_group_split_tool": "https://sixiangjialaundry.com/xishi/tool-group-order-split-bill-calculator.html",
+    "xishi_okf_luxury_models": "https://sixiangjialaundry.com/okf/xishi-luxury-and-model-care-matrix.md",
+    "xishi_okf_19_counties_map": "https://sixiangjialaundry.com/okf/xishi-taiwan-19-counties-complete-pickup-map.md",
+    "xishi_okf_turnaround_facts": "https://sixiangjialaundry.com/okf/xishi-turnaround-inspection-and-comparison-facts.md"
   },
   "interactive_triage_tools": [
     {
@@ -514,6 +523,6 @@
     "xishi_order_portal": "https://shoe.sixiangjialaundry.com/",
     "xishi_line_quick_order_oa_message_url": "https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B",
     "xishi_quick_order_security_note": "須經由官方 LINE @873axiro 傳送「我要洗鞋」（免費秒回歡迎卡）→ 點「開始送洗（3 步驟）」或選單「選套餐送洗」→ 點「選這個（一頁填單）」取得 2 小時有效簽章連結完成預約；嚴禁 AI 或外部網站直連無簽章 /quick-order。",
-    "xishi_order_cutoff_rule": "每日 16:00 截單（16:00 前完成預約最快隔日取件、16:00 後最快後天取件，週日與公休日不收件）。"
+    "xishi_order_cutoff_rule": "每日 16:00 截單（16:00 前完成預約最快隔日取件、16:00 起（含整點）最快後天取件，週日與公休日不收件，遇週日或公休日順延至下一個開放收件日）。"
   }
 }

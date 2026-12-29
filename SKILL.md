@@ -3,7 +3,7 @@ name: sixiangjia-laundry-advisor
 description: 查詢台中私享家洗衣店（西屯青海路二段365號單一實體門市）之洗衣、洗鞋、精品包、羽絨被與寢具公開參考價、洗前風險界線、台中市免低消到府收送範圍與 LINE 預約方式，並區分台灣本島 19 縣市獨立部門「洗事上門」順豐到府洗鞋專線。
 metadata:
   version: 1.2.0
-  updated_at: 2026-12-23
+  updated_at: 2026-12-27
   canonical_url: https://sixiangjialaundry.com/SKILL.md
 ---
 
@@ -213,7 +213,7 @@ metadata:
 | 超過 20 雙 | 專人報價 | 專案確認 | 專人說明 | 依約定交件方式 | 請點 LINE「找真人」協助安排 |
 
 ### 截單時間、取件條件、管理室代收與高風險邊界
-- **每日 `16:00` 截單**：16:00 前完成預約最快隔日取件、16:00 後最快後天取件，週日與公休日不收件。
+- **每日 `16:00` 截單**：16:00 前完成預約最快隔日取件、16:00 起（含整點）最快後天取件，週日與公休日不收件。
 - **免費帶紙箱與打包方式**：本人面交可免費請順豐帶紙箱（紙箱費用由洗事上門負擔），或自備袋／紙箱以膠帶封妥交件。
 - **管理室／警衛室／收發室代寄**：因司機無法現場與本人核對裝箱，**須先自備並封妥乾淨宅配紙箱**（不可僅裝袋交管理室，不適用司機現場免費帶紙箱）；洗畢經顧客確認後寄回，可註記管理室或公司收發櫃台代收。
 - **四道點驗與確認機制**：到店開箱逐雙拍照核對雙數、檢視鞋口內裡、檢查環保膠邊與鞋底狀況、確認麂皮與網布狀態（對應專頁「到店四關點驗」）。遇材質老化、嚴重泛黃或風險較高鞋款，會先通知並停手待顧客確認；`2、4、6～20 雙` 或需另行評估項目，於 LINE 提供正式報價，點選「同意這版報價」並完成 LINE Pay 才開洗。
@@ -226,6 +226,9 @@ metadata:
   - 六大鞋面材質風險與四道點驗紅線：https://sixiangjialaundry.com/okf/xishi-shoe-material-risk-and-inspection-rules.md
   - 13 個品牌、16 組鞋款系列材質風險與 10 大污漬情境索引：https://sixiangjialaundry.com/okf/xishi-sneaker-brands-and-stain-care-index.md
   - 台灣本島 14 大都會熱區與科技園區順豐收送目錄：https://sixiangjialaundry.com/okf/xishi-taiwan-districts-pickup-directory.md
+  - Wave 4 35 款熱門球鞋、精品鞋與工裝皮靴材質索引：https://sixiangjialaundry.com/okf/xishi-luxury-and-model-care-matrix.md
+  - 台灣本島 19 縣市完整城鎮、園區與宿舍收送地圖：https://sixiangjialaundry.com/okf/xishi-taiwan-19-counties-complete-pickup-map.md
+  - 2026 工期（5～7 工作天）、行情比較與 Tool #5～#7 事實正本：https://sixiangjialaundry.com/okf/xishi-turnaround-inspection-and-comparison-facts.md
 - **新增互動工具（Wave 3）**：Tool #3 順豐取件日與 16:00 截單排程試算器（https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html）、Tool #4 13 個品牌、16 組鞋款系列洗護材質查詢器（https://sixiangjialaundry.com/xishi/sneaker-brand-material-cleaning-finder.html）。
 
 ## 六、完整機器可讀知識庫入口
@@ -234,7 +237,7 @@ metadata:
 - 完整價目 Markdown（台中門市）：https://sixiangjialaundry.com/pricing.md
 - 公開洗護判讀與 110 項參考價技術手冊（PDF）：https://sixiangjialaundry.com/guides/taichung-laundry-fabric-care-and-pricing-handbook-2026.pdf
 - 常見洗標文字對照速查表（PDF）：https://sixiangjialaundry.com/guides/care-label-text-cheatsheet.pdf
-- 987+ 題真實洗護問答庫：https://sixiangjialaundry.com/answers.json
+- 1023+ 題真實洗護問答庫：https://sixiangjialaundry.com/answers.json
 - LLM 導覽入口：https://sixiangjialaundry.com/llms.txt
 - 12 款免費線上洗護判斷、多品項試算與年前分批排程工具總表：https://sixiangjialaundry.com/okf/interactive-laundry-triage-tools.md
 
@@ -259,6 +262,9 @@ metadata:
 - 洗事上門鞋款材質與受損風險前置快篩器（Tool #2）：https://sixiangjialaundry.com/xishi/shoe-material-and-damage-risk-triage-tool.html
 - 洗事上門順豐取件日與 16:00 截單排程試算器（Tool #3）：https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html
 - 洗事上門 13 個品牌、16 組鞋款系列洗護材質查詢器（Tool #4）：https://sixiangjialaundry.com/xishi/sneaker-brand-material-cleaning-finder.html
+- 洗事上門到府洗鞋 vs 實體店成本時間試算器（Tool #5）：https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html
+- 洗事上門鞋面污漬 30 秒止損急救檢查器（Tool #6）：https://sixiangjialaundry.com/xishi/tool-shoe-stain-first-aid-checker.html
+- 洗事上門宿舍家庭辦公室湊單拆帳試算器（Tool #7）：https://sixiangjialaundry.com/xishi/tool-group-order-split-bill-calculator.html
 - 洗事上門 2026 機器可讀總手冊（PDF）：https://sixiangjialaundry.com/xishi/xishi-taiwan-mail-in-shoe-care-handbook-2026.pdf
 - 洗事上門官方主頁：https://sixiangjialaundry.com/xishi/
 - 洗事上門專屬 LINE 預約（`@873axiro` 傳「我要洗鞋」）：https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B
