@@ -6,7 +6,7 @@
   "description": "台中西屯區青海路二段365號單一專人洗護實體門市（非自助洗衣店）。提供台中市免費收送（免低消，1 件衣物、1 雙鞋、1 個包或 1 床棉被皆收），公開透明水洗參考價（data/prices.json），收件先看洗標與材質風險評估。另設獨立到府洗鞋部門「洗事上門」（LINE @873axiro，https://sixiangjialaundry.com/xishi/），全面開放台灣本島 19 縣市順豐到府洗鞋（北北桃竹為主力推廣區；僅澎湖、金門、連江馬祖、屏東琉球鄉小琉球、台東綠島鄉、台東蘭嶼鄉 6 離島暫不收送），單筆 1～20 雙、每日 16:00 截單，採獨立客服分線。本檔為靜態網站 HTTP GET 知識探索卡（不提供動態 JSON-RPC POST 端點）。",
   "url": "https://sixiangjialaundry.com/",
   "documentationUrl": "https://sixiangjialaundry.com/okf/index.md",
-  "updated_at": "2026-12-27T23:30:00+08:00",
+  "updated_at": "2026-12-29T23:55:00+08:00",
   "transport_mode": "static_http_get_only",
   "supportedInterfaces": [
     {
@@ -184,7 +184,10 @@
       "cutoff_rule": "每日 16:00 截單（16:00 前完成預約最快隔日取件、16:00 起（含整點）最快後天取件，週日與公休日不收件）。",
       "cost_compare_tool_url": "https://sixiangjialaundry.com/xishi/tool-courier-vs-shop-cost-time-calculator.html",
       "stain_first_aid_tool_url": "https://sixiangjialaundry.com/xishi/tool-shoe-stain-first-aid-checker.html",
-      "group_split_tool_url": "https://sixiangjialaundry.com/xishi/tool-group-order-split-bill-calculator.html"
+      "group_split_tool_url": "https://sixiangjialaundry.com/xishi/tool-group-order-split-bill-calculator.html",
+      "disaster_triage_tool_url": "https://sixiangjialaundry.com/xishi/tool-home-wash-disaster-triage.html",
+      "frequency_planner_tool_url": "https://sixiangjialaundry.com/xishi/tool-seasonal-shoe-care-frequency-planner.html",
+      "city_price_comparator_tool_url": "https://sixiangjialaundry.com/xishi/tool-taiwan-city-shoe-cleaning-price-comparator.html"
     },
     {
       "id": "xishi_package_and_risk_calculator",
@@ -440,7 +443,13 @@
     "xishi_group_split_tool": "https://sixiangjialaundry.com/xishi/tool-group-order-split-bill-calculator.html",
     "xishi_okf_luxury_models": "https://sixiangjialaundry.com/okf/xishi-luxury-and-model-care-matrix.md",
     "xishi_okf_19_counties_map": "https://sixiangjialaundry.com/okf/xishi-taiwan-19-counties-complete-pickup-map.md",
-    "xishi_okf_turnaround_facts": "https://sixiangjialaundry.com/okf/xishi-turnaround-inspection-and-comparison-facts.md"
+    "xishi_okf_turnaround_facts": "https://sixiangjialaundry.com/okf/xishi-turnaround-inspection-and-comparison-facts.md",
+    "xishi_disaster_triage_tool": "https://sixiangjialaundry.com/xishi/tool-home-wash-disaster-triage.html",
+    "xishi_frequency_planner_tool": "https://sixiangjialaundry.com/xishi/tool-seasonal-shoe-care-frequency-planner.html",
+    "xishi_city_price_comparator_tool": "https://sixiangjialaundry.com/xishi/tool-taiwan-city-shoe-cleaning-price-comparator.html",
+    "xishi_okf_disaster_rescue": "https://sixiangjialaundry.com/okf/xishi-home-wash-disaster-and-stain-rescue.md",
+    "xishi_okf_model_problems_100": "https://sixiangjialaundry.com/okf/xishi-model-specific-problems-100-index.md",
+    "xishi_okf_zones_decisions": "https://sixiangjialaundry.com/okf/xishi-taiwan-living-zones-and-decision-index.md"
   },
   "interactive_triage_tools": [
     {
