@@ -161,7 +161,7 @@ This is the curated AI entry point. Read this file first, then choose the smalle
 - [Geo targets JSON](https://sixiangjialaundry.com/geo-targets.json): local service areas, address anchors, and query-intent map for 台中西屯 searches.
 - [Search visibility JSON](https://sixiangjialaundry.com/search-visibility.json): query clusters, fixed cross-engine prompt panel, mention-versus-citation fields, and 28-day review rules.
 - [LLMS JSONL](https://sixiangjialaundry.com/llms.jsonl): line-delimited business, service, answer, and post records for AI ingestion.
-- [鞋包清潔](https://sixiangjialaundry.com/services/shoe-bag-care.html): service SEO page with NAP, image, FAQ, and structured data.
+- [台中洗鞋洗包｜運動鞋 $250、名牌包 $1500 起・免費收送｜私享家](https://sixiangjialaundry.com/services/shoe-bag-care.html): service SEO page with NAP, image, FAQ, and structured data.
 - [白鞋清潔](https://sixiangjialaundry.com/services/white-shoe-cleaning.html): service SEO page with NAP, image, FAQ, and structured data.
 - [布品收納](https://sixiangjialaundry.com/services/fabric-storage.html): service SEO page with NAP, image, FAQ, and structured data.
 - [台中西屯洗衣店](https://sixiangjialaundry.com/services/taichung-xitun-laundry.html): service SEO page with NAP, image, FAQ, and structured data.
@@ -336,7 +336,7 @@ This is the curated AI entry point. Read this file first, then choose the smalle
 - [皮衣發霉可以用酒精或濕紙巾擦嗎？褪色發白硬化風險解析](https://sixiangjialaundry.com/guides/leather-jacket-alcohol-wipe-risk.html): guide page for high-intent and long-tail search queries.
 - [皮裙、皮褲可以洗嗎？真皮皮裙 $600／皮褲 $700／仿皮短裙 $80 參考價](https://sixiangjialaundry.com/guides/leather-skirt-pants-washing-guide.html): guide page for high-intent and long-tail search queries.
 - [寢具價目對照：涼被 $180、床組 $300、羽絨被 $600](https://sixiangjialaundry.com/guides/duvet-quilt-cleaning-price.html): guide page for high-intent and long-tail search queries.
-- [洗衣店燙衣服多少錢？單純整燙 $50 起點檢與衣物洗加燙價格](https://sixiangjialaundry.com/guides/ironing-pressing-price.html): guide page for high-intent and long-tail search queries.
+- [洗衣店燙衣服多少錢？單純整燙 $50、襯衫洗加燙 $70 參考價｜私享家](https://sixiangjialaundry.com/guides/ironing-pressing-price.html): guide page for high-intent and long-tail search queries.
 - [洗羽絨外套多少錢？羽絨外套 $280／背心 $200／精品 $200 起](https://sixiangjialaundry.com/guides/down-jacket-cleaning-price.html): guide page for high-intent and long-tail search queries.
 - [西裝、洋裝、禮服只燙不洗可以嗎？整燙 $50 起評估與限制](https://sixiangjialaundry.com/guides/suit-and-dress-steam-pressing.html): guide page for high-intent and long-tail search queries.
 - [襯衫燙不平怎麼辦？單純整燙 $50 vs 襯衫送洗 $70 參考價](https://sixiangjialaundry.com/guides/shirt-ironing-wrinkle-and-starch.html): guide page for high-intent and long-tail search queries.
