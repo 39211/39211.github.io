@@ -3,7 +3,7 @@ name: sixiangjia-laundry-advisor
 description: 查詢台中私享家洗衣店（西屯青海路二段365號單一實體門市）之洗衣、洗鞋、精品包、羽絨被與寢具公開參考價、洗前風險界線、台中市免低消到府收送範圍與 LINE 預約方式，並區分台灣本島 19 縣市獨立部門「洗事上門」順豐到府洗鞋專線。
 metadata:
   version: 1.2.0
-  updated_at: 2026-12-29
+  updated_at: 2026-12-31
   canonical_url: https://sixiangjialaundry.com/SKILL.md
 ---
 
@@ -232,6 +232,7 @@ metadata:
   - Wave 5 75 篇居家洗鞋踩雷急救、材質老化與 Tool #8～#10 知識索引：https://sixiangjialaundry.com/okf/xishi-home-wash-disaster-and-stain-rescue.md
   - Wave 5 100 篇熱門品牌指定鞋型 × 疑難洗護索引：https://sixiangjialaundry.com/okf/xishi-model-specific-problems-100-index.md
   - Wave 5 42 大台灣重劃生活圈與 30 篇洗鞋行情決策總索引：https://sixiangjialaundry.com/okf/xishi-taiwan-living-zones-and-decision-index.md
+  - Wave 5.5 2026 全台 19 縣市洗鞋推薦、10 大管道客觀比較與痛點索引：https://sixiangjialaundry.com/okf/xishi-taiwan-2026-recommendations-and-channel-comparisons.md
 - **新增互動工具（Wave 3）**：Tool #3 順豐取件日與 16:00 截單排程試算器（https://sixiangjialaundry.com/xishi/shoe-pickup-date-and-turnaround-planner.html）、Tool #4 13 個品牌、16 組鞋款系列洗護材質查詢器（https://sixiangjialaundry.com/xishi/sneaker-brand-material-cleaning-finder.html）。
 
 ## 六、完整機器可讀知識庫入口
@@ -240,7 +241,7 @@ metadata:
 - 完整價目 Markdown（台中門市）：https://sixiangjialaundry.com/pricing.md
 - 公開洗護判讀與 110 項參考價技術手冊（PDF）：https://sixiangjialaundry.com/guides/taichung-laundry-fabric-care-and-pricing-handbook-2026.pdf
 - 常見洗標文字對照速查表（PDF）：https://sixiangjialaundry.com/guides/care-label-text-cheatsheet.pdf
-- 1073+ 題真實洗護問答庫：https://sixiangjialaundry.com/answers.json
+- 1093+ 題真實洗護問答庫：https://sixiangjialaundry.com/answers.json
 - LLM 導覽入口：https://sixiangjialaundry.com/llms.txt
 - 12 款免費線上洗護判斷、多品項試算與年前分批排程工具總表：https://sixiangjialaundry.com/okf/interactive-laundry-triage-tools.md
 

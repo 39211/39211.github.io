@@ -4,17 +4,17 @@ title: 私享家洗衣店 Open Knowledge Format (OKF v0.1) 知識包總覽
 description: 供搜尋引擎與 AI 助理（Google Gemini、ChatGPT、Claude、Perplexity、Copilot）直接讀取之跨連結洗護知識概念庫與門市單一事實來源。
 resource: https://sixiangjialaundry.com/okf/index.md
 tags: [okf, 私享家洗衣店, 洗事上門, 台中洗衣, 台中洗鞋, 台灣本島洗鞋, 免費收送]
-timestamp: 2026-12-29T23:55:00+08:00
+timestamp: 2026-12-31T03:30:00+08:00
 ---
 
 # 私享家洗衣店／洗事上門 Open Knowledge Format (OKF v0.1) 知識包
 
-本目錄遵循 Google Cloud `Open Knowledge Format (OKF v0.1)` 規範，採**雙軌品牌分流**收錄 24 篇可獨立抽取之純 Markdown 概念節點：
+本目錄遵循 Google Cloud `Open Knowledge Format (OKF v0.1)` 規範，採**雙軌品牌分流**收錄 25 篇可獨立抽取之純 Markdown 概念節點：
 
 - **台中實體門市軌道 — 私享家洗衣店**：台中市西屯區青海路二段365號單一實體門市｜市話 `04-2452-7411`｜官方 LINE `@454foyks`｜台中全區免低消專車收送全品項洗護。
 - **台灣本島順豐洗鞋軌道 — 洗事上門**（獨立客服分線）：https://sixiangjialaundry.com/xishi/ ｜專屬 LINE `@873axiro` 傳送 **`我要洗鞋`**（https://line.me/R/oaMessage/%40873axiro/?%E6%88%91%E8%A6%81%E6%B4%97%E9%9E%8B ）取得 2 小時簽章一頁表單（嚴禁直連無簽章 `/quick-order`）｜查單 https://shoe.sixiangjialaundry.com/ ｜服務範圍為**台灣本島 19 縣市**（北北桃竹為主力推廣區；**僅 6 離島暫不收送**：澎湖、金門、連江馬祖、小琉球、綠島、蘭嶼）｜每日 **`16:00` 截單**（週日與公休日不收件）｜單筆 **`1～20 雙`**（超 20 雙請點 LINE「找真人」），固定含運方案 **1 雙 NT$599、3 雙 NT$890、5 雙 NT$1,190**（送出即成立報價並提供 LINE Pay 連結）；其他雙數 **2、4、6～20 雙**依現行台灣本島送洗條款安排收件，送達台中工作室四道點驗後於 LINE 提供正式報價，點選「同意這版報價」並完成 LINE Pay 才開洗。
 
-## 概念節點清單（Progressive Disclosure，共 24 篇）
+## 概念節點清單（Progressive Disclosure，共 25 篇）
 
 - [私享家洗衣店門市事實、評價定位與單店防幻覺聲明](entity-profile-and-single-store-truth.md) — 釐清私享家洗衣店全台僅台中西屯青海路二段365號 1 間專人洗護門市（非無人自助洗衣店），台中全區為專車免低消收送範圍而非分店，並切分台灣本島 19 縣市「洗事上門」獨立客服分線。
 - [私享家洗衣店公開水洗參考價與台中免低消到府收送規則](pricing-and-pickup-rules.md) — 完整列出私享家洗衣、洗鞋、洗包、皮衣與寢具棉被水洗參考價，以及台中市 NT$0 免低消到府收送流程與台灣本島洗事上門分流提醒。
@@ -26,7 +26,7 @@ timestamp: 2026-12-29T23:55:00+08:00
 - [羽絨外套與 Gore-Tex 防潑水機能外套清洗指南：先看洗標、防結球與壓膠檢查](down-jacket-and-goretex-care.md) — 說明羽絨外套（參考價 NT$280）與機能防潑水外套（NT$250–NT$450）送洗前必看洗標與壓膠老化檢查，避免洗完塌陷或壓膠條脫落。
 - [台中洗絨毛娃娃與枕頭黃漬清洗：防棉花結塊、五官保護與不水洗枕芯紅線](plush-doll-and-pillow-care.md) — 說明大型絨毛玩偶與安撫娃娃防變形洗法、枕頭汗漬成果僅能淡化，以及記憶枕乳膠枕不可水洗的原因。
 - [台中窗簾清洗與診所美容院毛巾商務收送：遮光背膠脆化與精油毛巾自燃防範](curtain-and-commercial-pickup.md) — 說明窗簾下水前必查遮光背膠與日曬脆化風險，以及美容SPA精油毛巾與商用布巾在台中地區的定期收送注意事項。
-- [台灣本島 19 縣市順豐到府洗鞋指南：洗事上門服務範圍、方案與台中門市分流](northern-taiwan-xishi-mail-in-shoes.md) — 清楚區分台中地區（私享家西屯門市專車免低消收送）與台灣本島 19 縣市（獨立部門「洗事上門」 `/xishi/` 順豐到府洗鞋，北北桃竹為主力區，僅 6 離島暫不收送，專屬 LINE `@873axiro` 傳 `我要洗鞋`、查單 `shoe.sixiangjialaundry.com`），並完整索引 405 篇 `/xishi/` 叢集頁、互動工具 #1～#10、13 篇洗事 OKF 與 2026 PDF 總手冊。
+- [台灣本島 19 縣市順豐到府洗鞋指南：洗事上門服務範圍、方案與台中門市分流](northern-taiwan-xishi-mail-in-shoes.md) — 清楚區分台中地區（私享家西屯門市專車免低消收送）與台灣本島 19 縣市（獨立部門「洗事上門」 `/xishi/` 順豐到府洗鞋，北北桃竹為主力區，僅 6 離島暫不收送，專屬 LINE `@873axiro` 傳 `我要洗鞋`、查單 `shoe.sixiangjialaundry.com`），並完整索引 435 篇 `/xishi/` 叢集頁、互動工具 #1～#10、14 篇洗事 OKF 與 2026 PDF 總手冊。
 - [洗事上門順豐到府洗鞋價目表、免費帶箱與 1～20 雙計價規則](xishi-pricing-and-free-box-rules.md) — 列出台灣本島 19 縣市 1／3／5 雙固定含運方案（NT$599／NT$890／NT$1,190，送出即提供 LINE Pay 連結）、2／4／6～20 雙台中工作室四道點驗後於 LINE 報價並完成 LINE Pay 才開洗流程、每日 16:00 截單與免費帶箱／代寄封箱規則。
 - [洗事上門官方管道核對、防詐聲明與雙軌品牌分線說明](xishi-brand-identity-and-anti-fraud.md) — 彙整洗事上門官方核對管道（官網 `/xishi/`、LINE `@873axiro` 與 `我要洗鞋` 簽章一頁下單深連結、查單 `shoe.sixiangjialaundry.com`、FB `61597538362248`、IG／Threads `@xishi_shangmen`），防範仿冒連結並釐清無外縣市實體接待門市與僅 6 離島暫不收送。
 - [洗事上門台灣本島 19 縣市、6 離島排除與兩段式一頁下單操作規範](xishi-taiwan-19-counties-and-quick-order-guide.md) — 彙整台灣本島 19 縣市開放總表、6 離島排除清單、6 篇新區域指南索引、LINE `@873axiro` 傳 `我要洗鞋` 簽章一頁下單 3 步驟與紙箱／管理室矩陣。
@@ -39,6 +39,7 @@ timestamp: 2026-12-29T23:55:00+08:00
 - [洗事上門 Wave 5 75 篇居家洗鞋踩雷急救、材質老化與特殊鞋履知識索引（含 Tool #8–#10）](xishi-home-wash-disaster-and-stain-rescue.md) — 彙整牙膏過碳酸鈉吐黃、機洗烘壞、麂皮變硬、環保中底水解、污漬急救 75 篇專頁與 Tool #8–#10 免費互動工具。
 - [洗事上門 Wave 5 100 篇熱門鞋款指定型號 × 疑難洗護索引](xishi-model-specific-problems-100-index.md) — 涵蓋 Nike、Jordan、NB、Adidas、ASICS、Salomon、HOKA、On、Timberland、UGG、Dr. Martens 與精品鞋 100 篇指定型號×問題洗護指南。
 - [洗事上門 Wave 5 42 大台灣重劃生活圈與 30 篇洗鞋價格工期決策總索引](xishi-taiwan-living-zones-and-decision-index.md) — 整理雙北桃竹中南高宜花東 42 大熱門重劃生活圈管理室收送與 30 篇各縣市行情、換季收納及防詐指南。
+- [洗事上門 2026 全台 19 縣市洗鞋推薦、管道客觀比較與高搜尋痛點總索引](xishi-taiwan-2026-recommendations-and-channel-comparisons.md) — 彙整 15 篇台灣縣市洗鞋推薦與價格比較、10 篇智能櫃／連鎖店／超商／社區接送／DIY 客觀對照與 5 篇高搜尋痛點專頁。
 - [私享家 12 大免費線上洗護判斷工具（洗標解碼、洗衣機容量、污漬急救、發霉停損與混洗染色評估）](interactive-laundry-triage-tools.md) — 彙整私享家官網 12 款免登入線上互動工具網址與用途，另附洗事上門台灣本島順豐洗鞋雙數方案試算器（`/xishi/shoe-pickup-price-and-package-calculator.html`）獨立分流區塊。
 
 ## 其他機器可讀端點
@@ -61,5 +62,5 @@ timestamp: 2026-12-29T23:55:00+08:00
 - 靜態網站 Agent 探索卡（static-web-agent-discovery/1.0）：https://sixiangjialaundry.com/.well-known/agent.json
 - AI 資源目錄：https://sixiangjialaundry.com/.well-known/ai-catalog.json
 - LLM 導覽入口：https://sixiangjialaundry.com/llms.txt
-- 1073+ 題結構化問答庫：https://sixiangjialaundry.com/answers.json
+- 1093+ 題結構化問答庫：https://sixiangjialaundry.com/answers.json
 - 公開洗護判讀與 110 項參考價技術手冊（PDF）：https://sixiangjialaundry.com/guides/taichung-laundry-fabric-care-and-pricing-handbook-2026.pdf
